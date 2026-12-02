@@ -105,6 +105,9 @@ def manual_matches_from_rows(rows, overrides, audit_date, audit_complete=False):
         release_date = str(
             override.get("release_date_tw") or item.get("台灣上映日期", "")
         ).strip()
+        sources = [source.strip() for source in str(item.get("發現來源", "")).split(",") if source.strip()]
+        sources = sources or ["atmovies"]
+        atmovies_present = "atmovies" in sources
         matches.append({
             "row_number": row_number,
             "tmdb_id": tmdb_id,
@@ -113,13 +116,12 @@ def manual_matches_from_rows(rows, overrides, audit_date, audit_complete=False):
             "title_en": movie["title_en"],
             "release_date_tw": release_date,
             "tmdb_title": movie["title_en"],
-            "ever_seen_atmovies": True,
-            "atmovies_present": True,
+            **({"ever_seen_atmovies": True, "last_seen_atmovies": audit_date} if atmovies_present else {}),
+            "atmovies_present": atmovies_present,
             "consecutive_misses": 0,
-            "last_seen_atmovies": audit_date,
             "last_audit_date": audit_date,
             "cinema_present": True,
-            "present_sources": "atmovies",
+            "present_sources": ",".join(sources),
             "absence_audit_complete": audit_complete,
         })
     return matches
@@ -135,9 +137,16 @@ def merge_manual_candidates(existing, matches):
             continue
     for match in matches:
         tmdb_id = int(match["tmdb_id"])
-        candidate = {**merged.get(tmdb_id, {}), **{
+        previous = merged.get(tmdb_id, {})
+        candidate = {**previous, **{
             key: value for key, value in match.items() if key != "row_number"
         }}
+        if previous.get("last_audit_date") == match.get("last_audit_date"):
+            sources = dict.fromkeys(filter(None, (
+                str(previous.get("present_sources", "")) + "," + match["present_sources"]
+            ).split(",")))
+            candidate["present_sources"] = ",".join(sources)
+            candidate["atmovies_present"] = "atmovies" in sources
         merged[tmdb_id] = candidate
     return list(merged.values())
 

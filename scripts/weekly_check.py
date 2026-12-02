@@ -687,7 +687,7 @@ def choose_tmdb_match(movie):
     return candidate
 
 
-def choose_rerelease_tmdb_match(movie):
+def choose_rerelease_tmdb_match(movie, rejected=None):
     """配對影城候選；明確重映標記才忽略本次上映年份。"""
     from cinema_rereleases import has_rerelease_marker, strip_rerelease_labels
 
@@ -786,6 +786,8 @@ def choose_rerelease_tmdb_match(movie):
     best = max(candidates.values(), key=rerelease_score)
     score = rerelease_score(best)
     if score < 70:
+        if rejected is not None:
+            rejected.update(tmdb_url=tmdb_movie_url(best["id"]), match_score=score)
         log(f"  TMDB rerelease match uncertain: {title_zh} score={score:.1f}")
         return None
     result = dict(best)
@@ -1834,10 +1836,13 @@ def build_rerelease_audit(atmovies_output, generated_at_local):
         ):
             continue
         log(f"Cinema TMDB match [{index}] {movie.get('title_zh', '')}")
-        result = choose_rerelease_tmdb_match(movie)
+        rejected = {}
+        result = choose_rerelease_tmdb_match(movie, rejected=rejected)
         if not result or float(result.get("_match_score", 0) or 0) < 55:
+            category = "tmdb_match_suspicious" if rejected else "tmdb_not_found"
             if has_rerelease_marker(movie.get("title_zh"), movie.get("title_en")):
-                review_rows.append({**movie, "audit_category": "重映－TMDB配對待確認"})
+                category = "重映－TMDB配對待確認"
+            review_rows.append({**movie, **rejected, "audit_category": category})
             continue
         presence_sources = cinema_presence.setdefault(str(result["id"]), [])
         for source in movie.get("sources", []):
@@ -2053,7 +2058,8 @@ def append_rerelease_tsv_rows(rows, rerelease_audit):
             movie.get("title_en", ""),
             movie.get("tmdb_url", ""),
             movie.get("tmdb_primary_release_date", ""),
-            "請人工確認 TMDB 配對",
+            f"TMDB 配對分數偏低 {movie['match_score']:.1f}，請人工確認"
+            if "match_score" in movie else "請人工確認 TMDB 配對",
             ",".join(movie.get("sources", [])),
             " | ".join(movie.get("source_urls", [])),
         ])

@@ -33,6 +33,19 @@ class ApplyManualTmdbReviewsTests(unittest.TestCase):
         self.assertTrue(matches[0]["cinema_present"])
         self.assertEqual(matches[0]["present_sources"], "atmovies")
 
+    def test_cinema_review_keeps_sources_without_inventing_atmovies_presence(self):
+        row = self.rows[1] + ["centuryasia,showtime"]
+        matches = reviews.manual_matches_from_rows(
+            [reviews.AUDIT_HEADERS, row], self.overrides, "2026-11-01"
+        )
+        existing = [{"tmdb_id": 304023, "last_seen_atmovies": "2026-10-28"}]
+        candidate, = reviews.merge_manual_candidates(existing, matches)
+
+        self.assertTrue(candidate["cinema_present"])
+        self.assertFalse(candidate["atmovies_present"])
+        self.assertEqual(candidate["present_sources"], "centuryasia,showtime")
+        self.assertEqual(candidate["last_seen_atmovies"], "2026-10-28")
+
     def test_marks_audit_row_and_adds_tmdb_link(self):
         matches = reviews.manual_matches_from_rows(self.rows, self.overrides, "2026-11-01")
 
