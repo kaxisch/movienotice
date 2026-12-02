@@ -200,6 +200,10 @@ class TmdbOverrideTests(unittest.TestCase):
             "南國再見，南國": 88811,
             "南國再見南國": 88811,
             "Goodbye South, Goodbye": 88811,
+            "迴山": 1785807,
+            "即使媽媽已經不在了": 1675182,
+            "無處安放我的雙眼": 1728590,
+            "Nowhere to Lay My Eyes": 1728590,
         }
         for title, tmdb_id in expected.items():
             with self.subTest(title=title):
