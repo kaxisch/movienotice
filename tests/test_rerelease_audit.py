@@ -385,6 +385,14 @@ class CinemaParserTests(unittest.TestCase):
         self.assertEqual(cinema.strip_rerelease_labels("南國再見，南國 全新4K數位修復版"), "南國再見，南國")
         self.assertEqual(cinema.strip_rerelease_labels("Your Name.(2026)"), "Your Name")
 
+    @patch.object(cinema.requests, "get")
+    def test_fetch_html_decodes_utf8_when_http_charset_is_missing(self, get):
+        html = "<html><h4>海上花</h4></html>"
+        get.return_value.content = html.encode("utf-8")
+        get.return_value.text = html.encode("utf-8").decode("latin-1")
+
+        self.assertEqual(cinema.fetch_html("https://example.test/", "MovieNotice"), html)
+
     def test_extended_rerelease_labels_are_detected_as_rerelease_evidence(self):
         self.assertTrue(cinema.has_rerelease_marker("你的名字10週年紀念4K重映"))
         self.assertTrue(cinema.has_rerelease_marker("南國再見，南國 4K全新修復"))
@@ -392,6 +400,20 @@ class CinemaParserTests(unittest.TestCase):
     def test_promotional_screening_is_not_treated_as_general_rerelease(self):
         self.assertTrue(cinema.is_promotional_screening("（DBOX特別場）蜘蛛人：重生日"))
         self.assertFalse(cinema.is_promotional_screening("你的名字。（十周年重映）"))
+
+    def test_cinema_match_title_ignores_single_film_screening_labels(self):
+        for title, expected in [
+            ("戴帽子的貓 見面場", "戴帽子的貓"),
+            ("神隱少女 湯婆婆契約場", "神隱少女"),
+            ("黑球 百年未竟場", "黑球"),
+            ("異世界歸來的我錯過了愛情（互動式）", "異世界歸來的我錯過了愛情"),
+            ("吉伊卡哇 (國語版)", "吉伊卡哇"),
+            ("你的名字 10週年重映場", "你的名字"),
+        ]:
+            with self.subTest(title=title):
+                self.assertEqual(cinema.cinema_match_title(title), expected)
+        self.assertTrue(cinema.is_double_feature("沙丘1+2 連映場"))
+        self.assertFalse(cinema.is_double_feature("神隱少女 重映場"))
 
     def test_ambassador_detail_parser_uses_real_release_date(self):
         html = '<div class="movie-info-box"><p class="note">上映日期：2026/07/24</p></div>'

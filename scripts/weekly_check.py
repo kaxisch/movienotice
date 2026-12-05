@@ -689,7 +689,7 @@ def choose_tmdb_match(movie):
 
 def choose_rerelease_tmdb_match(movie, rejected=None):
     """配對影城候選；明確重映標記才忽略本次上映年份。"""
-    from cinema_rereleases import has_rerelease_marker, strip_rerelease_labels
+    from cinema_rereleases import cinema_match_title, has_rerelease_marker, strip_rerelease_labels
 
     override = find_tmdb_override(movie)
     if override and override.get("tmdb_id"):
@@ -701,8 +701,8 @@ def choose_rerelease_tmdb_match(movie, rejected=None):
             log(f"  TMDB rerelease override: {source_key} -> {result['id']}")
             return result
 
-    title_zh = strip_rerelease_labels(movie.get("title_zh")) or movie.get("title_zh", "")
-    title_en = strip_rerelease_labels(movie.get("title_en")) or movie.get("title_en", "")
+    title_zh = cinema_match_title(movie.get("title_zh")) or movie.get("title_zh", "")
+    title_en = cinema_match_title(movie.get("title_en")) or movie.get("title_en", "")
     marked_rerelease = has_rerelease_marker(movie.get("title_zh"), movie.get("title_en"))
     cinema_date = movie.get("release_date_tw", "")
     cinema_year = int(cinema_date[:4]) if len(cinema_date) >= 4 and cinema_date[:4].isdigit() else None
@@ -1739,6 +1739,7 @@ def build_rerelease_audit(atmovies_output, generated_at_local):
         has_rerelease_marker,
         is_confirmed_rerelease,
         is_promotional_screening,
+        is_double_feature,
         merge_raw_movies,
         parse_ambassador,
         parse_ambassador_release_date,
@@ -1831,6 +1832,8 @@ def build_rerelease_audit(atmovies_output, generated_at_local):
     tmdb_processing_complete = True
     manual_rerelease_ids = load_manual_rerelease_ids()
     for index, movie in enumerate(merge_raw_movies(cinema_movies), 1):
+        if is_double_feature(movie.get("title_zh"), movie.get("title_en")):
+            continue
         if is_promotional_screening(movie.get("title_zh"), movie.get("title_en")) and not has_rerelease_marker(
             movie.get("title_zh"), movie.get("title_en")
         ):

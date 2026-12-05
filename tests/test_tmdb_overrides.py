@@ -204,6 +204,9 @@ class TmdbOverrideTests(unittest.TestCase):
             "即使媽媽已經不在了": 1675182,
             "無處安放我的雙眼": 1728590,
             "Nowhere to Lay My Eyes": 1728590,
+            "夜鶯": 458896,
+            "The Nightingale": 458896,
+            "（QA場）晚窒息": 1433055,
         }
         for title, tmdb_id in expected.items():
             with self.subTest(title=title):

@@ -46,7 +46,7 @@ RESTORATION_WORDING = (
 RERELEASE_PATTERN = re.compile(
     rf"{ANNIVERSARY_PREFIX}(?:"
     rf"{RESTORATION_WORDING}(?:\s*{RERELEASE_WORDING})?"
-    rf"|{FORMAT_PREFIX}(?:經典\s*)?{RERELEASE_WORDING}"
+    rf"|{FORMAT_PREFIX}(?:經典\s*)?{RERELEASE_WORDING}(?:場(?=\s|$|[）)]))?"
     rf")",
     re.IGNORECASE,
 )
@@ -62,6 +62,19 @@ RERELEASE_PAREN_PATTERN = re.compile(
     rf"[（(][^）)]*(?:{RERELEASE_PATTERN.pattern})[^）)]*[）)]",
     re.IGNORECASE,
 )
+MATCH_EDITION_SUFFIX = re.compile(
+    r"(?:[\s_：:－—-]+(?:見面場|映後座談場|親子冒險場|湯婆婆契約場|百年未竟場|重映場)"
+    r"|[（(]\s*(?:互動式|國語版|日語版|中文版|日文版)\s*[）)])\s*$"
+)
+DOUBLE_FEATURE_SUFFIX = re.compile(r"(?:連映場|連映)\s*[）)]?\s*$")
+
+
+def cinema_match_title(value):
+    """只在 TMDB 搜尋及評分時移除單片的場次與語言標示。"""
+    title = (value or "").strip()
+    while (base := MATCH_EDITION_SUFFIX.sub("", title)) != title:
+        title = base
+    return strip_rerelease_labels(title)
 
 
 def strip_rerelease_labels(value):
@@ -85,6 +98,10 @@ def is_promotional_screening(*values):
     return any(PROMOTIONAL_SCREENING_PATTERN.search(value or "") for value in values)
 
 
+def is_double_feature(*values):
+    return any(DOUBLE_FEATURE_SUFFIX.search(value or "") for value in values)
+
+
 def fetch_html(url, user_agent, timeout=30):
     browser_agent = (
         "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
@@ -92,8 +109,11 @@ def fetch_html(url, user_agent, timeout=30):
     )
     response = requests.get(url, headers={"User-Agent": browser_agent}, timeout=timeout)
     response.raise_for_status()
-    head = response.content[:2048].decode("ascii", errors="ignore").lower()
-    html = response.content.decode("utf-8", errors="replace") if "charset=\"utf-8\"" in head or "charset=utf-8" in head else response.text
+    # 有些影城回傳 UTF-8，卻省略 charset，requests 便可能用 ISO-8859-1 解碼。
+    try:
+        html = response.content.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        html = response.text
     if "access denied" in html.lower():
         raise RuntimeError(f"存取遭拒：{url}")
     return html
