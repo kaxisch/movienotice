@@ -155,6 +155,17 @@ When validation passes, GitHub Actions commits these site data files back to `ma
 - API usage happens when you run `scripts/weekly_check.py`
 - Atmovies audit outputs are ignored by Git and remain private to the workflow runner and Google Sheet
 
+## 年度稽核工作簿
+
+以台灣時間的執行日期選定工作簿。2026 年沿用 `GOOGLE_SPREADSHEET_ID`；
+後續年度在 GitHub Actions secret `GOOGLE_ANNUAL_SPREADSHEET_IDS` 維護年度與工作簿 ID 的 JSON 對照，並保留前一年的對照。
+
+跨年前在同一個 Drive 資料夾建立空白的 `movienotice_weekly_YYYY`，授予現有服務帳號編輯權，
+加入該年度 ID，並處理舊年度尚待套用的人工配對。跨年後第一次稽核或 Refresh
+會承接上一年度的 `_candidates` 和 `_rereleases`。兩張表和交接標記一次寫入，
+後續執行看到交接標記就直接沿用。日期分頁、`_audit_status` 和 `_refresh_log` 由新年度的執行建立。
+找不到年度設定、候選狀態不完整或新工作簿無法寫入時，工作流程會報錯。
+
 ## Recent UI Notes
 
 - `modal` now supports mobile / tablet right-swipe close

@@ -31,11 +31,17 @@ jobs:
       - name: Install dependencies
         run: pip install -r scripts/requirements.txt
 
+      - name: Select annual audit workbook
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GOOGLE_SPREADSHEET_ID: ${{ secrets.GOOGLE_SPREADSHEET_ID }}
+          GOOGLE_ANNUAL_SPREADSHEET_IDS: ${{ secrets.GOOGLE_ANNUAL_SPREADSHEET_IDS }}
+        run: python3 scripts/select_annual_spreadsheet.py --read-only
+
       - name: Check today's complete audit marker
         id: audit
         env:
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-          GOOGLE_SPREADSHEET_ID: ${{ secrets.GOOGLE_SPREADSHEET_ID }}
         run: python3 scripts/check_weekly_audit_status.py
 
       - name: Dispatch missed weekly audit
