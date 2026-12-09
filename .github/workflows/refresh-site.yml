@@ -32,6 +32,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r scripts/requirements.txt
 
+      - name: Select annual audit workbook
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GOOGLE_SPREADSHEET_ID: ${{ secrets.GOOGLE_SPREADSHEET_ID }}
+          GOOGLE_ANNUAL_SPREADSHEET_IDS: ${{ secrets.GOOGLE_ANNUAL_SPREADSHEET_IDS }}
+        run: python3 scripts/select_annual_spreadsheet.py
+
       - name: Save previous site data
         run: git show HEAD:data/movie-data.json > /tmp/previous-movie-data.json
 
@@ -39,7 +46,6 @@ jobs:
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-          GOOGLE_SPREADSHEET_ID: ${{ secrets.GOOGLE_SPREADSHEET_ID }}
         run: python3 scripts/apply_manual_tmdb_reviews.py
 
       - name: Refresh TMDB-verified site data
@@ -48,7 +54,6 @@ jobs:
           OMDB_API_KEYS: ${{ secrets.OMDB_API_KEYS }}
           MDBLIST_API_KEY: ${{ secrets.MDBLIST_API_KEY }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-          GOOGLE_SPREADSHEET_ID: ${{ secrets.GOOGLE_SPREADSHEET_ID }}
         run: python3 scripts/refresh_site_from_google_sheet.py
 
       - name: Validate generated site data
@@ -74,7 +79,6 @@ jobs:
       - name: Record public movie changes in Google Sheet
         env:
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-          GOOGLE_SPREADSHEET_ID: ${{ secrets.GOOGLE_SPREADSHEET_ID }}
           REFRESH_COMMIT_SHA: ${{ steps.commit-site.outputs.commit_sha }}
         run: |
           python3 scripts/publish_refresh_log.py \

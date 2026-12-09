@@ -2193,6 +2193,9 @@ def main():
 
     tz = timezone(timedelta(hours=8))
     generated_at_local = datetime.now(tz)
+    if run_date := os.environ.get("MOVIENOTICE_RUN_DATE"):
+        day = date.fromisoformat(run_date)
+        generated_at_local = generated_at_local.replace(year=day.year, month=day.month, day=day.day)
     output = {
         "generated_at": generated_at_local.isoformat(),
         "source": "atmovies.com.tw",

@@ -29,6 +29,13 @@ jobs:
       - name: Install dependencies
         run: pip install -r scripts/requirements.txt
 
+      - name: Select annual audit workbook
+        env:
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GOOGLE_SPREADSHEET_ID: ${{ secrets.GOOGLE_SPREADSHEET_ID }}
+          GOOGLE_ANNUAL_SPREADSHEET_IDS: ${{ secrets.GOOGLE_ANNUAL_SPREADSHEET_IDS }}
+        run: python3 scripts/select_annual_spreadsheet.py
+
       - name: Run weekly audit crawler
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
@@ -39,8 +46,7 @@ jobs:
         env:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
-          GOOGLE_SPREADSHEET_ID: ${{ secrets.GOOGLE_SPREADSHEET_ID }}
           GOOGLE_DRIVE_FOLDER_ID: ${{ secrets.GOOGLE_DRIVE_FOLDER_ID }}
           GOOGLE_DRIVE_FOLDER_NAME: ${{ vars.GOOGLE_DRIVE_FOLDER_NAME || 'tw movie' }}
           GOOGLE_SPREADSHEET_NAME: ${{ vars.GOOGLE_SPREADSHEET_NAME || 'movienotice_weekly' }}
-        run: python3 scripts/publish_to_google_sheet.py
+        run: python3 scripts/publish_to_google_sheet.py --run-date "$MOVIENOTICE_RUN_DATE"

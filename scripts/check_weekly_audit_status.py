@@ -59,7 +59,7 @@ def main():
         else:
             raise
 
-    target_date = today_taipei()
+    target_date = os.environ.get("MOVIENOTICE_RUN_DATE") or today_taipei()
     completed = audit_completed_for_date(rows, target_date)
     output_path = os.environ.get("GITHUB_OUTPUT", "").strip()
     if output_path:

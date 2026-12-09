@@ -206,6 +206,13 @@ class TmdbOverrideTests(unittest.TestCase):
             "Nowhere to Lay My Eyes": 1728590,
             "夜鶯": 458896,
             "The Nightingale": 458896,
+            "暗影天使": 1651263,
+            "不可思議庭園與兩人祕密": 1663937,
+            "不可思議庭園與兩人秘密": 1663937,
+            "情慾下的自尊：慟哭": 1591402,
+            "情慾下的自尊：終戀": 1591609,
+            "嘻哈糶手": 1609611,
+            "嘻哈糶⼿": 1609611,
             "（QA場）晚窒息": 1433055,
         }
         for title, tmdb_id in expected.items():
