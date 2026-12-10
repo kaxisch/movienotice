@@ -1,12 +1,1806 @@
 {
-  "generated_at": "2026-12-10T21:48:25.255456+08:00",
+  "generated_at": "2026-12-11T02:51:46.863527+08:00",
   "source": "api.themoviedb.org",
   "summary": {
-    "now_count": 86,
-    "soon_count": 65
+    "now_count": 94,
+    "soon_count": 61
   },
   "movies": {
     "now": [
+      {
+        "id": 1381071,
+        "titleZh": "哥吉拉-0.0",
+        "titleEn": "ゴジラ-0.0",
+        "releaseDate": "2026-12-11",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-11",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/smf7tL7UcRPfFSeFTbvii9sgNlp.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+        "voteAverage": "7.6",
+        "genre": [
+          "科幻",
+          "恐怖",
+          "動作"
+        ],
+        "duration": 140,
+        "synopsis": "戰爭讓日本歸零，而哥吉拉將一切推向負數深淵。兩年過去，日本歷經無數艱難掙扎，努力重建家園，終於一步步找回原本的日常。就在人類好不容易守住得來不易的和平之際，新的威脅驟然襲來，瞬間粉碎了希望。",
+        "imdb": "",
+        "rt": "91%",
+        "mc": "74",
+        "ratingMeta": {
+          "rt": {
+            "source": "mdblist",
+            "votes": 229,
+            "lastChanged": "2026-11-24T10:32:53.502312+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 44,
+            "lastChanged": "2026-11-06T19:28:46.924765+08:00"
+          }
+        },
+        "trailerKey": "ej4rt2o9OlA",
+        "cast": [
+          {
+            "name": "神木隆之介",
+            "char": "Kōichi Shikishima",
+            "photo": "https://image.tmdb.org/t/p/w500/ut7ewXjdgUmgkhJ1EtbOo9tbc7s.jpg"
+          },
+          {
+            "name": "濱邊美波",
+            "char": "Noriko Shikishima",
+            "photo": "https://image.tmdb.org/t/p/w500/eQN8N2chINckvQDiNqzDXI0v9vN.jpg"
+          },
+          {
+            "name": "吉岡秀隆",
+            "char": "Kenji Noda",
+            "photo": "https://image.tmdb.org/t/p/w500/xWNS6qStVthhWoxmKDfNS729BjJ.jpg"
+          },
+          {
+            "name": "田中泯",
+            "char": "Kanji Murakami",
+            "photo": "https://image.tmdb.org/t/p/w500/bXmBnejA48Da7LzLdJqTKSVPCwd.jpg"
+          },
+          {
+            "name": "長澤雅美",
+            "char": "Makoto Aoyama",
+            "photo": "https://image.tmdb.org/t/p/w500/yvHhfDOral1DeyBRSzpxsoHz60t.jpg"
+          },
+          {
+            "name": "山田裕貴",
+            "char": "Shiro Mizushima",
+            "photo": "https://image.tmdb.org/t/p/w500/1oRe8UYddBYzyqAjlSwMTIFgg4K.jpg"
+          },
+          {
+            "name": "佐佐木藏之介",
+            "char": "Seiji Akitsu",
+            "photo": "https://image.tmdb.org/t/p/w500/lPDKfLKIKDCBdqig3uhYnPjwY5h.jpg"
+          },
+          {
+            "name": "安藤櫻",
+            "char": "Sumiko Ōta",
+            "photo": "https://image.tmdb.org/t/p/w500/k2R2ryEFEuUe2f3Dsd5yH8aRdqV.jpg"
+          },
+          {
+            "name": "國村隼",
+            "char": "Dr. Ogata",
+            "photo": "https://image.tmdb.org/t/p/w500/zC0GbuXQGPur7i8AkdPUWedmDKz.jpg"
+          },
+          {
+            "name": "田中美央",
+            "char": "Captain Tatsuo Hotta",
+            "photo": "https://image.tmdb.org/t/p/w500/4dXKZqcF1K6n6yVAGVVRlsc1RU0.jpg"
+          },
+          {
+            "name": "永谷咲笑",
+            "char": "Akiko Shikishima",
+            "photo": "https://image.tmdb.org/t/p/w500/tfHWenV2BLQ7qfr6mbHIeFrETFT.jpg"
+          },
+          {
+            "name": "青木崇高",
+            "char": "Sosaku Tachibana",
+            "photo": "https://image.tmdb.org/t/p/w500/l5GdFPBBz717Kiimyqp5ieaglVo.jpg"
+          },
+          {
+            "name": "前原滉",
+            "char": "Akira Hagiwara",
+            "photo": "https://image.tmdb.org/t/p/w500/fpcOA4a1kJ5lFK8iUaWIEhoenhk.jpg"
+          },
+          {
+            "name": "飯田基祐",
+            "char": "Akio Itagaki",
+            "photo": "https://image.tmdb.org/t/p/w500/iPz9FYCpT1XdUtBCE7qTiOD9dFx.jpg"
+          },
+          {
+            "name": "水橋研二",
+            "char": "Kunio Tsuruno",
+            "photo": "https://image.tmdb.org/t/p/w500/2ydE4b4j3gFmx7kPPrGOuVyM4DX.jpg"
+          },
+          {
+            "name": "奧野瑛太",
+            "char": "Heikichi Tokiwa",
+            "photo": "https://image.tmdb.org/t/p/w500/fgtXphm3vU3MYulHbmTTObJQQON.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "山崎貴",
+            "job": "Director"
+          },
+          {
+            "name": "山崎貴",
+            "job": "Writer"
+          }
+        ],
+        "budget": 15000000,
+        "revenue": 125400000,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "ゴジラ-0.0",
+        "platforms": [],
+        "popularity": 51.1164,
+        "imdbId": "tt34384661",
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 140,
+          "genres": [
+            "科幻",
+            "恐怖",
+            "動作"
+          ],
+          "synopsis": "戰爭讓日本歸零，而哥吉拉將一切推向負數深淵。兩年過去，日本歷經無數艱難掙扎，努力重建家園，終於一步步找回原本的日常。就在人類好不容易守住得來不易的和平之際，新的威脅驟然襲來，瞬間粉碎了希望。",
+          "poster": "https://image.tmdb.org/t/p/w500/smf7tL7UcRPfFSeFTbvii9sgNlp.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
+          "voteAverage": "7.6",
+          "trailerKey": "ej4rt2o9OlA",
+          "imdbId": "tt34384661",
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "神木隆之介",
+              "char": "Kōichi Shikishima",
+              "photo": "https://image.tmdb.org/t/p/w500/ut7ewXjdgUmgkhJ1EtbOo9tbc7s.jpg"
+            },
+            {
+              "name": "濱邊美波",
+              "char": "Noriko Shikishima",
+              "photo": "https://image.tmdb.org/t/p/w500/eQN8N2chINckvQDiNqzDXI0v9vN.jpg"
+            },
+            {
+              "name": "吉岡秀隆",
+              "char": "Kenji Noda",
+              "photo": "https://image.tmdb.org/t/p/w500/xWNS6qStVthhWoxmKDfNS729BjJ.jpg"
+            },
+            {
+              "name": "田中泯",
+              "char": "Kanji Murakami",
+              "photo": "https://image.tmdb.org/t/p/w500/bXmBnejA48Da7LzLdJqTKSVPCwd.jpg"
+            },
+            {
+              "name": "長澤雅美",
+              "char": "Makoto Aoyama",
+              "photo": "https://image.tmdb.org/t/p/w500/yvHhfDOral1DeyBRSzpxsoHz60t.jpg"
+            },
+            {
+              "name": "山田裕貴",
+              "char": "Shiro Mizushima",
+              "photo": "https://image.tmdb.org/t/p/w500/1oRe8UYddBYzyqAjlSwMTIFgg4K.jpg"
+            },
+            {
+              "name": "佐佐木藏之介",
+              "char": "Seiji Akitsu",
+              "photo": "https://image.tmdb.org/t/p/w500/lPDKfLKIKDCBdqig3uhYnPjwY5h.jpg"
+            },
+            {
+              "name": "安藤櫻",
+              "char": "Sumiko Ōta",
+              "photo": "https://image.tmdb.org/t/p/w500/k2R2ryEFEuUe2f3Dsd5yH8aRdqV.jpg"
+            },
+            {
+              "name": "國村隼",
+              "char": "Dr. Ogata",
+              "photo": "https://image.tmdb.org/t/p/w500/zC0GbuXQGPur7i8AkdPUWedmDKz.jpg"
+            },
+            {
+              "name": "田中美央",
+              "char": "Captain Tatsuo Hotta",
+              "photo": "https://image.tmdb.org/t/p/w500/4dXKZqcF1K6n6yVAGVVRlsc1RU0.jpg"
+            },
+            {
+              "name": "永谷咲笑",
+              "char": "Akiko Shikishima",
+              "photo": "https://image.tmdb.org/t/p/w500/tfHWenV2BLQ7qfr6mbHIeFrETFT.jpg"
+            },
+            {
+              "name": "青木崇高",
+              "char": "Sosaku Tachibana",
+              "photo": "https://image.tmdb.org/t/p/w500/l5GdFPBBz717Kiimyqp5ieaglVo.jpg"
+            },
+            {
+              "name": "前原滉",
+              "char": "Akira Hagiwara",
+              "photo": "https://image.tmdb.org/t/p/w500/fpcOA4a1kJ5lFK8iUaWIEhoenhk.jpg"
+            },
+            {
+              "name": "飯田基祐",
+              "char": "Akio Itagaki",
+              "photo": "https://image.tmdb.org/t/p/w500/iPz9FYCpT1XdUtBCE7qTiOD9dFx.jpg"
+            },
+            {
+              "name": "水橋研二",
+              "char": "Kunio Tsuruno",
+              "photo": "https://image.tmdb.org/t/p/w500/2ydE4b4j3gFmx7kPPrGOuVyM4DX.jpg"
+            },
+            {
+              "name": "奧野瑛太",
+              "char": "Heikichi Tokiwa",
+              "photo": "https://image.tmdb.org/t/p/w500/fgtXphm3vU3MYulHbmTTObJQQON.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "山崎貴",
+              "job": "Director"
+            },
+            {
+              "name": "山崎貴",
+              "job": "Writer"
+            }
+          ],
+          "budget": 15000000,
+          "revenue": 125400000,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "ゴジラ-0.0",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1381071?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 88811,
+        "titleZh": "南國再見，南國",
+        "titleEn": "南國再見，南國",
+        "releaseDate": "2026-12-11",
+        "releaseYear": "1998",
+        "isRerelease": true,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-11",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/wDGJY29iBwGq1sVyralib1erOe0.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/lE2DD3iEfKuQpKDG0xtLbMhlEpf.jpg",
+        "voteAverage": "6.9",
+        "genre": [
+          "犯罪",
+          "劇情"
+        ],
+        "duration": 116,
+        "synopsis": "30多歲的流氓小高是幫派的賭場經理，未來想開間餐廳。他顧家、講情義、有理想，活像個新社會裡的舊人物，有別於他身邊的小跟班，他們是躁動的新一代。小高總是為他人牽絆而奔波忙碌，幫派、老家兩頭燒，最終事業無成，婚姻無望。本片不僅是侯孝賢跨入現代之作，亦是林強、雷光夏、濁水溪公社以音樂闖蕩世紀末的經典作品。",
+        "imdb": "7.2",
+        "rt": "100%",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 1988,
+            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
+          },
+          "rt": {
+            "source": "mdblist",
+            "votes": 6,
+            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "高捷",
+            "char": "Kao",
+            "photo": "https://image.tmdb.org/t/p/w500/5LNoMhNZMRQtrbPSSokBzTzt5Og.jpg"
+          },
+          {
+            "name": "林強",
+            "char": "Flatty",
+            "photo": "https://image.tmdb.org/t/p/w500/86K1ZzLANr8CtiyIEg2L4tkqwA4.jpg"
+          },
+          {
+            "name": "魏筱惠",
+            "char": "Hui",
+            "photo": "https://image.tmdb.org/t/p/w500/ljU5G7E1Z2k65tQMParpGmdmrAG.jpg"
+          },
+          {
+            "name": "伊能靜",
+            "char": "Pretzel",
+            "photo": "https://image.tmdb.org/t/p/w500/38ONKnYl24JoBeUqffSFPOUyHWs.jpg"
+          },
+          {
+            "name": "Hsu Kuei-ying",
+            "char": "Ying",
+            "photo": "https://image.tmdb.org/t/p/w500/kzsEvJmFvbiJhas7lv2NBIbLzFG.jpg"
+          },
+          {
+            "name": "Lien Pi-tung",
+            "char": "Tung",
+            "photo": "https://image.tmdb.org/t/p/w500/yAKbpQ0bUIUUd9XRTOCXVPF7vdN.jpg"
+          },
+          {
+            "name": "雷鳴",
+            "char": "Hsing's Father",
+            "photo": "https://image.tmdb.org/t/p/w500/3yIOflOV3oCH7PcY1QwVxbowNSy.jpg"
+          },
+          {
+            "name": "Go Ming",
+            "char": "Ming",
+            "photo": null
+          },
+          {
+            "name": "Shih-huang Chen",
+            "char": "Flatty's Uncle",
+            "photo": null
+          },
+          {
+            "name": "Kuei Li",
+            "char": "Brother Xu",
+            "photo": null
+          },
+          {
+            "name": "Li Tian-Lu",
+            "char": "Pig Owner",
+            "photo": "https://image.tmdb.org/t/p/w500/5KlI3SDu3IW3mSJHDgZjn6OeMBG.jpg"
+          },
+          {
+            "name": "金介文",
+            "char": "Hsi",
+            "photo": "https://image.tmdb.org/t/p/w500/lZWdwrjVBlkWoRcm9PrNUBQgmLX.jpg"
+          },
+          {
+            "name": "Lei Wu",
+            "char": "Kao's Father",
+            "photo": "https://image.tmdb.org/t/p/w500/z1Aw5fyYAND8EOthud6gbIV22rk.jpg"
+          },
+          {
+            "name": "雷明",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/AnodV7zeVSo2k7RkPft2IvLYSzX.jpg"
+          },
+          {
+            "name": "Li Tian-Lu",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/5KlI3SDu3IW3mSJHDgZjn6OeMBG.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "侯孝賢",
+            "job": "Director"
+          },
+          {
+            "name": "朱天文",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "zh",
+        "origTitle": "南國再見，南國",
+        "platforms": [],
+        "popularity": 1.7779,
+        "imdbId": "tt0117151",
+        "countries": [
+          "Taiwan",
+          "Japan"
+        ],
+        "detail": {
+          "duration": 116,
+          "genres": [
+            "犯罪",
+            "劇情"
+          ],
+          "synopsis": "30多歲的流氓小高是幫派的賭場經理，未來想開間餐廳。他顧家、講情義、有理想，活像個新社會裡的舊人物，有別於他身邊的小跟班，他們是躁動的新一代。小高總是為他人牽絆而奔波忙碌，幫派、老家兩頭燒，最終事業無成，婚姻無望。本片不僅是侯孝賢跨入現代之作，亦是林強、雷光夏、濁水溪公社以音樂闖蕩世紀末的經典作品。",
+          "poster": "https://image.tmdb.org/t/p/w500/wDGJY29iBwGq1sVyralib1erOe0.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/lE2DD3iEfKuQpKDG0xtLbMhlEpf.jpg",
+          "voteAverage": "6.9",
+          "trailerKey": null,
+          "imdbId": "tt0117151",
+          "countries": [
+            "Taiwan",
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "高捷",
+              "char": "Kao",
+              "photo": "https://image.tmdb.org/t/p/w500/5LNoMhNZMRQtrbPSSokBzTzt5Og.jpg"
+            },
+            {
+              "name": "林強",
+              "char": "Flatty",
+              "photo": "https://image.tmdb.org/t/p/w500/86K1ZzLANr8CtiyIEg2L4tkqwA4.jpg"
+            },
+            {
+              "name": "魏筱惠",
+              "char": "Hui",
+              "photo": "https://image.tmdb.org/t/p/w500/ljU5G7E1Z2k65tQMParpGmdmrAG.jpg"
+            },
+            {
+              "name": "伊能靜",
+              "char": "Pretzel",
+              "photo": "https://image.tmdb.org/t/p/w500/38ONKnYl24JoBeUqffSFPOUyHWs.jpg"
+            },
+            {
+              "name": "Hsu Kuei-ying",
+              "char": "Ying",
+              "photo": "https://image.tmdb.org/t/p/w500/kzsEvJmFvbiJhas7lv2NBIbLzFG.jpg"
+            },
+            {
+              "name": "Lien Pi-tung",
+              "char": "Tung",
+              "photo": "https://image.tmdb.org/t/p/w500/yAKbpQ0bUIUUd9XRTOCXVPF7vdN.jpg"
+            },
+            {
+              "name": "雷鳴",
+              "char": "Hsing's Father",
+              "photo": "https://image.tmdb.org/t/p/w500/3yIOflOV3oCH7PcY1QwVxbowNSy.jpg"
+            },
+            {
+              "name": "Go Ming",
+              "char": "Ming",
+              "photo": null
+            },
+            {
+              "name": "Shih-huang Chen",
+              "char": "Flatty's Uncle",
+              "photo": null
+            },
+            {
+              "name": "Kuei Li",
+              "char": "Brother Xu",
+              "photo": null
+            },
+            {
+              "name": "Li Tian-Lu",
+              "char": "Pig Owner",
+              "photo": "https://image.tmdb.org/t/p/w500/5KlI3SDu3IW3mSJHDgZjn6OeMBG.jpg"
+            },
+            {
+              "name": "金介文",
+              "char": "Hsi",
+              "photo": "https://image.tmdb.org/t/p/w500/lZWdwrjVBlkWoRcm9PrNUBQgmLX.jpg"
+            },
+            {
+              "name": "Lei Wu",
+              "char": "Kao's Father",
+              "photo": "https://image.tmdb.org/t/p/w500/z1Aw5fyYAND8EOthud6gbIV22rk.jpg"
+            },
+            {
+              "name": "雷明",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/AnodV7zeVSo2k7RkPft2IvLYSzX.jpg"
+            },
+            {
+              "name": "Li Tian-Lu",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/5KlI3SDu3IW3mSJHDgZjn6OeMBG.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "侯孝賢",
+              "job": "Director"
+            },
+            {
+              "name": "朱天文",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "zh",
+          "origTitle": "南國再見，南國",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/88811?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 629704,
+        "titleZh": "紐約古書店尋寶記",
+        "titleEn": "The Booksellers",
+        "releaseDate": "2026-12-11",
+        "releaseYear": "2020",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-11",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/9IU7Vp0opNCBCAoKkhbjVoWNwyV.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/dBOHnvQxiONQslgiE3tJIPxnOh0.jpg",
+        "voteAverage": "7.0",
+        "genre": [
+          "紀錄"
+        ],
+        "duration": 99,
+        "synopsis": "在紐約一間間堆滿古書的老店裡，沉睡著珍稀初版本、作家親筆手稿、古老地圖，以及跨越數百年的歷史祕密。珍本書商既是學者，也是偵探與尋寶人。他們穿梭於古書店、拍賣會、私人收藏室與國際古籍書展之間，從紙張、裝幀、簽名及流傳紀錄中抽絲剝繭，只為辨認一本書真正的身世與價值。從達文西的天價手稿、波赫士的親筆文字，到鑲滿珠寶的裝幀書、附有長毛象毛皮的極地探險紀錄，每一次翻頁，都可能揭開一段意想不到的歷史。然而，在網路交易、電子閱讀與城市變遷的衝擊下，傳統古書店正逐漸消失。當書籍不再只是閱讀的載體，誰來守護它們承載的記憶，並為紙本書尋找下一個世代？",
+        "imdb": "6.9",
+        "rt": "90%",
+        "mc": "71",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 2403,
+            "lastChanged": "2026-10-17T19:09:15.872157+08:00"
+          },
+          "rt": {
+            "source": "mdblist",
+            "votes": 63,
+            "lastChanged": "2026-10-17T19:09:15.872157+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 16,
+            "lastChanged": "2026-10-17T19:09:15.872157+08:00"
+          }
+        },
+        "trailerKey": "AqJdepMrh9Y",
+        "cast": [
+          {
+            "name": "Parker Posey",
+            "char": "Self (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/eWZbjpBmdW4nb2Fo3ekqABGqpzm.jpg"
+          },
+          {
+            "name": "芙蘭·雷伯維茲",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/ivFaoK9TTJAqXsEzHCEddKsw5Pq.jpg"
+          },
+          {
+            "name": "Gay Talese",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/lHlFRrB9eCsqEwJAXnVTIy5OZvy.jpg"
+          },
+          {
+            "name": "Susan Benne",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/zL5UtQK7QiromTKVx5CXpMhxi7U.jpg"
+          },
+          {
+            "name": "David Bergman",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/3PS2YA0ZYtniiLpTg9kamo8IC6P.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "D.W. Young",
+            "job": "Director"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "The Booksellers",
+        "platforms": [],
+        "popularity": 0.9548,
+        "imdbId": "tt9355194",
+        "countries": [
+          "United States"
+        ],
+        "detail": {
+          "duration": 99,
+          "genres": [
+            "紀錄"
+          ],
+          "synopsis": "在紐約一間間堆滿古書的老店裡，沉睡著珍稀初版本、作家親筆手稿、古老地圖，以及跨越數百年的歷史祕密。珍本書商既是學者，也是偵探與尋寶人。他們穿梭於古書店、拍賣會、私人收藏室與國際古籍書展之間，從紙張、裝幀、簽名及流傳紀錄中抽絲剝繭，只為辨認一本書真正的身世與價值。從達文西的天價手稿、波赫士的親筆文字，到鑲滿珠寶的裝幀書、附有長毛象毛皮的極地探險紀錄，每一次翻頁，都可能揭開一段意想不到的歷史。然而，在網路交易、電子閱讀與城市變遷的衝擊下，傳統古書店正逐漸消失。當書籍不再只是閱讀的載體，誰來守護它們承載的記憶，並為紙本書尋找下一個世代？",
+          "poster": "https://image.tmdb.org/t/p/w500/9IU7Vp0opNCBCAoKkhbjVoWNwyV.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/dBOHnvQxiONQslgiE3tJIPxnOh0.jpg",
+          "voteAverage": "7.0",
+          "trailerKey": "AqJdepMrh9Y",
+          "imdbId": "tt9355194",
+          "countries": [
+            "United States"
+          ],
+          "cast": [
+            {
+              "name": "Parker Posey",
+              "char": "Self (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/eWZbjpBmdW4nb2Fo3ekqABGqpzm.jpg"
+            },
+            {
+              "name": "芙蘭·雷伯維茲",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/ivFaoK9TTJAqXsEzHCEddKsw5Pq.jpg"
+            },
+            {
+              "name": "Gay Talese",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/lHlFRrB9eCsqEwJAXnVTIy5OZvy.jpg"
+            },
+            {
+              "name": "Susan Benne",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/zL5UtQK7QiromTKVx5CXpMhxi7U.jpg"
+            },
+            {
+              "name": "David Bergman",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/3PS2YA0ZYtniiLpTg9kamo8IC6P.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "D.W. Young",
+              "job": "Director"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "The Booksellers",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/629704?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1244809,
+        "titleZh": "暴雪",
+        "titleEn": "폭설",
+        "releaseDate": "2026-12-11",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-11",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/vEqjtmwUpKtqYKW9bZHYzCPZRgV.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/3UXmXTfkekS0Dchl8iIqK7XJt0t.jpg",
+        "voteAverage": "7.5",
+        "genre": [
+          "驚悚",
+          "懸疑",
+          "劇情"
+        ],
+        "duration": 89,
+        "synopsis": "一座位在偏遠山區的車站，任職多年的站長甲洙，原本只要完成最後一天工作，就能迎接退休生活。然而，一場突如其來的暴雪使交通全面受阻，接班人遲遲未能抵達，整座車站也逐漸陷入與外界隔絕的孤立處境。直到隔天，自稱是新任站務員的玄宅終於現身，沒想到在兩人進行職務交接之際，竟意外在鐵路隧道內發現一具來路不明的屍體！當暴雪封鎖所有退路，隱藏在這座孤立車站裡的驚人真相，也將逐步浮出水面……",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": "gFp2Am3-YWI",
+        "cast": [
+          {
+            "name": "金倫奭",
+            "char": "Jung Gap-su",
+            "photo": "https://image.tmdb.org/t/p/w500/kScVbOdmlQC8Og8NoTn0UEE1Cq7.jpg"
+          },
+          {
+            "name": "具教煥",
+            "char": "Lee Hyun-taek",
+            "photo": "https://image.tmdb.org/t/p/w500/aFwCpSKPGFqoiTStY6ljXnD5CwH.jpg"
+          },
+          {
+            "name": "樸修榮",
+            "char": "Choi Seong-bok",
+            "photo": "https://image.tmdb.org/t/p/w500/vU5h0gFAjevSKURZ9ZWImn1Zhmi.jpg"
+          },
+          {
+            "name": "盧允瑞",
+            "char": "Yang Sun-woo",
+            "photo": "https://image.tmdb.org/t/p/w500/A67wGhTozfav5saZ1Umi5f98Ezb.jpg"
+          },
+          {
+            "name": "곽민규",
+            "char": "Lee Hyun-taek",
+            "photo": "https://image.tmdb.org/t/p/w500/1YQosUxoE9TPduljeQ9Fb7BRksZ.jpg"
+          },
+          {
+            "name": "승형배",
+            "char": "Deputy Director Lee",
+            "photo": null
+          },
+          {
+            "name": "홍석빈",
+            "char": "Chief of Police Box",
+            "photo": "https://image.tmdb.org/t/p/w500/mg96cgjopaO2fB30ZU7x5vXgAtk.jpg"
+          },
+          {
+            "name": "이한솔",
+            "char": "Paramedic",
+            "photo": "https://image.tmdb.org/t/p/w500/tLWKqY1JPtKsWJAEBzveMmFq68u.jpg"
+          },
+          {
+            "name": "박도현",
+            "char": "Paramedic",
+            "photo": null
+          },
+          {
+            "name": "유재연",
+            "char": "Passenger",
+            "photo": null
+          },
+          {
+            "name": "최은경",
+            "char": "Passenger",
+            "photo": "https://image.tmdb.org/t/p/w500/t0bNBgHwE4ULe2rPhnKomCTF6rb.jpg"
+          },
+          {
+            "name": "하진철",
+            "char": "Passenger",
+            "photo": "https://image.tmdb.org/t/p/w500/d67bBCnHbqXRJvk299w4GeSEGBN.jpg"
+          },
+          {
+            "name": "고나영",
+            "char": "Passenger",
+            "photo": "https://image.tmdb.org/t/p/w500/ic1L2iYcy63TNgjWSU5DPl1MNaB.jpg"
+          },
+          {
+            "name": "이동찬",
+            "char": "Passenger",
+            "photo": "https://image.tmdb.org/t/p/w500/duOrQOEbjjbtMFrm7MbFrV0Ft3E.jpg"
+          },
+          {
+            "name": "어성욱",
+            "char": "Passenger",
+            "photo": "https://image.tmdb.org/t/p/w500/rXwRz5I00N0FKhN25P8nVHI2g2K.jpg"
+          },
+          {
+            "name": "이혜진",
+            "char": "Passenger",
+            "photo": null
+          }
+        ],
+        "crew": [
+          {
+            "name": "홍의정",
+            "job": "Director"
+          },
+          {
+            "name": "박선우",
+            "job": "Director"
+          },
+          {
+            "name": "Shin Sung-woo",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ko",
+        "origTitle": "폭설",
+        "platforms": [],
+        "popularity": 2.0352,
+        "imdbId": "tt34380971",
+        "countries": [
+          "South Korea"
+        ],
+        "detail": {
+          "duration": 89,
+          "genres": [
+            "驚悚",
+            "懸疑",
+            "劇情"
+          ],
+          "synopsis": "一座位在偏遠山區的車站，任職多年的站長甲洙，原本只要完成最後一天工作，就能迎接退休生活。然而，一場突如其來的暴雪使交通全面受阻，接班人遲遲未能抵達，整座車站也逐漸陷入與外界隔絕的孤立處境。直到隔天，自稱是新任站務員的玄宅終於現身，沒想到在兩人進行職務交接之際，竟意外在鐵路隧道內發現一具來路不明的屍體！當暴雪封鎖所有退路，隱藏在這座孤立車站裡的驚人真相，也將逐步浮出水面……",
+          "poster": "https://image.tmdb.org/t/p/w500/vEqjtmwUpKtqYKW9bZHYzCPZRgV.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/3UXmXTfkekS0Dchl8iIqK7XJt0t.jpg",
+          "voteAverage": "7.5",
+          "trailerKey": "gFp2Am3-YWI",
+          "imdbId": "tt34380971",
+          "countries": [
+            "South Korea"
+          ],
+          "cast": [
+            {
+              "name": "金倫奭",
+              "char": "Jung Gap-su",
+              "photo": "https://image.tmdb.org/t/p/w500/kScVbOdmlQC8Og8NoTn0UEE1Cq7.jpg"
+            },
+            {
+              "name": "具教煥",
+              "char": "Lee Hyun-taek",
+              "photo": "https://image.tmdb.org/t/p/w500/aFwCpSKPGFqoiTStY6ljXnD5CwH.jpg"
+            },
+            {
+              "name": "樸修榮",
+              "char": "Choi Seong-bok",
+              "photo": "https://image.tmdb.org/t/p/w500/vU5h0gFAjevSKURZ9ZWImn1Zhmi.jpg"
+            },
+            {
+              "name": "盧允瑞",
+              "char": "Yang Sun-woo",
+              "photo": "https://image.tmdb.org/t/p/w500/A67wGhTozfav5saZ1Umi5f98Ezb.jpg"
+            },
+            {
+              "name": "곽민규",
+              "char": "Lee Hyun-taek",
+              "photo": "https://image.tmdb.org/t/p/w500/1YQosUxoE9TPduljeQ9Fb7BRksZ.jpg"
+            },
+            {
+              "name": "승형배",
+              "char": "Deputy Director Lee",
+              "photo": null
+            },
+            {
+              "name": "홍석빈",
+              "char": "Chief of Police Box",
+              "photo": "https://image.tmdb.org/t/p/w500/mg96cgjopaO2fB30ZU7x5vXgAtk.jpg"
+            },
+            {
+              "name": "이한솔",
+              "char": "Paramedic",
+              "photo": "https://image.tmdb.org/t/p/w500/tLWKqY1JPtKsWJAEBzveMmFq68u.jpg"
+            },
+            {
+              "name": "박도현",
+              "char": "Paramedic",
+              "photo": null
+            },
+            {
+              "name": "유재연",
+              "char": "Passenger",
+              "photo": null
+            },
+            {
+              "name": "최은경",
+              "char": "Passenger",
+              "photo": "https://image.tmdb.org/t/p/w500/t0bNBgHwE4ULe2rPhnKomCTF6rb.jpg"
+            },
+            {
+              "name": "하진철",
+              "char": "Passenger",
+              "photo": "https://image.tmdb.org/t/p/w500/d67bBCnHbqXRJvk299w4GeSEGBN.jpg"
+            },
+            {
+              "name": "고나영",
+              "char": "Passenger",
+              "photo": "https://image.tmdb.org/t/p/w500/ic1L2iYcy63TNgjWSU5DPl1MNaB.jpg"
+            },
+            {
+              "name": "이동찬",
+              "char": "Passenger",
+              "photo": "https://image.tmdb.org/t/p/w500/duOrQOEbjjbtMFrm7MbFrV0Ft3E.jpg"
+            },
+            {
+              "name": "어성욱",
+              "char": "Passenger",
+              "photo": "https://image.tmdb.org/t/p/w500/rXwRz5I00N0FKhN25P8nVHI2g2K.jpg"
+            },
+            {
+              "name": "이혜진",
+              "char": "Passenger",
+              "photo": null
+            }
+          ],
+          "crew": [
+            {
+              "name": "홍의정",
+              "job": "Director"
+            },
+            {
+              "name": "박선우",
+              "job": "Director"
+            },
+            {
+              "name": "Shin Sung-woo",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ko",
+          "origTitle": "폭설",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1244809?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1262983,
+        "titleZh": "屍變終夜",
+        "titleEn": "MadS",
+        "releaseDate": "2026-12-11",
+        "releaseYear": "2024",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-11",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/96kJeFhR3XaT7DwRHQw8k6TjeiT.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/8lL13GCrlOii2KvMaSom2rC16Zr.jpg",
+        "voteAverage": "6.4",
+        "genre": [
+          "恐怖",
+          "驚悚"
+        ],
+        "duration": 89,
+        "synopsis": "十八歲的羅曼在派對前先到藥頭那裡試了一種來路不明的新藥，途中又讓路邊一名受傷的女子上車，沒想到她的舉止愈來愈詭異駭人，最後竟在他面前自殘身亡。驚魂未定的羅曼分不清這究竟是嗑藥後的幻覺還是現實，身體也開始不受控制地抽搐。而在派對上，安娜伊絲和好友茱莉亞也吸了同一種藥，這場失控的瘋狂之夜，才正要開始……",
+        "imdb": "6.3",
+        "rt": "94%",
+        "mc": "78",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 12970,
+            "lastChanged": "2026-12-03T11:02:31.231655+08:00"
+          },
+          "rt": {
+            "source": "mdblist",
+            "votes": 51,
+            "lastChanged": "2026-12-03T11:02:31.231655+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 4,
+            "lastChanged": "2026-12-03T11:02:31.231655+08:00"
+          }
+        },
+        "trailerKey": "iiveNbmO84s",
+        "cast": [
+          {
+            "name": "Milton Riche",
+            "char": "Romain",
+            "photo": null
+          },
+          {
+            "name": "Laurie Pavy",
+            "char": "Anaïs",
+            "photo": "https://image.tmdb.org/t/p/w500/57EDVRytDvtPZY4VWEVhiihRFp3.jpg"
+          },
+          {
+            "name": "Lucille Guillaume",
+            "char": "Julia",
+            "photo": "https://image.tmdb.org/t/p/w500/yh24zaBJKpmMkDphtHEvSDPgbVo.jpg"
+          },
+          {
+            "name": "Yovel Lewkowski",
+            "char": "Noa",
+            "photo": "https://image.tmdb.org/t/p/w500/d1pRevSrvKvHkkWEEmhf0oKhhwZ.jpg"
+          },
+          {
+            "name": "Sasha Rudakova",
+            "char": "Woman on the Road",
+            "photo": "https://image.tmdb.org/t/p/w500/do8PbErmBci7tY738FNy2dUBZxm.jpg"
+          },
+          {
+            "name": "Vincent Pasdermadjian",
+            "char": "Dealer",
+            "photo": "https://image.tmdb.org/t/p/w500/2yTeySmZND6gOCzIUG6O7twdNt4.jpg"
+          },
+          {
+            "name": "Jeremiah Bourgeois",
+            "char": "Voisin",
+            "photo": null
+          },
+          {
+            "name": "Najim Zeghoudi",
+            "char": "Ryan",
+            "photo": null
+          },
+          {
+            "name": "Valentine Goujon",
+            "char": "Samara",
+            "photo": null
+          },
+          {
+            "name": "Lyam Stiti",
+            "char": "Sekou",
+            "photo": null
+          },
+          {
+            "name": "Guillaume Daar Aliabiev",
+            "char": "Tom",
+            "photo": null
+          },
+          {
+            "name": "Gabriel Picq",
+            "char": "Pablo",
+            "photo": "https://image.tmdb.org/t/p/w500/agTaaILEn50fI7EJxq1kzxVJnbc.jpg"
+          },
+          {
+            "name": "Sami Abed",
+            "char": "Chauffeur VTC",
+            "photo": null
+          },
+          {
+            "name": "Coriane Alcalde",
+            "char": "Bar Manager",
+            "photo": null
+          },
+          {
+            "name": "Aurélie Moreau",
+            "char": "Underground Woman",
+            "photo": null
+          },
+          {
+            "name": "Jérémy Margallé",
+            "char": "Bicycle Man",
+            "photo": null
+          }
+        ],
+        "crew": [
+          {
+            "name": "David Moreau",
+            "job": "Director"
+          },
+          {
+            "name": "David Moreau",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 49816,
+        "status": "Released",
+        "origLang": "fr",
+        "origTitle": "MadS",
+        "platforms": [],
+        "popularity": 2.6656,
+        "imdbId": "tt28821371",
+        "countries": [
+          "France"
+        ],
+        "detail": {
+          "duration": 89,
+          "genres": [
+            "恐怖",
+            "驚悚"
+          ],
+          "synopsis": "十八歲的羅曼在派對前先到藥頭那裡試了一種來路不明的新藥，途中又讓路邊一名受傷的女子上車，沒想到她的舉止愈來愈詭異駭人，最後竟在他面前自殘身亡。驚魂未定的羅曼分不清這究竟是嗑藥後的幻覺還是現實，身體也開始不受控制地抽搐。而在派對上，安娜伊絲和好友茱莉亞也吸了同一種藥，這場失控的瘋狂之夜，才正要開始……",
+          "poster": "https://image.tmdb.org/t/p/w500/96kJeFhR3XaT7DwRHQw8k6TjeiT.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/8lL13GCrlOii2KvMaSom2rC16Zr.jpg",
+          "voteAverage": "6.4",
+          "trailerKey": "iiveNbmO84s",
+          "imdbId": "tt28821371",
+          "countries": [
+            "France"
+          ],
+          "cast": [
+            {
+              "name": "Milton Riche",
+              "char": "Romain",
+              "photo": null
+            },
+            {
+              "name": "Laurie Pavy",
+              "char": "Anaïs",
+              "photo": "https://image.tmdb.org/t/p/w500/57EDVRytDvtPZY4VWEVhiihRFp3.jpg"
+            },
+            {
+              "name": "Lucille Guillaume",
+              "char": "Julia",
+              "photo": "https://image.tmdb.org/t/p/w500/yh24zaBJKpmMkDphtHEvSDPgbVo.jpg"
+            },
+            {
+              "name": "Yovel Lewkowski",
+              "char": "Noa",
+              "photo": "https://image.tmdb.org/t/p/w500/d1pRevSrvKvHkkWEEmhf0oKhhwZ.jpg"
+            },
+            {
+              "name": "Sasha Rudakova",
+              "char": "Woman on the Road",
+              "photo": "https://image.tmdb.org/t/p/w500/do8PbErmBci7tY738FNy2dUBZxm.jpg"
+            },
+            {
+              "name": "Vincent Pasdermadjian",
+              "char": "Dealer",
+              "photo": "https://image.tmdb.org/t/p/w500/2yTeySmZND6gOCzIUG6O7twdNt4.jpg"
+            },
+            {
+              "name": "Jeremiah Bourgeois",
+              "char": "Voisin",
+              "photo": null
+            },
+            {
+              "name": "Najim Zeghoudi",
+              "char": "Ryan",
+              "photo": null
+            },
+            {
+              "name": "Valentine Goujon",
+              "char": "Samara",
+              "photo": null
+            },
+            {
+              "name": "Lyam Stiti",
+              "char": "Sekou",
+              "photo": null
+            },
+            {
+              "name": "Guillaume Daar Aliabiev",
+              "char": "Tom",
+              "photo": null
+            },
+            {
+              "name": "Gabriel Picq",
+              "char": "Pablo",
+              "photo": "https://image.tmdb.org/t/p/w500/agTaaILEn50fI7EJxq1kzxVJnbc.jpg"
+            },
+            {
+              "name": "Sami Abed",
+              "char": "Chauffeur VTC",
+              "photo": null
+            },
+            {
+              "name": "Coriane Alcalde",
+              "char": "Bar Manager",
+              "photo": null
+            },
+            {
+              "name": "Aurélie Moreau",
+              "char": "Underground Woman",
+              "photo": null
+            },
+            {
+              "name": "Jérémy Margallé",
+              "char": "Bicycle Man",
+              "photo": null
+            }
+          ],
+          "crew": [
+            {
+              "name": "David Moreau",
+              "job": "Director"
+            },
+            {
+              "name": "David Moreau",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 49816,
+          "status": "Released",
+          "origLang": "fr",
+          "origTitle": "MadS",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1262983?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1728590,
+        "titleZh": "無處安放我的雙眼",
+        "titleEn": "눈 둘 데가 없네",
+        "releaseDate": "2026-12-11",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-11",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/a6G0wThWrOPpHCIXSVbiR6l3xXs.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/5ejzX59SvGFWGlgBnfU35RCyf6U.jpg",
+        "voteAverage": "6.0",
+        "genre": [
+          "劇情"
+        ],
+        "duration": 73,
+        "synopsis": "",
+        "imdb": "6.8",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 72,
+            "lastChanged": "2026-12-04T12:46:35.464189+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "金珉禧",
+            "char": "Sanghee",
+            "photo": "https://image.tmdb.org/t/p/w500/zZ41nW0GJqesHB75hFP6qllPS9y.jpg"
+          },
+          {
+            "name": "최명길",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/n8VeHdbVtFz7YqagZDqKMomKTE3.jpg"
+          },
+          {
+            "name": "權海驍",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/3sCMSQVdY2mqYYq3jj4u9JWRoTt.jpg"
+          },
+          {
+            "name": "신석호",
+            "char": "Sangwon",
+            "photo": "https://image.tmdb.org/t/p/w500/j1i08iO4oEhsvIcF4Y16TMSiTL4.jpg"
+          },
+          {
+            "name": "朴美姬",
+            "char": "Juwon",
+            "photo": "https://image.tmdb.org/t/p/w500/bdXuvyt3IoWFCKJdBL2DeDdzSlK.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "洪常秀",
+            "job": "Director"
+          },
+          {
+            "name": "洪常秀",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ko",
+        "origTitle": "눈 둘 데가 없네",
+        "platforms": [],
+        "popularity": 1.636,
+        "imdbId": "tt43663820",
+        "countries": [
+          "South Korea"
+        ],
+        "detail": {
+          "duration": 73,
+          "genres": [
+            "劇情"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/a6G0wThWrOPpHCIXSVbiR6l3xXs.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/5ejzX59SvGFWGlgBnfU35RCyf6U.jpg",
+          "voteAverage": "6.0",
+          "trailerKey": null,
+          "imdbId": "tt43663820",
+          "countries": [
+            "South Korea"
+          ],
+          "cast": [
+            {
+              "name": "金珉禧",
+              "char": "Sanghee",
+              "photo": "https://image.tmdb.org/t/p/w500/zZ41nW0GJqesHB75hFP6qllPS9y.jpg"
+            },
+            {
+              "name": "최명길",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/n8VeHdbVtFz7YqagZDqKMomKTE3.jpg"
+            },
+            {
+              "name": "權海驍",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/3sCMSQVdY2mqYYq3jj4u9JWRoTt.jpg"
+            },
+            {
+              "name": "신석호",
+              "char": "Sangwon",
+              "photo": "https://image.tmdb.org/t/p/w500/j1i08iO4oEhsvIcF4Y16TMSiTL4.jpg"
+            },
+            {
+              "name": "朴美姬",
+              "char": "Juwon",
+              "photo": "https://image.tmdb.org/t/p/w500/bdXuvyt3IoWFCKJdBL2DeDdzSlK.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "洪常秀",
+              "job": "Director"
+            },
+            {
+              "name": "洪常秀",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ko",
+          "origTitle": "눈 둘 데가 없네",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1728590?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1769717,
+        "titleZh": "M.I.S.S.I.O.N. 歌劇般的潛入搜查官",
+        "titleEn": "M.I.S.S.I.O.N. 歌劇な潜入捜査官",
+        "releaseDate": "2026-12-11",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-11",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/mgP63ga07Eqc7KjFLFKgszcYGI1.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/2bBakSsFpnu6W8IKg6B1RJuDNeU.jpg",
+        "voteAverage": "",
+        "genre": [
+          "喜劇"
+        ],
+        "duration": 127,
+        "synopsis": "警視廳搜查三課的刑警松見奏多，接獲公安部的密令，必須潛入無人機炸彈案的嫌犯所藏身的「椿野藝術大學」進行調查。這所大學三年前還是女子大學，所以學生幾乎都是女生。為了不被發現是刑警，並能自然和女學生們打成一片，奏多只好扮女裝潛入校園。在和個性鮮明的學生們相處的過程中，比起調查行動，奏多反而更投入音樂劇的練習。然而在公演當天，事態急轉直下……究竟奏多是否能揭開炸彈犯的真面目呢？而音樂劇又將迎來什麼樣的結局？",
+        "imdb": "4.4",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 8,
+            "lastChanged": "2026-11-21T19:42:34.477642+08:00"
+          }
+        },
+        "trailerKey": "zo-Tm1rH9yI",
+        "cast": [
+          {
+            "name": "道枝駿佑",
+            "char": "Kanata Matsumi",
+            "photo": "https://image.tmdb.org/t/p/w500/aO4Y05pJPGQ5QwL1ahMAWZGYcNI.jpg"
+          },
+          {
+            "name": "久保史緒里",
+            "char": "Haruna Kirihara",
+            "photo": "https://image.tmdb.org/t/p/w500/ejAisLumalUEhMUuAvnlJAxNrbs.jpg"
+          },
+          {
+            "name": "渋谷凪咲",
+            "char": "Riko Koguma",
+            "photo": "https://image.tmdb.org/t/p/w500/pj7OoX34s52uIUNMZk0xOGBf99N.jpg"
+          },
+          {
+            "name": "石井杏奈",
+            "char": "Misuzu Tomoda",
+            "photo": "https://image.tmdb.org/t/p/w500/7RyHsLRa9dugovRBOrpz7T2thrv.jpg"
+          },
+          {
+            "name": "白本彩奈",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/gAOQpTz37hc23Es7GYGJd4PCjEC.jpg"
+          },
+          {
+            "name": "柴田杏花",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/5rwR4LNHyuC5xwGpd3zWaRKhOlu.jpg"
+          },
+          {
+            "name": "深田竜生",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/8SMO3r3WtuZlf0BUPYnQ4eQfMxz.jpg"
+          },
+          {
+            "name": "山崎紘菜",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/jYdDr58Np4D7qld63m2Ut1lE4Ed.jpg"
+          },
+          {
+            "name": "峯村リエ",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/1TB9VzsdRrvfUz3kZpOIRvQwc2i.jpg"
+          },
+          {
+            "name": "髙嶋政宏",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/rvq7e2oeDXTXLPnxcPhe34KTbA8.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "森ハヤシ",
+            "job": "Screenplay"
+          },
+          {
+            "name": "後藤庸介",
+            "job": "Director"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "M.I.S.S.I.O.N. 歌劇な潜入捜査官",
+        "platforms": [],
+        "popularity": 1.2174,
+        "imdbId": "tt46023662",
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 127,
+          "genres": [
+            "喜劇"
+          ],
+          "synopsis": "警視廳搜查三課的刑警松見奏多，接獲公安部的密令，必須潛入無人機炸彈案的嫌犯所藏身的「椿野藝術大學」進行調查。這所大學三年前還是女子大學，所以學生幾乎都是女生。為了不被發現是刑警，並能自然和女學生們打成一片，奏多只好扮女裝潛入校園。在和個性鮮明的學生們相處的過程中，比起調查行動，奏多反而更投入音樂劇的練習。然而在公演當天，事態急轉直下……究竟奏多是否能揭開炸彈犯的真面目呢？而音樂劇又將迎來什麼樣的結局？",
+          "poster": "https://image.tmdb.org/t/p/w500/mgP63ga07Eqc7KjFLFKgszcYGI1.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/2bBakSsFpnu6W8IKg6B1RJuDNeU.jpg",
+          "voteAverage": "",
+          "trailerKey": "zo-Tm1rH9yI",
+          "imdbId": "tt46023662",
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "道枝駿佑",
+              "char": "Kanata Matsumi",
+              "photo": "https://image.tmdb.org/t/p/w500/aO4Y05pJPGQ5QwL1ahMAWZGYcNI.jpg"
+            },
+            {
+              "name": "久保史緒里",
+              "char": "Haruna Kirihara",
+              "photo": "https://image.tmdb.org/t/p/w500/ejAisLumalUEhMUuAvnlJAxNrbs.jpg"
+            },
+            {
+              "name": "渋谷凪咲",
+              "char": "Riko Koguma",
+              "photo": "https://image.tmdb.org/t/p/w500/pj7OoX34s52uIUNMZk0xOGBf99N.jpg"
+            },
+            {
+              "name": "石井杏奈",
+              "char": "Misuzu Tomoda",
+              "photo": "https://image.tmdb.org/t/p/w500/7RyHsLRa9dugovRBOrpz7T2thrv.jpg"
+            },
+            {
+              "name": "白本彩奈",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/gAOQpTz37hc23Es7GYGJd4PCjEC.jpg"
+            },
+            {
+              "name": "柴田杏花",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/5rwR4LNHyuC5xwGpd3zWaRKhOlu.jpg"
+            },
+            {
+              "name": "深田竜生",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/8SMO3r3WtuZlf0BUPYnQ4eQfMxz.jpg"
+            },
+            {
+              "name": "山崎紘菜",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/jYdDr58Np4D7qld63m2Ut1lE4Ed.jpg"
+            },
+            {
+              "name": "峯村リエ",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/1TB9VzsdRrvfUz3kZpOIRvQwc2i.jpg"
+            },
+            {
+              "name": "髙嶋政宏",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/rvq7e2oeDXTXLPnxcPhe34KTbA8.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "森ハヤシ",
+              "job": "Screenplay"
+            },
+            {
+              "name": "後藤庸介",
+              "job": "Director"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "M.I.S.S.I.O.N. 歌劇な潜入捜査官",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1769717?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 8426,
+        "titleZh": "燕尾蝶",
+        "titleEn": "スワロウテイル",
+        "releaseDate": "2026-12-11",
+        "releaseYear": "1996",
+        "isRerelease": true,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-11",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/1kp5nO5XDHDFFrkEyKpD5Q1Y1kN.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1u0ivjKCXZULqQTUZiVjZOjkEiO.jpg",
+        "voteAverage": "7.5",
+        "genre": [
+          "劇情",
+          "犯罪",
+          "音樂",
+          "科幻"
+        ],
+        "duration": 148,
+        "synopsis": "日本電影大師岩井俊二世紀末寓言，25週年數位修復華麗再現，獻給泡沫經濟年代後的頹喪青年，浪漫歌詠淘金夢的破滅殞落。不久的未來，日圓成為世界上最強勢的貨幣。懷著發財夢的移民湧入日本，將這裡稱為「圓都」，日本人卻蔑稱他們為「圓盜」。居住在圓都的少女在母親死後，被有著美好歌聲的妓女「固力果」收留。兩人安居在廢棄修理站，並結識來自不同國家的圓盜。直到一卷磁帶的出現，讓眾人一夕致富，也走上了不同的道路...",
+        "imdb": "7.5",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 4970,
+            "lastChanged": "2026-12-10T11:33:13.223467+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "三上博史",
+            "char": "Feihong",
+            "photo": "https://image.tmdb.org/t/p/w500/haVdI3tBaC61PwBQo2wtZHkfs5J.jpg"
+          },
+          {
+            "name": "Chara",
+            "char": "Glico",
+            "photo": "https://image.tmdb.org/t/p/w500/67fsGUZHCCBCaE8Lg8mWQ4sSekV.jpg"
+          },
+          {
+            "name": "伊藤歩",
+            "char": "Ageha",
+            "photo": "https://image.tmdb.org/t/p/w500/5Lon3bBtHjiFCyNLpiDNI2oVinj.jpg"
+          },
+          {
+            "name": "江口洋介",
+            "char": "Ryou Ryanki",
+            "photo": "https://image.tmdb.org/t/p/w500/lRLNrQ4Nv4CdWxWwAUQsu3p3NGR.jpg"
+          },
+          {
+            "name": "許志安",
+            "char": "Maofu",
+            "photo": "https://image.tmdb.org/t/p/w500/pYqxA8Ei2Bhq6krt2GgBNlBGTDH.jpg"
+          },
+          {
+            "name": "渡部篤郎",
+            "char": "Ran",
+            "photo": "https://image.tmdb.org/t/p/w500/nhG7XVt3QfNgQQHnetBUJvfv79Q.jpg"
+          },
+          {
+            "name": "山口智子",
+            "char": "Shenmei",
+            "photo": "https://image.tmdb.org/t/p/w500/a6g8bSRKeKkFR7A1NP7mMTG3VSe.jpg"
+          },
+          {
+            "name": "大塚寧々",
+            "char": "Reiko",
+            "photo": "https://image.tmdb.org/t/p/w500/eqCzumnJgHbF2DRW1A1bcAOcrpt.jpg"
+          },
+          {
+            "name": "桃井薰",
+            "char": "Suzukino",
+            "photo": "https://image.tmdb.org/t/p/w500/909739lEJUtsUetp6nnyaT7Ez8H.jpg"
+          },
+          {
+            "name": "ミッキー・カーチス",
+            "char": "Doctor",
+            "photo": "https://image.tmdb.org/t/p/w500/qQ7MHzAqz01FSYc28Dz5rZO4RQi.jpg"
+          },
+          {
+            "name": "洞口依子",
+            "char": "Hoshino",
+            "photo": "https://image.tmdb.org/t/p/w500/geVL7HmyBMON2mxssXORYHiyTSq.jpg"
+          },
+          {
+            "name": "渡辺哲",
+            "char": "Katsushika Group Boss",
+            "photo": "https://image.tmdb.org/t/p/w500/6jjCW3g1uhvQwgP8QCI6voigLad.jpg"
+          },
+          {
+            "name": "塩見三省",
+            "char": "Kanji Sudo",
+            "photo": "https://image.tmdb.org/t/p/w500/lpQBvw2GvHDgT2KCGR27dSFSNWj.jpg"
+          },
+          {
+            "name": "Shiro Takehatsu",
+            "char": "Asakawa",
+            "photo": null
+          },
+          {
+            "name": "淺野忠信",
+            "char": "Customer in the Club",
+            "photo": "https://image.tmdb.org/t/p/w500/3CBpfGRcPq1jEeYr51TiOiNbZzT.jpg"
+          },
+          {
+            "name": "Ken Enomoto",
+            "char": "",
+            "photo": null
+          }
+        ],
+        "crew": [
+          {
+            "name": "岩井俊二",
+            "job": "Director"
+          },
+          {
+            "name": "岩井俊二",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "スワロウテイル",
+        "platforms": [],
+        "popularity": 3.0895,
+        "imdbId": "tt0117797",
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 148,
+          "genres": [
+            "劇情",
+            "犯罪",
+            "音樂",
+            "科幻"
+          ],
+          "synopsis": "日本電影大師岩井俊二世紀末寓言，25週年數位修復華麗再現，獻給泡沫經濟年代後的頹喪青年，浪漫歌詠淘金夢的破滅殞落。不久的未來，日圓成為世界上最強勢的貨幣。懷著發財夢的移民湧入日本，將這裡稱為「圓都」，日本人卻蔑稱他們為「圓盜」。居住在圓都的少女在母親死後，被有著美好歌聲的妓女「固力果」收留。兩人安居在廢棄修理站，並結識來自不同國家的圓盜。直到一卷磁帶的出現，讓眾人一夕致富，也走上了不同的道路...",
+          "poster": "https://image.tmdb.org/t/p/w500/1kp5nO5XDHDFFrkEyKpD5Q1Y1kN.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/1u0ivjKCXZULqQTUZiVjZOjkEiO.jpg",
+          "voteAverage": "7.5",
+          "trailerKey": null,
+          "imdbId": "tt0117797",
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "三上博史",
+              "char": "Feihong",
+              "photo": "https://image.tmdb.org/t/p/w500/haVdI3tBaC61PwBQo2wtZHkfs5J.jpg"
+            },
+            {
+              "name": "Chara",
+              "char": "Glico",
+              "photo": "https://image.tmdb.org/t/p/w500/67fsGUZHCCBCaE8Lg8mWQ4sSekV.jpg"
+            },
+            {
+              "name": "伊藤歩",
+              "char": "Ageha",
+              "photo": "https://image.tmdb.org/t/p/w500/5Lon3bBtHjiFCyNLpiDNI2oVinj.jpg"
+            },
+            {
+              "name": "江口洋介",
+              "char": "Ryou Ryanki",
+              "photo": "https://image.tmdb.org/t/p/w500/lRLNrQ4Nv4CdWxWwAUQsu3p3NGR.jpg"
+            },
+            {
+              "name": "許志安",
+              "char": "Maofu",
+              "photo": "https://image.tmdb.org/t/p/w500/pYqxA8Ei2Bhq6krt2GgBNlBGTDH.jpg"
+            },
+            {
+              "name": "渡部篤郎",
+              "char": "Ran",
+              "photo": "https://image.tmdb.org/t/p/w500/nhG7XVt3QfNgQQHnetBUJvfv79Q.jpg"
+            },
+            {
+              "name": "山口智子",
+              "char": "Shenmei",
+              "photo": "https://image.tmdb.org/t/p/w500/a6g8bSRKeKkFR7A1NP7mMTG3VSe.jpg"
+            },
+            {
+              "name": "大塚寧々",
+              "char": "Reiko",
+              "photo": "https://image.tmdb.org/t/p/w500/eqCzumnJgHbF2DRW1A1bcAOcrpt.jpg"
+            },
+            {
+              "name": "桃井薰",
+              "char": "Suzukino",
+              "photo": "https://image.tmdb.org/t/p/w500/909739lEJUtsUetp6nnyaT7Ez8H.jpg"
+            },
+            {
+              "name": "ミッキー・カーチス",
+              "char": "Doctor",
+              "photo": "https://image.tmdb.org/t/p/w500/qQ7MHzAqz01FSYc28Dz5rZO4RQi.jpg"
+            },
+            {
+              "name": "洞口依子",
+              "char": "Hoshino",
+              "photo": "https://image.tmdb.org/t/p/w500/geVL7HmyBMON2mxssXORYHiyTSq.jpg"
+            },
+            {
+              "name": "渡辺哲",
+              "char": "Katsushika Group Boss",
+              "photo": "https://image.tmdb.org/t/p/w500/6jjCW3g1uhvQwgP8QCI6voigLad.jpg"
+            },
+            {
+              "name": "塩見三省",
+              "char": "Kanji Sudo",
+              "photo": "https://image.tmdb.org/t/p/w500/lpQBvw2GvHDgT2KCGR27dSFSNWj.jpg"
+            },
+            {
+              "name": "Shiro Takehatsu",
+              "char": "Asakawa",
+              "photo": null
+            },
+            {
+              "name": "淺野忠信",
+              "char": "Customer in the Club",
+              "photo": "https://image.tmdb.org/t/p/w500/3CBpfGRcPq1jEeYr51TiOiNbZzT.jpg"
+            },
+            {
+              "name": "Ken Enomoto",
+              "char": "",
+              "photo": null
+            }
+          ],
+          "crew": [
+            {
+              "name": "岩井俊二",
+              "job": "Director"
+            },
+            {
+              "name": "岩井俊二",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "スワロウテイル",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/8426?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
       {
         "id": 11553,
         "titleZh": "千禧曼波",
@@ -5748,7 +7542,7 @@
           }
         ],
         "budget": 90000000,
-        "revenue": 75233000,
+        "revenue": 92567860,
         "status": "Released",
         "origLang": "en",
         "origTitle": "Focker In-Law",
@@ -5866,7 +7660,7 @@
             }
           ],
           "budget": 90000000,
-          "revenue": 75233000,
+          "revenue": 92567860,
           "status": "Released",
           "origLang": "en",
           "origTitle": "Focker In-Law",
@@ -7124,7 +8918,7 @@
         "ratingMeta": {
           "rt": {
             "source": "mdblist",
-            "votes": 204,
+            "votes": 211,
             "lastChanged": "2026-12-06T16:05:29.535676+08:00"
           },
           "mc": {
@@ -9012,7 +10806,7 @@
             "photo": "https://image.tmdb.org/t/p/w500/upq4ba9D8GgejWkI5tRVzze2yZV.jpg"
           },
           {
-            "name": "తమన్నా భాటియా",
+            "name": "Tamannaah Bhatia",
             "char": "Avanthika",
             "photo": "https://image.tmdb.org/t/p/w500/t4WYoKiFAyO1Rhjv7O03EKmJHp4.jpg"
           },
@@ -9130,7 +10924,7 @@
               "photo": "https://image.tmdb.org/t/p/w500/upq4ba9D8GgejWkI5tRVzze2yZV.jpg"
             },
             {
-              "name": "తమన్నా భాటియా",
+              "name": "Tamannaah Bhatia",
               "char": "Avanthika",
               "photo": "https://image.tmdb.org/t/p/w500/t4WYoKiFAyO1Rhjv7O03EKmJHp4.jpg"
             },
@@ -13163,16 +14957,16 @@
         ],
         "crew": [
           {
-            "name": "Manuel Bauer",
+            "name": "Barbara Miller",
+            "job": "Director"
+          },
+          {
+            "name": "Barbara Miller",
             "job": "Writer"
           },
           {
             "name": "Philip Delaquis",
             "job": "Director"
-          },
-          {
-            "name": "Philip Delaquis",
-            "job": "Writer"
           }
         ],
         "budget": 0,
@@ -13211,16 +15005,16 @@
           ],
           "crew": [
             {
-              "name": "Manuel Bauer",
+              "name": "Barbara Miller",
+              "job": "Director"
+            },
+            {
+              "name": "Barbara Miller",
               "job": "Writer"
             },
             {
               "name": "Philip Delaquis",
               "job": "Director"
-            },
-            {
-              "name": "Philip Delaquis",
-              "job": "Writer"
             }
           ],
           "budget": 0,
@@ -18702,1800 +20496,6 @@
     ],
     "soon": [
       {
-        "id": 1381071,
-        "titleZh": "哥吉拉-0.0",
-        "titleEn": "ゴジラ-0.0",
-        "releaseDate": "2026-12-11",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-11",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/smf7tL7UcRPfFSeFTbvii9sgNlp.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
-        "voteAverage": "7.6",
-        "genre": [
-          "科幻",
-          "恐怖",
-          "動作"
-        ],
-        "duration": 140,
-        "synopsis": "戰爭讓日本歸零，而哥吉拉將一切推向負數深淵。兩年過去，日本歷經無數艱難掙扎，努力重建家園，終於一步步找回原本的日常。就在人類好不容易守住得來不易的和平之際，新的威脅驟然襲來，瞬間粉碎了希望。",
-        "imdb": "",
-        "rt": "91%",
-        "mc": "74",
-        "ratingMeta": {
-          "rt": {
-            "source": "mdblist",
-            "votes": 229,
-            "lastChanged": "2026-11-24T10:32:53.502312+08:00"
-          },
-          "mc": {
-            "source": "mdblist",
-            "votes": 44,
-            "lastChanged": "2026-11-06T19:28:46.924765+08:00"
-          }
-        },
-        "trailerKey": "ej4rt2o9OlA",
-        "cast": [
-          {
-            "name": "神木隆之介",
-            "char": "Kōichi Shikishima",
-            "photo": "https://image.tmdb.org/t/p/w500/ut7ewXjdgUmgkhJ1EtbOo9tbc7s.jpg"
-          },
-          {
-            "name": "濱邊美波",
-            "char": "Noriko Shikishima",
-            "photo": "https://image.tmdb.org/t/p/w500/eQN8N2chINckvQDiNqzDXI0v9vN.jpg"
-          },
-          {
-            "name": "吉岡秀隆",
-            "char": "Kenji Noda",
-            "photo": "https://image.tmdb.org/t/p/w500/xWNS6qStVthhWoxmKDfNS729BjJ.jpg"
-          },
-          {
-            "name": "田中泯",
-            "char": "Kanji Murakami",
-            "photo": "https://image.tmdb.org/t/p/w500/bXmBnejA48Da7LzLdJqTKSVPCwd.jpg"
-          },
-          {
-            "name": "長澤雅美",
-            "char": "Makoto Aoyama",
-            "photo": "https://image.tmdb.org/t/p/w500/yvHhfDOral1DeyBRSzpxsoHz60t.jpg"
-          },
-          {
-            "name": "山田裕貴",
-            "char": "Shiro Mizushima",
-            "photo": "https://image.tmdb.org/t/p/w500/1oRe8UYddBYzyqAjlSwMTIFgg4K.jpg"
-          },
-          {
-            "name": "佐佐木藏之介",
-            "char": "Seiji Akitsu",
-            "photo": "https://image.tmdb.org/t/p/w500/lPDKfLKIKDCBdqig3uhYnPjwY5h.jpg"
-          },
-          {
-            "name": "安藤櫻",
-            "char": "Sumiko Ōta",
-            "photo": "https://image.tmdb.org/t/p/w500/k2R2ryEFEuUe2f3Dsd5yH8aRdqV.jpg"
-          },
-          {
-            "name": "國村隼",
-            "char": "Dr. Ogata",
-            "photo": "https://image.tmdb.org/t/p/w500/zC0GbuXQGPur7i8AkdPUWedmDKz.jpg"
-          },
-          {
-            "name": "田中美央",
-            "char": "Captain Tatsuo Hotta",
-            "photo": "https://image.tmdb.org/t/p/w500/4dXKZqcF1K6n6yVAGVVRlsc1RU0.jpg"
-          },
-          {
-            "name": "永谷咲笑",
-            "char": "Akiko Shikishima",
-            "photo": "https://image.tmdb.org/t/p/w500/tfHWenV2BLQ7qfr6mbHIeFrETFT.jpg"
-          },
-          {
-            "name": "青木崇高",
-            "char": "Sosaku Tachibana",
-            "photo": "https://image.tmdb.org/t/p/w500/l5GdFPBBz717Kiimyqp5ieaglVo.jpg"
-          },
-          {
-            "name": "前原滉",
-            "char": "Akira Hagiwara",
-            "photo": "https://image.tmdb.org/t/p/w500/fpcOA4a1kJ5lFK8iUaWIEhoenhk.jpg"
-          },
-          {
-            "name": "飯田基祐",
-            "char": "Akio Itagaki",
-            "photo": "https://image.tmdb.org/t/p/w500/iPz9FYCpT1XdUtBCE7qTiOD9dFx.jpg"
-          },
-          {
-            "name": "水橋研二",
-            "char": "Kunio Tsuruno",
-            "photo": "https://image.tmdb.org/t/p/w500/2ydE4b4j3gFmx7kPPrGOuVyM4DX.jpg"
-          },
-          {
-            "name": "奧野瑛太",
-            "char": "Heikichi Tokiwa",
-            "photo": "https://image.tmdb.org/t/p/w500/fgtXphm3vU3MYulHbmTTObJQQON.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "山崎貴",
-            "job": "Director"
-          },
-          {
-            "name": "山崎貴",
-            "job": "Writer"
-          }
-        ],
-        "budget": 15000000,
-        "revenue": 125400000,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "ゴジラ-0.0",
-        "platforms": [],
-        "popularity": 51.1164,
-        "imdbId": "tt34384661",
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 140,
-          "genres": [
-            "科幻",
-            "恐怖",
-            "動作"
-          ],
-          "synopsis": "戰爭讓日本歸零，而哥吉拉將一切推向負數深淵。兩年過去，日本歷經無數艱難掙扎，努力重建家園，終於一步步找回原本的日常。就在人類好不容易守住得來不易的和平之際，新的威脅驟然襲來，瞬間粉碎了希望。",
-          "poster": "https://image.tmdb.org/t/p/w500/smf7tL7UcRPfFSeFTbvii9sgNlp.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/oqrYIDH4tvfEzPe1yqT4jzmAWHQ.jpg",
-          "voteAverage": "7.6",
-          "trailerKey": "ej4rt2o9OlA",
-          "imdbId": "tt34384661",
-          "countries": [
-            "Japan"
-          ],
-          "cast": [
-            {
-              "name": "神木隆之介",
-              "char": "Kōichi Shikishima",
-              "photo": "https://image.tmdb.org/t/p/w500/ut7ewXjdgUmgkhJ1EtbOo9tbc7s.jpg"
-            },
-            {
-              "name": "濱邊美波",
-              "char": "Noriko Shikishima",
-              "photo": "https://image.tmdb.org/t/p/w500/eQN8N2chINckvQDiNqzDXI0v9vN.jpg"
-            },
-            {
-              "name": "吉岡秀隆",
-              "char": "Kenji Noda",
-              "photo": "https://image.tmdb.org/t/p/w500/xWNS6qStVthhWoxmKDfNS729BjJ.jpg"
-            },
-            {
-              "name": "田中泯",
-              "char": "Kanji Murakami",
-              "photo": "https://image.tmdb.org/t/p/w500/bXmBnejA48Da7LzLdJqTKSVPCwd.jpg"
-            },
-            {
-              "name": "長澤雅美",
-              "char": "Makoto Aoyama",
-              "photo": "https://image.tmdb.org/t/p/w500/yvHhfDOral1DeyBRSzpxsoHz60t.jpg"
-            },
-            {
-              "name": "山田裕貴",
-              "char": "Shiro Mizushima",
-              "photo": "https://image.tmdb.org/t/p/w500/1oRe8UYddBYzyqAjlSwMTIFgg4K.jpg"
-            },
-            {
-              "name": "佐佐木藏之介",
-              "char": "Seiji Akitsu",
-              "photo": "https://image.tmdb.org/t/p/w500/lPDKfLKIKDCBdqig3uhYnPjwY5h.jpg"
-            },
-            {
-              "name": "安藤櫻",
-              "char": "Sumiko Ōta",
-              "photo": "https://image.tmdb.org/t/p/w500/k2R2ryEFEuUe2f3Dsd5yH8aRdqV.jpg"
-            },
-            {
-              "name": "國村隼",
-              "char": "Dr. Ogata",
-              "photo": "https://image.tmdb.org/t/p/w500/zC0GbuXQGPur7i8AkdPUWedmDKz.jpg"
-            },
-            {
-              "name": "田中美央",
-              "char": "Captain Tatsuo Hotta",
-              "photo": "https://image.tmdb.org/t/p/w500/4dXKZqcF1K6n6yVAGVVRlsc1RU0.jpg"
-            },
-            {
-              "name": "永谷咲笑",
-              "char": "Akiko Shikishima",
-              "photo": "https://image.tmdb.org/t/p/w500/tfHWenV2BLQ7qfr6mbHIeFrETFT.jpg"
-            },
-            {
-              "name": "青木崇高",
-              "char": "Sosaku Tachibana",
-              "photo": "https://image.tmdb.org/t/p/w500/l5GdFPBBz717Kiimyqp5ieaglVo.jpg"
-            },
-            {
-              "name": "前原滉",
-              "char": "Akira Hagiwara",
-              "photo": "https://image.tmdb.org/t/p/w500/fpcOA4a1kJ5lFK8iUaWIEhoenhk.jpg"
-            },
-            {
-              "name": "飯田基祐",
-              "char": "Akio Itagaki",
-              "photo": "https://image.tmdb.org/t/p/w500/iPz9FYCpT1XdUtBCE7qTiOD9dFx.jpg"
-            },
-            {
-              "name": "水橋研二",
-              "char": "Kunio Tsuruno",
-              "photo": "https://image.tmdb.org/t/p/w500/2ydE4b4j3gFmx7kPPrGOuVyM4DX.jpg"
-            },
-            {
-              "name": "奧野瑛太",
-              "char": "Heikichi Tokiwa",
-              "photo": "https://image.tmdb.org/t/p/w500/fgtXphm3vU3MYulHbmTTObJQQON.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "山崎貴",
-              "job": "Director"
-            },
-            {
-              "name": "山崎貴",
-              "job": "Writer"
-            }
-          ],
-          "budget": 15000000,
-          "revenue": 125400000,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "ゴジラ-0.0",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1381071?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 88811,
-        "titleZh": "南國再見，南國",
-        "titleEn": "南國再見，南國",
-        "releaseDate": "2026-12-11",
-        "releaseYear": "1998",
-        "isRerelease": true,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-11",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/wDGJY29iBwGq1sVyralib1erOe0.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/lE2DD3iEfKuQpKDG0xtLbMhlEpf.jpg",
-        "voteAverage": "6.9",
-        "genre": [
-          "犯罪",
-          "劇情"
-        ],
-        "duration": 116,
-        "synopsis": "30多歲的流氓小高是幫派的賭場經理，未來想開間餐廳。他顧家、講情義、有理想，活像個新社會裡的舊人物，有別於他身邊的小跟班，他們是躁動的新一代。小高總是為他人牽絆而奔波忙碌，幫派、老家兩頭燒，最終事業無成，婚姻無望。本片不僅是侯孝賢跨入現代之作，亦是林強、雷光夏、濁水溪公社以音樂闖蕩世紀末的經典作品。",
-        "imdb": "7.2",
-        "rt": "100%",
-        "mc": "",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 1988,
-            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
-          },
-          "rt": {
-            "source": "mdblist",
-            "votes": 6,
-            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
-          }
-        },
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "高捷",
-            "char": "Kao",
-            "photo": "https://image.tmdb.org/t/p/w500/5LNoMhNZMRQtrbPSSokBzTzt5Og.jpg"
-          },
-          {
-            "name": "林強",
-            "char": "Flatty",
-            "photo": "https://image.tmdb.org/t/p/w500/86K1ZzLANr8CtiyIEg2L4tkqwA4.jpg"
-          },
-          {
-            "name": "魏筱惠",
-            "char": "Hui",
-            "photo": "https://image.tmdb.org/t/p/w500/ljU5G7E1Z2k65tQMParpGmdmrAG.jpg"
-          },
-          {
-            "name": "伊能靜",
-            "char": "Pretzel",
-            "photo": "https://image.tmdb.org/t/p/w500/38ONKnYl24JoBeUqffSFPOUyHWs.jpg"
-          },
-          {
-            "name": "Hsu Kuei-ying",
-            "char": "Ying",
-            "photo": "https://image.tmdb.org/t/p/w500/kzsEvJmFvbiJhas7lv2NBIbLzFG.jpg"
-          },
-          {
-            "name": "Lien Pi-tung",
-            "char": "Tung",
-            "photo": "https://image.tmdb.org/t/p/w500/yAKbpQ0bUIUUd9XRTOCXVPF7vdN.jpg"
-          },
-          {
-            "name": "雷鳴",
-            "char": "Hsing's Father",
-            "photo": "https://image.tmdb.org/t/p/w500/3yIOflOV3oCH7PcY1QwVxbowNSy.jpg"
-          },
-          {
-            "name": "Go Ming",
-            "char": "Ming",
-            "photo": null
-          },
-          {
-            "name": "Shih-huang Chen",
-            "char": "Flatty's Uncle",
-            "photo": null
-          },
-          {
-            "name": "Kuei Li",
-            "char": "Brother Xu",
-            "photo": null
-          },
-          {
-            "name": "Li Tian-Lu",
-            "char": "Pig Owner",
-            "photo": "https://image.tmdb.org/t/p/w500/5KlI3SDu3IW3mSJHDgZjn6OeMBG.jpg"
-          },
-          {
-            "name": "金介文",
-            "char": "Hsi",
-            "photo": "https://image.tmdb.org/t/p/w500/lZWdwrjVBlkWoRcm9PrNUBQgmLX.jpg"
-          },
-          {
-            "name": "Lei Wu",
-            "char": "Kao's Father",
-            "photo": "https://image.tmdb.org/t/p/w500/z1Aw5fyYAND8EOthud6gbIV22rk.jpg"
-          },
-          {
-            "name": "雷明",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/AnodV7zeVSo2k7RkPft2IvLYSzX.jpg"
-          },
-          {
-            "name": "Li Tian-Lu",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/5KlI3SDu3IW3mSJHDgZjn6OeMBG.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "侯孝賢",
-            "job": "Director"
-          },
-          {
-            "name": "朱天文",
-            "job": "Screenplay"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "zh",
-        "origTitle": "南國再見，南國",
-        "platforms": [],
-        "popularity": 1.7779,
-        "imdbId": "tt0117151",
-        "countries": [
-          "Taiwan",
-          "Japan"
-        ],
-        "detail": {
-          "duration": 116,
-          "genres": [
-            "犯罪",
-            "劇情"
-          ],
-          "synopsis": "30多歲的流氓小高是幫派的賭場經理，未來想開間餐廳。他顧家、講情義、有理想，活像個新社會裡的舊人物，有別於他身邊的小跟班，他們是躁動的新一代。小高總是為他人牽絆而奔波忙碌，幫派、老家兩頭燒，最終事業無成，婚姻無望。本片不僅是侯孝賢跨入現代之作，亦是林強、雷光夏、濁水溪公社以音樂闖蕩世紀末的經典作品。",
-          "poster": "https://image.tmdb.org/t/p/w500/wDGJY29iBwGq1sVyralib1erOe0.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/lE2DD3iEfKuQpKDG0xtLbMhlEpf.jpg",
-          "voteAverage": "6.9",
-          "trailerKey": null,
-          "imdbId": "tt0117151",
-          "countries": [
-            "Taiwan",
-            "Japan"
-          ],
-          "cast": [
-            {
-              "name": "高捷",
-              "char": "Kao",
-              "photo": "https://image.tmdb.org/t/p/w500/5LNoMhNZMRQtrbPSSokBzTzt5Og.jpg"
-            },
-            {
-              "name": "林強",
-              "char": "Flatty",
-              "photo": "https://image.tmdb.org/t/p/w500/86K1ZzLANr8CtiyIEg2L4tkqwA4.jpg"
-            },
-            {
-              "name": "魏筱惠",
-              "char": "Hui",
-              "photo": "https://image.tmdb.org/t/p/w500/ljU5G7E1Z2k65tQMParpGmdmrAG.jpg"
-            },
-            {
-              "name": "伊能靜",
-              "char": "Pretzel",
-              "photo": "https://image.tmdb.org/t/p/w500/38ONKnYl24JoBeUqffSFPOUyHWs.jpg"
-            },
-            {
-              "name": "Hsu Kuei-ying",
-              "char": "Ying",
-              "photo": "https://image.tmdb.org/t/p/w500/kzsEvJmFvbiJhas7lv2NBIbLzFG.jpg"
-            },
-            {
-              "name": "Lien Pi-tung",
-              "char": "Tung",
-              "photo": "https://image.tmdb.org/t/p/w500/yAKbpQ0bUIUUd9XRTOCXVPF7vdN.jpg"
-            },
-            {
-              "name": "雷鳴",
-              "char": "Hsing's Father",
-              "photo": "https://image.tmdb.org/t/p/w500/3yIOflOV3oCH7PcY1QwVxbowNSy.jpg"
-            },
-            {
-              "name": "Go Ming",
-              "char": "Ming",
-              "photo": null
-            },
-            {
-              "name": "Shih-huang Chen",
-              "char": "Flatty's Uncle",
-              "photo": null
-            },
-            {
-              "name": "Kuei Li",
-              "char": "Brother Xu",
-              "photo": null
-            },
-            {
-              "name": "Li Tian-Lu",
-              "char": "Pig Owner",
-              "photo": "https://image.tmdb.org/t/p/w500/5KlI3SDu3IW3mSJHDgZjn6OeMBG.jpg"
-            },
-            {
-              "name": "金介文",
-              "char": "Hsi",
-              "photo": "https://image.tmdb.org/t/p/w500/lZWdwrjVBlkWoRcm9PrNUBQgmLX.jpg"
-            },
-            {
-              "name": "Lei Wu",
-              "char": "Kao's Father",
-              "photo": "https://image.tmdb.org/t/p/w500/z1Aw5fyYAND8EOthud6gbIV22rk.jpg"
-            },
-            {
-              "name": "雷明",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/AnodV7zeVSo2k7RkPft2IvLYSzX.jpg"
-            },
-            {
-              "name": "Li Tian-Lu",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/5KlI3SDu3IW3mSJHDgZjn6OeMBG.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "侯孝賢",
-              "job": "Director"
-            },
-            {
-              "name": "朱天文",
-              "job": "Screenplay"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "zh",
-          "origTitle": "南國再見，南國",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/88811?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 629704,
-        "titleZh": "紐約古書店尋寶記",
-        "titleEn": "The Booksellers",
-        "releaseDate": "2026-12-11",
-        "releaseYear": "2020",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-11",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/9IU7Vp0opNCBCAoKkhbjVoWNwyV.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/dBOHnvQxiONQslgiE3tJIPxnOh0.jpg",
-        "voteAverage": "7.0",
-        "genre": [
-          "紀錄"
-        ],
-        "duration": 99,
-        "synopsis": "在紐約一間間堆滿古書的老店裡，沉睡著珍稀初版本、作家親筆手稿、古老地圖，以及跨越數百年的歷史祕密。珍本書商既是學者，也是偵探與尋寶人。他們穿梭於古書店、拍賣會、私人收藏室與國際古籍書展之間，從紙張、裝幀、簽名及流傳紀錄中抽絲剝繭，只為辨認一本書真正的身世與價值。從達文西的天價手稿、波赫士的親筆文字，到鑲滿珠寶的裝幀書、附有長毛象毛皮的極地探險紀錄，每一次翻頁，都可能揭開一段意想不到的歷史。然而，在網路交易、電子閱讀與城市變遷的衝擊下，傳統古書店正逐漸消失。當書籍不再只是閱讀的載體，誰來守護它們承載的記憶，並為紙本書尋找下一個世代？",
-        "imdb": "6.9",
-        "rt": "90%",
-        "mc": "71",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 2403,
-            "lastChanged": "2026-10-17T19:09:15.872157+08:00"
-          },
-          "rt": {
-            "source": "mdblist",
-            "votes": 63,
-            "lastChanged": "2026-10-17T19:09:15.872157+08:00"
-          },
-          "mc": {
-            "source": "mdblist",
-            "votes": 16,
-            "lastChanged": "2026-10-17T19:09:15.872157+08:00"
-          }
-        },
-        "trailerKey": "AqJdepMrh9Y",
-        "cast": [
-          {
-            "name": "Parker Posey",
-            "char": "Self (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/eWZbjpBmdW4nb2Fo3ekqABGqpzm.jpg"
-          },
-          {
-            "name": "芙蘭·雷伯維茲",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/ivFaoK9TTJAqXsEzHCEddKsw5Pq.jpg"
-          },
-          {
-            "name": "Gay Talese",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/lHlFRrB9eCsqEwJAXnVTIy5OZvy.jpg"
-          },
-          {
-            "name": "Susan Benne",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/zL5UtQK7QiromTKVx5CXpMhxi7U.jpg"
-          },
-          {
-            "name": "David Bergman",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/3PS2YA0ZYtniiLpTg9kamo8IC6P.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "D.W. Young",
-            "job": "Director"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "en",
-        "origTitle": "The Booksellers",
-        "platforms": [],
-        "popularity": 0.9548,
-        "imdbId": "tt9355194",
-        "countries": [
-          "United States"
-        ],
-        "detail": {
-          "duration": 99,
-          "genres": [
-            "紀錄"
-          ],
-          "synopsis": "在紐約一間間堆滿古書的老店裡，沉睡著珍稀初版本、作家親筆手稿、古老地圖，以及跨越數百年的歷史祕密。珍本書商既是學者，也是偵探與尋寶人。他們穿梭於古書店、拍賣會、私人收藏室與國際古籍書展之間，從紙張、裝幀、簽名及流傳紀錄中抽絲剝繭，只為辨認一本書真正的身世與價值。從達文西的天價手稿、波赫士的親筆文字，到鑲滿珠寶的裝幀書、附有長毛象毛皮的極地探險紀錄，每一次翻頁，都可能揭開一段意想不到的歷史。然而，在網路交易、電子閱讀與城市變遷的衝擊下，傳統古書店正逐漸消失。當書籍不再只是閱讀的載體，誰來守護它們承載的記憶，並為紙本書尋找下一個世代？",
-          "poster": "https://image.tmdb.org/t/p/w500/9IU7Vp0opNCBCAoKkhbjVoWNwyV.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/dBOHnvQxiONQslgiE3tJIPxnOh0.jpg",
-          "voteAverage": "7.0",
-          "trailerKey": "AqJdepMrh9Y",
-          "imdbId": "tt9355194",
-          "countries": [
-            "United States"
-          ],
-          "cast": [
-            {
-              "name": "Parker Posey",
-              "char": "Self (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/eWZbjpBmdW4nb2Fo3ekqABGqpzm.jpg"
-            },
-            {
-              "name": "芙蘭·雷伯維茲",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/ivFaoK9TTJAqXsEzHCEddKsw5Pq.jpg"
-            },
-            {
-              "name": "Gay Talese",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/lHlFRrB9eCsqEwJAXnVTIy5OZvy.jpg"
-            },
-            {
-              "name": "Susan Benne",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/zL5UtQK7QiromTKVx5CXpMhxi7U.jpg"
-            },
-            {
-              "name": "David Bergman",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/3PS2YA0ZYtniiLpTg9kamo8IC6P.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "D.W. Young",
-              "job": "Director"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "en",
-          "origTitle": "The Booksellers",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/629704?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1244809,
-        "titleZh": "暴雪",
-        "titleEn": "폭설",
-        "releaseDate": "2026-12-11",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-11",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/vEqjtmwUpKtqYKW9bZHYzCPZRgV.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/3UXmXTfkekS0Dchl8iIqK7XJt0t.jpg",
-        "voteAverage": "7.5",
-        "genre": [
-          "驚悚",
-          "懸疑",
-          "劇情"
-        ],
-        "duration": 89,
-        "synopsis": "一座位在偏遠山區的車站，任職多年的站長甲洙，原本只要完成最後一天工作，就能迎接退休生活。然而，一場突如其來的暴雪使交通全面受阻，接班人遲遲未能抵達，整座車站也逐漸陷入與外界隔絕的孤立處境。直到隔天，自稱是新任站務員的玄宅終於現身，沒想到在兩人進行職務交接之際，竟意外在鐵路隧道內發現一具來路不明的屍體！當暴雪封鎖所有退路，隱藏在這座孤立車站裡的驚人真相，也將逐步浮出水面……",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": "gFp2Am3-YWI",
-        "cast": [
-          {
-            "name": "金倫奭",
-            "char": "Jung Gap-su",
-            "photo": "https://image.tmdb.org/t/p/w500/kScVbOdmlQC8Og8NoTn0UEE1Cq7.jpg"
-          },
-          {
-            "name": "具教煥",
-            "char": "Lee Hyun-taek",
-            "photo": "https://image.tmdb.org/t/p/w500/aFwCpSKPGFqoiTStY6ljXnD5CwH.jpg"
-          },
-          {
-            "name": "樸修榮",
-            "char": "Choi Seong-bok",
-            "photo": "https://image.tmdb.org/t/p/w500/vU5h0gFAjevSKURZ9ZWImn1Zhmi.jpg"
-          },
-          {
-            "name": "盧允瑞",
-            "char": "Yang Sun-woo",
-            "photo": "https://image.tmdb.org/t/p/w500/A67wGhTozfav5saZ1Umi5f98Ezb.jpg"
-          },
-          {
-            "name": "곽민규",
-            "char": "Lee Hyun-taek",
-            "photo": "https://image.tmdb.org/t/p/w500/1YQosUxoE9TPduljeQ9Fb7BRksZ.jpg"
-          },
-          {
-            "name": "승형배",
-            "char": "Deputy Director Lee",
-            "photo": null
-          },
-          {
-            "name": "홍석빈",
-            "char": "Chief of Police Box",
-            "photo": "https://image.tmdb.org/t/p/w500/mg96cgjopaO2fB30ZU7x5vXgAtk.jpg"
-          },
-          {
-            "name": "이한솔",
-            "char": "Paramedic",
-            "photo": "https://image.tmdb.org/t/p/w500/tLWKqY1JPtKsWJAEBzveMmFq68u.jpg"
-          },
-          {
-            "name": "박도현",
-            "char": "Paramedic",
-            "photo": null
-          },
-          {
-            "name": "유재연",
-            "char": "Passenger",
-            "photo": null
-          },
-          {
-            "name": "최은경",
-            "char": "Passenger",
-            "photo": "https://image.tmdb.org/t/p/w500/t0bNBgHwE4ULe2rPhnKomCTF6rb.jpg"
-          },
-          {
-            "name": "하진철",
-            "char": "Passenger",
-            "photo": "https://image.tmdb.org/t/p/w500/d67bBCnHbqXRJvk299w4GeSEGBN.jpg"
-          },
-          {
-            "name": "고나영",
-            "char": "Passenger",
-            "photo": "https://image.tmdb.org/t/p/w500/ic1L2iYcy63TNgjWSU5DPl1MNaB.jpg"
-          },
-          {
-            "name": "이동찬",
-            "char": "Passenger",
-            "photo": "https://image.tmdb.org/t/p/w500/duOrQOEbjjbtMFrm7MbFrV0Ft3E.jpg"
-          },
-          {
-            "name": "어성욱",
-            "char": "Passenger",
-            "photo": "https://image.tmdb.org/t/p/w500/rXwRz5I00N0FKhN25P8nVHI2g2K.jpg"
-          },
-          {
-            "name": "이혜진",
-            "char": "Passenger",
-            "photo": null
-          }
-        ],
-        "crew": [
-          {
-            "name": "홍의정",
-            "job": "Director"
-          },
-          {
-            "name": "박선우",
-            "job": "Director"
-          },
-          {
-            "name": "Shin Sung-woo",
-            "job": "Writer"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ko",
-        "origTitle": "폭설",
-        "platforms": [],
-        "popularity": 2.0352,
-        "imdbId": "tt34380971",
-        "countries": [
-          "South Korea"
-        ],
-        "detail": {
-          "duration": 89,
-          "genres": [
-            "驚悚",
-            "懸疑",
-            "劇情"
-          ],
-          "synopsis": "一座位在偏遠山區的車站，任職多年的站長甲洙，原本只要完成最後一天工作，就能迎接退休生活。然而，一場突如其來的暴雪使交通全面受阻，接班人遲遲未能抵達，整座車站也逐漸陷入與外界隔絕的孤立處境。直到隔天，自稱是新任站務員的玄宅終於現身，沒想到在兩人進行職務交接之際，竟意外在鐵路隧道內發現一具來路不明的屍體！當暴雪封鎖所有退路，隱藏在這座孤立車站裡的驚人真相，也將逐步浮出水面……",
-          "poster": "https://image.tmdb.org/t/p/w500/vEqjtmwUpKtqYKW9bZHYzCPZRgV.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/3UXmXTfkekS0Dchl8iIqK7XJt0t.jpg",
-          "voteAverage": "7.5",
-          "trailerKey": "gFp2Am3-YWI",
-          "imdbId": "tt34380971",
-          "countries": [
-            "South Korea"
-          ],
-          "cast": [
-            {
-              "name": "金倫奭",
-              "char": "Jung Gap-su",
-              "photo": "https://image.tmdb.org/t/p/w500/kScVbOdmlQC8Og8NoTn0UEE1Cq7.jpg"
-            },
-            {
-              "name": "具教煥",
-              "char": "Lee Hyun-taek",
-              "photo": "https://image.tmdb.org/t/p/w500/aFwCpSKPGFqoiTStY6ljXnD5CwH.jpg"
-            },
-            {
-              "name": "樸修榮",
-              "char": "Choi Seong-bok",
-              "photo": "https://image.tmdb.org/t/p/w500/vU5h0gFAjevSKURZ9ZWImn1Zhmi.jpg"
-            },
-            {
-              "name": "盧允瑞",
-              "char": "Yang Sun-woo",
-              "photo": "https://image.tmdb.org/t/p/w500/A67wGhTozfav5saZ1Umi5f98Ezb.jpg"
-            },
-            {
-              "name": "곽민규",
-              "char": "Lee Hyun-taek",
-              "photo": "https://image.tmdb.org/t/p/w500/1YQosUxoE9TPduljeQ9Fb7BRksZ.jpg"
-            },
-            {
-              "name": "승형배",
-              "char": "Deputy Director Lee",
-              "photo": null
-            },
-            {
-              "name": "홍석빈",
-              "char": "Chief of Police Box",
-              "photo": "https://image.tmdb.org/t/p/w500/mg96cgjopaO2fB30ZU7x5vXgAtk.jpg"
-            },
-            {
-              "name": "이한솔",
-              "char": "Paramedic",
-              "photo": "https://image.tmdb.org/t/p/w500/tLWKqY1JPtKsWJAEBzveMmFq68u.jpg"
-            },
-            {
-              "name": "박도현",
-              "char": "Paramedic",
-              "photo": null
-            },
-            {
-              "name": "유재연",
-              "char": "Passenger",
-              "photo": null
-            },
-            {
-              "name": "최은경",
-              "char": "Passenger",
-              "photo": "https://image.tmdb.org/t/p/w500/t0bNBgHwE4ULe2rPhnKomCTF6rb.jpg"
-            },
-            {
-              "name": "하진철",
-              "char": "Passenger",
-              "photo": "https://image.tmdb.org/t/p/w500/d67bBCnHbqXRJvk299w4GeSEGBN.jpg"
-            },
-            {
-              "name": "고나영",
-              "char": "Passenger",
-              "photo": "https://image.tmdb.org/t/p/w500/ic1L2iYcy63TNgjWSU5DPl1MNaB.jpg"
-            },
-            {
-              "name": "이동찬",
-              "char": "Passenger",
-              "photo": "https://image.tmdb.org/t/p/w500/duOrQOEbjjbtMFrm7MbFrV0Ft3E.jpg"
-            },
-            {
-              "name": "어성욱",
-              "char": "Passenger",
-              "photo": "https://image.tmdb.org/t/p/w500/rXwRz5I00N0FKhN25P8nVHI2g2K.jpg"
-            },
-            {
-              "name": "이혜진",
-              "char": "Passenger",
-              "photo": null
-            }
-          ],
-          "crew": [
-            {
-              "name": "홍의정",
-              "job": "Director"
-            },
-            {
-              "name": "박선우",
-              "job": "Director"
-            },
-            {
-              "name": "Shin Sung-woo",
-              "job": "Writer"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ko",
-          "origTitle": "폭설",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1244809?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1262983,
-        "titleZh": "屍變終夜",
-        "titleEn": "MadS",
-        "releaseDate": "2026-12-11",
-        "releaseYear": "2024",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-11",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/96kJeFhR3XaT7DwRHQw8k6TjeiT.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/8lL13GCrlOii2KvMaSom2rC16Zr.jpg",
-        "voteAverage": "6.4",
-        "genre": [
-          "恐怖",
-          "驚悚"
-        ],
-        "duration": 89,
-        "synopsis": "十八歲的羅曼在派對前先到藥頭那裡試了一種來路不明的新藥，途中又讓路邊一名受傷的女子上車，沒想到她的舉止愈來愈詭異駭人，最後竟在他面前自殘身亡。驚魂未定的羅曼分不清這究竟是嗑藥後的幻覺還是現實，身體也開始不受控制地抽搐。而在派對上，安娜伊絲和好友茱莉亞也吸了同一種藥，這場失控的瘋狂之夜，才正要開始……",
-        "imdb": "6.3",
-        "rt": "94%",
-        "mc": "78",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 12970,
-            "lastChanged": "2026-12-03T11:02:31.231655+08:00"
-          },
-          "rt": {
-            "source": "mdblist",
-            "votes": 51,
-            "lastChanged": "2026-12-03T11:02:31.231655+08:00"
-          },
-          "mc": {
-            "source": "mdblist",
-            "votes": 4,
-            "lastChanged": "2026-12-03T11:02:31.231655+08:00"
-          }
-        },
-        "trailerKey": "iiveNbmO84s",
-        "cast": [
-          {
-            "name": "Milton Riche",
-            "char": "Romain",
-            "photo": null
-          },
-          {
-            "name": "Laurie Pavy",
-            "char": "Anaïs",
-            "photo": "https://image.tmdb.org/t/p/w500/57EDVRytDvtPZY4VWEVhiihRFp3.jpg"
-          },
-          {
-            "name": "Lucille Guillaume",
-            "char": "Julia",
-            "photo": "https://image.tmdb.org/t/p/w500/yh24zaBJKpmMkDphtHEvSDPgbVo.jpg"
-          },
-          {
-            "name": "Yovel Lewkowski",
-            "char": "Noa",
-            "photo": "https://image.tmdb.org/t/p/w500/d1pRevSrvKvHkkWEEmhf0oKhhwZ.jpg"
-          },
-          {
-            "name": "Sasha Rudakova",
-            "char": "Woman on the Road",
-            "photo": "https://image.tmdb.org/t/p/w500/do8PbErmBci7tY738FNy2dUBZxm.jpg"
-          },
-          {
-            "name": "Vincent Pasdermadjian",
-            "char": "Dealer",
-            "photo": "https://image.tmdb.org/t/p/w500/2yTeySmZND6gOCzIUG6O7twdNt4.jpg"
-          },
-          {
-            "name": "Jeremiah Bourgeois",
-            "char": "Voisin",
-            "photo": null
-          },
-          {
-            "name": "Najim Zeghoudi",
-            "char": "Ryan",
-            "photo": null
-          },
-          {
-            "name": "Valentine Goujon",
-            "char": "Samara",
-            "photo": null
-          },
-          {
-            "name": "Lyam Stiti",
-            "char": "Sekou",
-            "photo": null
-          },
-          {
-            "name": "Guillaume Daar Aliabiev",
-            "char": "Tom",
-            "photo": null
-          },
-          {
-            "name": "Gabriel Picq",
-            "char": "Pablo",
-            "photo": "https://image.tmdb.org/t/p/w500/agTaaILEn50fI7EJxq1kzxVJnbc.jpg"
-          },
-          {
-            "name": "Sami Abed",
-            "char": "Chauffeur VTC",
-            "photo": null
-          },
-          {
-            "name": "Coriane Alcalde",
-            "char": "Bar Manager",
-            "photo": null
-          },
-          {
-            "name": "Aurélie Moreau",
-            "char": "Underground Woman",
-            "photo": null
-          },
-          {
-            "name": "Jérémy Margallé",
-            "char": "Bicycle Man",
-            "photo": null
-          }
-        ],
-        "crew": [
-          {
-            "name": "David Moreau",
-            "job": "Director"
-          },
-          {
-            "name": "David Moreau",
-            "job": "Writer"
-          }
-        ],
-        "budget": 0,
-        "revenue": 49816,
-        "status": "Released",
-        "origLang": "fr",
-        "origTitle": "MadS",
-        "platforms": [],
-        "popularity": 2.6656,
-        "imdbId": "tt28821371",
-        "countries": [
-          "France"
-        ],
-        "detail": {
-          "duration": 89,
-          "genres": [
-            "恐怖",
-            "驚悚"
-          ],
-          "synopsis": "十八歲的羅曼在派對前先到藥頭那裡試了一種來路不明的新藥，途中又讓路邊一名受傷的女子上車，沒想到她的舉止愈來愈詭異駭人，最後竟在他面前自殘身亡。驚魂未定的羅曼分不清這究竟是嗑藥後的幻覺還是現實，身體也開始不受控制地抽搐。而在派對上，安娜伊絲和好友茱莉亞也吸了同一種藥，這場失控的瘋狂之夜，才正要開始……",
-          "poster": "https://image.tmdb.org/t/p/w500/96kJeFhR3XaT7DwRHQw8k6TjeiT.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/8lL13GCrlOii2KvMaSom2rC16Zr.jpg",
-          "voteAverage": "6.4",
-          "trailerKey": "iiveNbmO84s",
-          "imdbId": "tt28821371",
-          "countries": [
-            "France"
-          ],
-          "cast": [
-            {
-              "name": "Milton Riche",
-              "char": "Romain",
-              "photo": null
-            },
-            {
-              "name": "Laurie Pavy",
-              "char": "Anaïs",
-              "photo": "https://image.tmdb.org/t/p/w500/57EDVRytDvtPZY4VWEVhiihRFp3.jpg"
-            },
-            {
-              "name": "Lucille Guillaume",
-              "char": "Julia",
-              "photo": "https://image.tmdb.org/t/p/w500/yh24zaBJKpmMkDphtHEvSDPgbVo.jpg"
-            },
-            {
-              "name": "Yovel Lewkowski",
-              "char": "Noa",
-              "photo": "https://image.tmdb.org/t/p/w500/d1pRevSrvKvHkkWEEmhf0oKhhwZ.jpg"
-            },
-            {
-              "name": "Sasha Rudakova",
-              "char": "Woman on the Road",
-              "photo": "https://image.tmdb.org/t/p/w500/do8PbErmBci7tY738FNy2dUBZxm.jpg"
-            },
-            {
-              "name": "Vincent Pasdermadjian",
-              "char": "Dealer",
-              "photo": "https://image.tmdb.org/t/p/w500/2yTeySmZND6gOCzIUG6O7twdNt4.jpg"
-            },
-            {
-              "name": "Jeremiah Bourgeois",
-              "char": "Voisin",
-              "photo": null
-            },
-            {
-              "name": "Najim Zeghoudi",
-              "char": "Ryan",
-              "photo": null
-            },
-            {
-              "name": "Valentine Goujon",
-              "char": "Samara",
-              "photo": null
-            },
-            {
-              "name": "Lyam Stiti",
-              "char": "Sekou",
-              "photo": null
-            },
-            {
-              "name": "Guillaume Daar Aliabiev",
-              "char": "Tom",
-              "photo": null
-            },
-            {
-              "name": "Gabriel Picq",
-              "char": "Pablo",
-              "photo": "https://image.tmdb.org/t/p/w500/agTaaILEn50fI7EJxq1kzxVJnbc.jpg"
-            },
-            {
-              "name": "Sami Abed",
-              "char": "Chauffeur VTC",
-              "photo": null
-            },
-            {
-              "name": "Coriane Alcalde",
-              "char": "Bar Manager",
-              "photo": null
-            },
-            {
-              "name": "Aurélie Moreau",
-              "char": "Underground Woman",
-              "photo": null
-            },
-            {
-              "name": "Jérémy Margallé",
-              "char": "Bicycle Man",
-              "photo": null
-            }
-          ],
-          "crew": [
-            {
-              "name": "David Moreau",
-              "job": "Director"
-            },
-            {
-              "name": "David Moreau",
-              "job": "Writer"
-            }
-          ],
-          "budget": 0,
-          "revenue": 49816,
-          "status": "Released",
-          "origLang": "fr",
-          "origTitle": "MadS",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1262983?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1728590,
-        "titleZh": "無處安放我的雙眼",
-        "titleEn": "눈 둘 데가 없네",
-        "releaseDate": "2026-12-11",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-11",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/a6G0wThWrOPpHCIXSVbiR6l3xXs.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/5ejzX59SvGFWGlgBnfU35RCyf6U.jpg",
-        "voteAverage": "6.0",
-        "genre": [
-          "劇情"
-        ],
-        "duration": 73,
-        "synopsis": "",
-        "imdb": "6.8",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 72,
-            "lastChanged": "2026-12-04T12:46:35.464189+08:00"
-          }
-        },
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "金珉禧",
-            "char": "Sanghee",
-            "photo": "https://image.tmdb.org/t/p/w500/zZ41nW0GJqesHB75hFP6qllPS9y.jpg"
-          },
-          {
-            "name": "최명길",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/n8VeHdbVtFz7YqagZDqKMomKTE3.jpg"
-          },
-          {
-            "name": "權海驍",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/3sCMSQVdY2mqYYq3jj4u9JWRoTt.jpg"
-          },
-          {
-            "name": "신석호",
-            "char": "Sangwon",
-            "photo": "https://image.tmdb.org/t/p/w500/j1i08iO4oEhsvIcF4Y16TMSiTL4.jpg"
-          },
-          {
-            "name": "朴美姬",
-            "char": "Juwon",
-            "photo": "https://image.tmdb.org/t/p/w500/bdXuvyt3IoWFCKJdBL2DeDdzSlK.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "洪常秀",
-            "job": "Director"
-          },
-          {
-            "name": "洪常秀",
-            "job": "Writer"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ko",
-        "origTitle": "눈 둘 데가 없네",
-        "platforms": [],
-        "popularity": 1.636,
-        "imdbId": "tt43663820",
-        "countries": [
-          "South Korea"
-        ],
-        "detail": {
-          "duration": 73,
-          "genres": [
-            "劇情"
-          ],
-          "synopsis": "",
-          "poster": "https://image.tmdb.org/t/p/w500/a6G0wThWrOPpHCIXSVbiR6l3xXs.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/5ejzX59SvGFWGlgBnfU35RCyf6U.jpg",
-          "voteAverage": "6.0",
-          "trailerKey": null,
-          "imdbId": "tt43663820",
-          "countries": [
-            "South Korea"
-          ],
-          "cast": [
-            {
-              "name": "金珉禧",
-              "char": "Sanghee",
-              "photo": "https://image.tmdb.org/t/p/w500/zZ41nW0GJqesHB75hFP6qllPS9y.jpg"
-            },
-            {
-              "name": "최명길",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/n8VeHdbVtFz7YqagZDqKMomKTE3.jpg"
-            },
-            {
-              "name": "權海驍",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/3sCMSQVdY2mqYYq3jj4u9JWRoTt.jpg"
-            },
-            {
-              "name": "신석호",
-              "char": "Sangwon",
-              "photo": "https://image.tmdb.org/t/p/w500/j1i08iO4oEhsvIcF4Y16TMSiTL4.jpg"
-            },
-            {
-              "name": "朴美姬",
-              "char": "Juwon",
-              "photo": "https://image.tmdb.org/t/p/w500/bdXuvyt3IoWFCKJdBL2DeDdzSlK.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "洪常秀",
-              "job": "Director"
-            },
-            {
-              "name": "洪常秀",
-              "job": "Writer"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ko",
-          "origTitle": "눈 둘 데가 없네",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1728590?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1769717,
-        "titleZh": "M.I.S.S.I.O.N. 歌劇般的潛入搜查官",
-        "titleEn": "M.I.S.S.I.O.N. 歌劇な潜入捜査官",
-        "releaseDate": "2026-12-11",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-11",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/mgP63ga07Eqc7KjFLFKgszcYGI1.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/2bBakSsFpnu6W8IKg6B1RJuDNeU.jpg",
-        "voteAverage": "",
-        "genre": [
-          "喜劇"
-        ],
-        "duration": 127,
-        "synopsis": "警視廳搜查三課的刑警松見奏多，接獲公安部的密令，必須潛入無人機炸彈案的嫌犯所藏身的「椿野藝術大學」進行調查。這所大學三年前還是女子大學，所以學生幾乎都是女生。為了不被發現是刑警，並能自然和女學生們打成一片，奏多只好扮女裝潛入校園。在和個性鮮明的學生們相處的過程中，比起調查行動，奏多反而更投入音樂劇的練習。然而在公演當天，事態急轉直下……究竟奏多是否能揭開炸彈犯的真面目呢？而音樂劇又將迎來什麼樣的結局？",
-        "imdb": "4.4",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 8,
-            "lastChanged": "2026-11-21T19:42:34.477642+08:00"
-          }
-        },
-        "trailerKey": "zo-Tm1rH9yI",
-        "cast": [
-          {
-            "name": "道枝駿佑",
-            "char": "Kanata Matsumi",
-            "photo": "https://image.tmdb.org/t/p/w500/aO4Y05pJPGQ5QwL1ahMAWZGYcNI.jpg"
-          },
-          {
-            "name": "久保史緒里",
-            "char": "Haruna Kirihara",
-            "photo": "https://image.tmdb.org/t/p/w500/ejAisLumalUEhMUuAvnlJAxNrbs.jpg"
-          },
-          {
-            "name": "渋谷凪咲",
-            "char": "Riko Koguma",
-            "photo": "https://image.tmdb.org/t/p/w500/pj7OoX34s52uIUNMZk0xOGBf99N.jpg"
-          },
-          {
-            "name": "石井杏奈",
-            "char": "Misuzu Tomoda",
-            "photo": "https://image.tmdb.org/t/p/w500/7RyHsLRa9dugovRBOrpz7T2thrv.jpg"
-          },
-          {
-            "name": "白本彩奈",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/gAOQpTz37hc23Es7GYGJd4PCjEC.jpg"
-          },
-          {
-            "name": "柴田杏花",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/5rwR4LNHyuC5xwGpd3zWaRKhOlu.jpg"
-          },
-          {
-            "name": "深田竜生",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/8SMO3r3WtuZlf0BUPYnQ4eQfMxz.jpg"
-          },
-          {
-            "name": "山崎紘菜",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/jYdDr58Np4D7qld63m2Ut1lE4Ed.jpg"
-          },
-          {
-            "name": "峯村リエ",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/1TB9VzsdRrvfUz3kZpOIRvQwc2i.jpg"
-          },
-          {
-            "name": "髙嶋政宏",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/rvq7e2oeDXTXLPnxcPhe34KTbA8.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "森ハヤシ",
-            "job": "Screenplay"
-          },
-          {
-            "name": "後藤庸介",
-            "job": "Director"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "M.I.S.S.I.O.N. 歌劇な潜入捜査官",
-        "platforms": [],
-        "popularity": 1.2174,
-        "imdbId": "tt46023662",
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 127,
-          "genres": [
-            "喜劇"
-          ],
-          "synopsis": "警視廳搜查三課的刑警松見奏多，接獲公安部的密令，必須潛入無人機炸彈案的嫌犯所藏身的「椿野藝術大學」進行調查。這所大學三年前還是女子大學，所以學生幾乎都是女生。為了不被發現是刑警，並能自然和女學生們打成一片，奏多只好扮女裝潛入校園。在和個性鮮明的學生們相處的過程中，比起調查行動，奏多反而更投入音樂劇的練習。然而在公演當天，事態急轉直下……究竟奏多是否能揭開炸彈犯的真面目呢？而音樂劇又將迎來什麼樣的結局？",
-          "poster": "https://image.tmdb.org/t/p/w500/mgP63ga07Eqc7KjFLFKgszcYGI1.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/2bBakSsFpnu6W8IKg6B1RJuDNeU.jpg",
-          "voteAverage": "",
-          "trailerKey": "zo-Tm1rH9yI",
-          "imdbId": "tt46023662",
-          "countries": [
-            "Japan"
-          ],
-          "cast": [
-            {
-              "name": "道枝駿佑",
-              "char": "Kanata Matsumi",
-              "photo": "https://image.tmdb.org/t/p/w500/aO4Y05pJPGQ5QwL1ahMAWZGYcNI.jpg"
-            },
-            {
-              "name": "久保史緒里",
-              "char": "Haruna Kirihara",
-              "photo": "https://image.tmdb.org/t/p/w500/ejAisLumalUEhMUuAvnlJAxNrbs.jpg"
-            },
-            {
-              "name": "渋谷凪咲",
-              "char": "Riko Koguma",
-              "photo": "https://image.tmdb.org/t/p/w500/pj7OoX34s52uIUNMZk0xOGBf99N.jpg"
-            },
-            {
-              "name": "石井杏奈",
-              "char": "Misuzu Tomoda",
-              "photo": "https://image.tmdb.org/t/p/w500/7RyHsLRa9dugovRBOrpz7T2thrv.jpg"
-            },
-            {
-              "name": "白本彩奈",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/gAOQpTz37hc23Es7GYGJd4PCjEC.jpg"
-            },
-            {
-              "name": "柴田杏花",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/5rwR4LNHyuC5xwGpd3zWaRKhOlu.jpg"
-            },
-            {
-              "name": "深田竜生",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/8SMO3r3WtuZlf0BUPYnQ4eQfMxz.jpg"
-            },
-            {
-              "name": "山崎紘菜",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/jYdDr58Np4D7qld63m2Ut1lE4Ed.jpg"
-            },
-            {
-              "name": "峯村リエ",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/1TB9VzsdRrvfUz3kZpOIRvQwc2i.jpg"
-            },
-            {
-              "name": "髙嶋政宏",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/rvq7e2oeDXTXLPnxcPhe34KTbA8.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "森ハヤシ",
-              "job": "Screenplay"
-            },
-            {
-              "name": "後藤庸介",
-              "job": "Director"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "M.I.S.S.I.O.N. 歌劇な潜入捜査官",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1769717?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 8426,
-        "titleZh": "燕尾蝶",
-        "titleEn": "スワロウテイル",
-        "releaseDate": "2026-12-11",
-        "releaseYear": "1996",
-        "isRerelease": true,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-11",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/1kp5nO5XDHDFFrkEyKpD5Q1Y1kN.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/1u0ivjKCXZULqQTUZiVjZOjkEiO.jpg",
-        "voteAverage": "7.5",
-        "genre": [
-          "劇情",
-          "犯罪",
-          "音樂",
-          "科幻"
-        ],
-        "duration": 148,
-        "synopsis": "日本電影大師岩井俊二世紀末寓言，25週年數位修復華麗再現，獻給泡沫經濟年代後的頹喪青年，浪漫歌詠淘金夢的破滅殞落。不久的未來，日圓成為世界上最強勢的貨幣。懷著發財夢的移民湧入日本，將這裡稱為「圓都」，日本人卻蔑稱他們為「圓盜」。居住在圓都的少女在母親死後，被有著美好歌聲的妓女「固力果」收留。兩人安居在廢棄修理站，並結識來自不同國家的圓盜。直到一卷磁帶的出現，讓眾人一夕致富，也走上了不同的道路...",
-        "imdb": "7.5",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 4970,
-            "lastChanged": "2026-12-10T11:33:13.223467+08:00"
-          }
-        },
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "三上博史",
-            "char": "Feihong",
-            "photo": "https://image.tmdb.org/t/p/w500/haVdI3tBaC61PwBQo2wtZHkfs5J.jpg"
-          },
-          {
-            "name": "Chara",
-            "char": "Glico",
-            "photo": "https://image.tmdb.org/t/p/w500/67fsGUZHCCBCaE8Lg8mWQ4sSekV.jpg"
-          },
-          {
-            "name": "伊藤歩",
-            "char": "Ageha",
-            "photo": "https://image.tmdb.org/t/p/w500/5Lon3bBtHjiFCyNLpiDNI2oVinj.jpg"
-          },
-          {
-            "name": "江口洋介",
-            "char": "Ryou Ryanki",
-            "photo": "https://image.tmdb.org/t/p/w500/lRLNrQ4Nv4CdWxWwAUQsu3p3NGR.jpg"
-          },
-          {
-            "name": "許志安",
-            "char": "Maofu",
-            "photo": "https://image.tmdb.org/t/p/w500/pYqxA8Ei2Bhq6krt2GgBNlBGTDH.jpg"
-          },
-          {
-            "name": "渡部篤郎",
-            "char": "Ran",
-            "photo": "https://image.tmdb.org/t/p/w500/nhG7XVt3QfNgQQHnetBUJvfv79Q.jpg"
-          },
-          {
-            "name": "山口智子",
-            "char": "Shenmei",
-            "photo": "https://image.tmdb.org/t/p/w500/a6g8bSRKeKkFR7A1NP7mMTG3VSe.jpg"
-          },
-          {
-            "name": "大塚寧々",
-            "char": "Reiko",
-            "photo": "https://image.tmdb.org/t/p/w500/eqCzumnJgHbF2DRW1A1bcAOcrpt.jpg"
-          },
-          {
-            "name": "桃井薰",
-            "char": "Suzukino",
-            "photo": "https://image.tmdb.org/t/p/w500/909739lEJUtsUetp6nnyaT7Ez8H.jpg"
-          },
-          {
-            "name": "ミッキー・カーチス",
-            "char": "Doctor",
-            "photo": "https://image.tmdb.org/t/p/w500/qQ7MHzAqz01FSYc28Dz5rZO4RQi.jpg"
-          },
-          {
-            "name": "洞口依子",
-            "char": "Hoshino",
-            "photo": "https://image.tmdb.org/t/p/w500/geVL7HmyBMON2mxssXORYHiyTSq.jpg"
-          },
-          {
-            "name": "渡辺哲",
-            "char": "Katsushika Group Boss",
-            "photo": "https://image.tmdb.org/t/p/w500/6jjCW3g1uhvQwgP8QCI6voigLad.jpg"
-          },
-          {
-            "name": "塩見三省",
-            "char": "Kanji Sudo",
-            "photo": "https://image.tmdb.org/t/p/w500/lpQBvw2GvHDgT2KCGR27dSFSNWj.jpg"
-          },
-          {
-            "name": "Shiro Takehatsu",
-            "char": "Asakawa",
-            "photo": null
-          },
-          {
-            "name": "淺野忠信",
-            "char": "Customer in the Club",
-            "photo": "https://image.tmdb.org/t/p/w500/3CBpfGRcPq1jEeYr51TiOiNbZzT.jpg"
-          },
-          {
-            "name": "Ken Enomoto",
-            "char": "",
-            "photo": null
-          }
-        ],
-        "crew": [
-          {
-            "name": "岩井俊二",
-            "job": "Director"
-          },
-          {
-            "name": "岩井俊二",
-            "job": "Screenplay"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "スワロウテイル",
-        "platforms": [],
-        "popularity": 3.0895,
-        "imdbId": "tt0117797",
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 148,
-          "genres": [
-            "劇情",
-            "犯罪",
-            "音樂",
-            "科幻"
-          ],
-          "synopsis": "日本電影大師岩井俊二世紀末寓言，25週年數位修復華麗再現，獻給泡沫經濟年代後的頹喪青年，浪漫歌詠淘金夢的破滅殞落。不久的未來，日圓成為世界上最強勢的貨幣。懷著發財夢的移民湧入日本，將這裡稱為「圓都」，日本人卻蔑稱他們為「圓盜」。居住在圓都的少女在母親死後，被有著美好歌聲的妓女「固力果」收留。兩人安居在廢棄修理站，並結識來自不同國家的圓盜。直到一卷磁帶的出現，讓眾人一夕致富，也走上了不同的道路...",
-          "poster": "https://image.tmdb.org/t/p/w500/1kp5nO5XDHDFFrkEyKpD5Q1Y1kN.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/1u0ivjKCXZULqQTUZiVjZOjkEiO.jpg",
-          "voteAverage": "7.5",
-          "trailerKey": null,
-          "imdbId": "tt0117797",
-          "countries": [
-            "Japan"
-          ],
-          "cast": [
-            {
-              "name": "三上博史",
-              "char": "Feihong",
-              "photo": "https://image.tmdb.org/t/p/w500/haVdI3tBaC61PwBQo2wtZHkfs5J.jpg"
-            },
-            {
-              "name": "Chara",
-              "char": "Glico",
-              "photo": "https://image.tmdb.org/t/p/w500/67fsGUZHCCBCaE8Lg8mWQ4sSekV.jpg"
-            },
-            {
-              "name": "伊藤歩",
-              "char": "Ageha",
-              "photo": "https://image.tmdb.org/t/p/w500/5Lon3bBtHjiFCyNLpiDNI2oVinj.jpg"
-            },
-            {
-              "name": "江口洋介",
-              "char": "Ryou Ryanki",
-              "photo": "https://image.tmdb.org/t/p/w500/lRLNrQ4Nv4CdWxWwAUQsu3p3NGR.jpg"
-            },
-            {
-              "name": "許志安",
-              "char": "Maofu",
-              "photo": "https://image.tmdb.org/t/p/w500/pYqxA8Ei2Bhq6krt2GgBNlBGTDH.jpg"
-            },
-            {
-              "name": "渡部篤郎",
-              "char": "Ran",
-              "photo": "https://image.tmdb.org/t/p/w500/nhG7XVt3QfNgQQHnetBUJvfv79Q.jpg"
-            },
-            {
-              "name": "山口智子",
-              "char": "Shenmei",
-              "photo": "https://image.tmdb.org/t/p/w500/a6g8bSRKeKkFR7A1NP7mMTG3VSe.jpg"
-            },
-            {
-              "name": "大塚寧々",
-              "char": "Reiko",
-              "photo": "https://image.tmdb.org/t/p/w500/eqCzumnJgHbF2DRW1A1bcAOcrpt.jpg"
-            },
-            {
-              "name": "桃井薰",
-              "char": "Suzukino",
-              "photo": "https://image.tmdb.org/t/p/w500/909739lEJUtsUetp6nnyaT7Ez8H.jpg"
-            },
-            {
-              "name": "ミッキー・カーチス",
-              "char": "Doctor",
-              "photo": "https://image.tmdb.org/t/p/w500/qQ7MHzAqz01FSYc28Dz5rZO4RQi.jpg"
-            },
-            {
-              "name": "洞口依子",
-              "char": "Hoshino",
-              "photo": "https://image.tmdb.org/t/p/w500/geVL7HmyBMON2mxssXORYHiyTSq.jpg"
-            },
-            {
-              "name": "渡辺哲",
-              "char": "Katsushika Group Boss",
-              "photo": "https://image.tmdb.org/t/p/w500/6jjCW3g1uhvQwgP8QCI6voigLad.jpg"
-            },
-            {
-              "name": "塩見三省",
-              "char": "Kanji Sudo",
-              "photo": "https://image.tmdb.org/t/p/w500/lpQBvw2GvHDgT2KCGR27dSFSNWj.jpg"
-            },
-            {
-              "name": "Shiro Takehatsu",
-              "char": "Asakawa",
-              "photo": null
-            },
-            {
-              "name": "淺野忠信",
-              "char": "Customer in the Club",
-              "photo": "https://image.tmdb.org/t/p/w500/3CBpfGRcPq1jEeYr51TiOiNbZzT.jpg"
-            },
-            {
-              "name": "Ken Enomoto",
-              "char": "",
-              "photo": null
-            }
-          ],
-          "crew": [
-            {
-              "name": "岩井俊二",
-              "job": "Director"
-            },
-            {
-              "name": "岩井俊二",
-              "job": "Screenplay"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "スワロウテイル",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/8426?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
         "id": 1170608,
         "titleZh": "沙丘：第三部",
         "titleEn": "Dune: Part Three",
@@ -20512,7 +20512,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-        "voteAverage": "4.7",
+        "voteAverage": "4.5",
         "genre": [
           "科幻",
           "冒險"
@@ -20652,7 +20652,7 @@
           "synopsis": "故事背景發生在保羅亞崔迪奪取帝國統治權的近二十年之後。如今已成為冷酷皇帝的保羅，在昔日盟友重現、可怕的新威脅接踵而至，而背叛的陰影更潛伏在每個角落之際，保羅必須面對他極權統治所帶來的後果。帝國崩塌的幻象與不幸身亡的愛人重現的交織景象不斷地困擾著保羅，將他捲入一場縝密又宏大的陰謀之中，而荃妮正是這重重謎團中的核心人物。隨著叛亂暗流湧動、強敵步步緊逼，保羅必須面對終極權力的真正代價，以及他摯愛之人的命運。",
           "poster": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "voteAverage": "4.7",
+          "voteAverage": "4.5",
           "trailerKey": "wY8n1ExAN-s",
           "imdbId": "tt31378509",
           "countries": [
@@ -20783,7 +20783,7 @@
         "twReleaseDateVerified": true,
         "poster": "https://image.tmdb.org/t/p/w500/msr4CU48VrpuKwG3WvbhLf8tRZW.jpg",
         "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
         "voteAverage": "",
         "genre": [
           "科幻",
@@ -20913,7 +20913,7 @@
           ],
           "synopsis": "多重宇宙傳奇即將在漫威影業《復仇者聯盟：末日崛起》迎來最終章。三個不同宇宙的英雄們將面臨前所未見致命威脅。這部年度壓軸史詩鉅作，將為漫威 電影宇宙打開全新篇章。",
           "poster": "https://image.tmdb.org/t/p/w500/msr4CU48VrpuKwG3WvbhLf8tRZW.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
           "voteAverage": "",
           "trailerKey": "9kLJIKNamHg",
           "imdbId": "tt21357150",
@@ -21045,7 +21045,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/9WKeQ2rOHxVbl93DvmL8DpycF2d.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/ja5SWrhlMWR1mhgECPZxnvnDT8i.jpg",
-        "voteAverage": "",
+        "voteAverage": "8.0",
         "genre": [
           "劇情"
         ],
@@ -21179,7 +21179,7 @@
           "synopsis": "1994年的新加坡，7歲的阿女剛踏進小學，卻已被迫面對連大人都難以回答的人生難題。父母分開後，她與5歲妹妹阿田、沉默寡言的爸爸及脾氣暴躁的阿嬤擠在小公寓生活，只有週末才能見到總用食物與玩具寵愛她們的媽媽。某天，媽媽突然問阿女是否願意搬去跟她一起住。一個看似簡單的選擇，卻意味著她可能必須離開爸爸與最親近的妹妹。隨著父母各自展開新的感情，妹妹也可能被送往別處，經濟壓力與生活意外接踵而來，阿女逐漸發現，自己熟悉的家庭正在悄悄瓦解。在這個大人總有祕密、承諾也未必實現的世界裡，阿女只能用孩子的眼睛理解愛與離別，努力守護妹妹與自己，也在一次次不得不做出的選擇中，被迫提早長大。",
           "poster": "https://image.tmdb.org/t/p/w500/9WKeQ2rOHxVbl93DvmL8DpycF2d.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/ja5SWrhlMWR1mhgECPZxnvnDT8i.jpg",
-          "voteAverage": "",
+          "voteAverage": "8.0",
           "trailerKey": null,
           "imdbId": "tt35683770",
           "countries": [
@@ -21316,7 +21316,7 @@
         "duration": 105,
         "synopsis": "小鎮居民各司其職，無不以婚配嫁娶為志，一生期盼被頸圈套牢白紗的大喜之日。大齡漁婦小姑獨處招來訕笑，新娘拋出的喜蛋卻預言她將走上紅毯，漁婦就此向織柳匠許願一個丈夫。柳樹製成的情郎從天而降，漁婦從魚腥中脫身，陶醉於魚水之歡。專情又勇猛的柳樹男激起地方太太們的慾望、人夫們的嫉妒，異端夫婦將保守小鎮搞得天翻地覆，若完美情人能量身打造，還有什麼將橫空出世？",
         "imdb": "7.4",
-        "rt": "94%",
+        "rt": "95%",
         "mc": "70",
         "ratingMeta": {
           "imdb": {
@@ -21326,8 +21326,8 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 217,
-            "lastChanged": "2026-11-07T09:10:54.877315+08:00"
+            "votes": 220,
+            "lastChanged": "2026-12-11T02:51:46.863527+08:00"
           },
           "mc": {
             "source": "mdblist",
@@ -21666,6 +21666,235 @@
           "platforms": []
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/1364275?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1414413,
+        "titleZh": "毒境突圍",
+        "titleEn": "Brothers Under Fire",
+        "releaseDate": "2026-12-18",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-18",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/p8HdhVbRzwcHliSfuJ6LrFcDdid.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/7ip5KR4eGFojBlEWKlw4cGxQCim.jpg",
+        "voteAverage": "5.9",
+        "genre": [
+          "動作",
+          "驚悚",
+          "懸疑",
+          "劇情"
+        ],
+        "duration": 99,
+        "synopsis": "萊特上尉的軍醫在婚禮上慘遭犯罪集團首腦貝克殺害，他率領特種步兵小隊號召整個城鎮反擊，誓為戰友復仇。",
+        "imdb": "4.9",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 1992,
+            "lastChanged": "2026-12-11T02:51:46.863527+08:00"
+          }
+        },
+        "trailerKey": "wFltqt_9fXg",
+        "cast": [
+          {
+            "name": "基佛·蘇德蘭",
+            "char": "Capt. Jordan Wright",
+            "photo": "https://image.tmdb.org/t/p/w500/tK5zjdvao2NELns3bqT7PPqPeJI.jpg"
+          },
+          {
+            "name": "Tommy Martinez",
+            "char": "Alberto",
+            "photo": "https://image.tmdb.org/t/p/w500/hPPWLxCSoehYnDaOrC6O0HxXPjT.jpg"
+          },
+          {
+            "name": "Ashton Sanders",
+            "char": "Carson",
+            "photo": "https://image.tmdb.org/t/p/w500/2hMKOd6TLQWwLAS6ztUcZj8IZAC.jpg"
+          },
+          {
+            "name": "Solly McLeod",
+            "char": "Danny",
+            "photo": "https://image.tmdb.org/t/p/w500/6aMA4kUV1ji4uu3zzBzQ9fwgUDO.jpg"
+          },
+          {
+            "name": "Laura Osma",
+            "char": "Isabella",
+            "photo": "https://image.tmdb.org/t/p/w500/bz0JDDicxakQfC074MQHIF01b0N.jpg"
+          },
+          {
+            "name": "Omar Chaparro",
+            "char": "Baker",
+            "photo": "https://image.tmdb.org/t/p/w500/fAIDrbtyHBcDDbRdRZ3bvNesKU7.jpg"
+          },
+          {
+            "name": "Orlando Pineda",
+            "char": "Miguel",
+            "photo": "https://image.tmdb.org/t/p/w500/9L2IEPO4tzsVigqv31EAFHae7hB.jpg"
+          },
+          {
+            "name": "Laird Akeo",
+            "char": "Marco",
+            "photo": "https://image.tmdb.org/t/p/w500/h8CgwGsD6fXJMtRFen32DrMK2NW.jpg"
+          },
+          {
+            "name": "Flora Martínez",
+            "char": "Angelica",
+            "photo": "https://image.tmdb.org/t/p/w500/r2A4acUJEYit2Lh4ehT72a0RuNB.jpg"
+          },
+          {
+            "name": "Sebastián sierra",
+            "char": "Belisario",
+            "photo": "https://image.tmdb.org/t/p/w500/dYr2zIt3SkDJSCRnLBMGRZFBjRa.jpg"
+          },
+          {
+            "name": "Gabriel Camero",
+            "char": "Stevie",
+            "photo": "https://image.tmdb.org/t/p/w500/z9atYwTCgrExh2hJM7PfpRQOG2J.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Justin Chadwick",
+            "job": "Director"
+          },
+          {
+            "name": "Delbert Hancock",
+            "job": "Writer"
+          },
+          {
+            "name": "Ian Mackenzie Jeffers",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "Brothers Under Fire",
+        "platforms": [
+          {
+            "name": "HBO Max",
+            "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+          }
+        ],
+        "popularity": 3.6951,
+        "imdbId": "tt32394984",
+        "countries": [
+          "United States"
+        ],
+        "detail": {
+          "duration": 99,
+          "genres": [
+            "動作",
+            "驚悚",
+            "懸疑",
+            "劇情"
+          ],
+          "synopsis": "萊特上尉的軍醫在婚禮上慘遭犯罪集團首腦貝克殺害，他率領特種步兵小隊號召整個城鎮反擊，誓為戰友復仇。",
+          "poster": "https://image.tmdb.org/t/p/w500/p8HdhVbRzwcHliSfuJ6LrFcDdid.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/7ip5KR4eGFojBlEWKlw4cGxQCim.jpg",
+          "voteAverage": "5.9",
+          "trailerKey": "wFltqt_9fXg",
+          "imdbId": "tt32394984",
+          "countries": [
+            "United States"
+          ],
+          "cast": [
+            {
+              "name": "基佛·蘇德蘭",
+              "char": "Capt. Jordan Wright",
+              "photo": "https://image.tmdb.org/t/p/w500/tK5zjdvao2NELns3bqT7PPqPeJI.jpg"
+            },
+            {
+              "name": "Tommy Martinez",
+              "char": "Alberto",
+              "photo": "https://image.tmdb.org/t/p/w500/hPPWLxCSoehYnDaOrC6O0HxXPjT.jpg"
+            },
+            {
+              "name": "Ashton Sanders",
+              "char": "Carson",
+              "photo": "https://image.tmdb.org/t/p/w500/2hMKOd6TLQWwLAS6ztUcZj8IZAC.jpg"
+            },
+            {
+              "name": "Solly McLeod",
+              "char": "Danny",
+              "photo": "https://image.tmdb.org/t/p/w500/6aMA4kUV1ji4uu3zzBzQ9fwgUDO.jpg"
+            },
+            {
+              "name": "Laura Osma",
+              "char": "Isabella",
+              "photo": "https://image.tmdb.org/t/p/w500/bz0JDDicxakQfC074MQHIF01b0N.jpg"
+            },
+            {
+              "name": "Omar Chaparro",
+              "char": "Baker",
+              "photo": "https://image.tmdb.org/t/p/w500/fAIDrbtyHBcDDbRdRZ3bvNesKU7.jpg"
+            },
+            {
+              "name": "Orlando Pineda",
+              "char": "Miguel",
+              "photo": "https://image.tmdb.org/t/p/w500/9L2IEPO4tzsVigqv31EAFHae7hB.jpg"
+            },
+            {
+              "name": "Laird Akeo",
+              "char": "Marco",
+              "photo": "https://image.tmdb.org/t/p/w500/h8CgwGsD6fXJMtRFen32DrMK2NW.jpg"
+            },
+            {
+              "name": "Flora Martínez",
+              "char": "Angelica",
+              "photo": "https://image.tmdb.org/t/p/w500/r2A4acUJEYit2Lh4ehT72a0RuNB.jpg"
+            },
+            {
+              "name": "Sebastián sierra",
+              "char": "Belisario",
+              "photo": "https://image.tmdb.org/t/p/w500/dYr2zIt3SkDJSCRnLBMGRZFBjRa.jpg"
+            },
+            {
+              "name": "Gabriel Camero",
+              "char": "Stevie",
+              "photo": "https://image.tmdb.org/t/p/w500/z9atYwTCgrExh2hJM7PfpRQOG2J.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Justin Chadwick",
+              "job": "Director"
+            },
+            {
+              "name": "Delbert Hancock",
+              "job": "Writer"
+            },
+            {
+              "name": "Ian Mackenzie Jeffers",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "Brothers Under Fire",
+          "platforms": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1414413?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
@@ -22100,7 +22329,7 @@
           }
         ],
         "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/9oLSQaRzrt5BwnJQu7qPmlOvb3I.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/zycRusha7tRe4s3N9ZTAr53Tfn2.jpg",
         "voteAverage": "6.8",
@@ -22212,11 +22441,11 @@
         "crew": [
           {
             "name": "Alberto Vázquez",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "Alberto Vázquez",
-            "job": "Writer"
+            "job": "Director"
           },
           {
             "name": "F. Xavier Manuel",
@@ -22242,7 +22471,7 @@
             "奇幻"
           ],
           "synopsis": "長期失業的阿諾頹廢終日，覺得這世界越看越不對勁。他懷疑周遭一切其實全是精心編排的假象，自己的人生也只是被操弄的爛戲一場，而幕後黑手鐵定是那勢力無孔不入的巨無霸財團！他不禁揣想，醫生叮囑他日日服用的精神藥物，是否根本是迷魂維穩用的藍藥丸？在嚴禁擅闖的死亡森林外頭，會不會存在著自由和真相？橫豎已被社會鐵拳砸到血肉模糊，阿諾決心展開逃亡，看看發瘋的究竟是他，還是這該死的鬼地方。",
-          "poster": "https://image.tmdb.org/t/p/w500/9oLSQaRzrt5BwnJQu7qPmlOvb3I.jpg",
+          "poster": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/zycRusha7tRe4s3N9ZTAr53Tfn2.jpg",
           "voteAverage": "6.8",
           "trailerKey": null,
@@ -22335,11 +22564,11 @@
           "crew": [
             {
               "name": "Alberto Vázquez",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "Alberto Vázquez",
-              "job": "Writer"
+              "job": "Director"
             },
             {
               "name": "F. Xavier Manuel",
@@ -26745,7 +26974,7 @@
         "twReleaseDateVerified": true,
         "poster": "https://image.tmdb.org/t/p/w500/3p2tY4ZL9V6TQXQsvHDe6VwDJdf.jpg",
         "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/d73IzKzDY2AFl5GnYWH6FMw71aR.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg",
         "voteAverage": "",
         "genre": [
           "恐怖",
@@ -26880,7 +27109,7 @@
           ],
           "synopsis": "",
           "poster": "https://image.tmdb.org/t/p/w500/3p2tY4ZL9V6TQXQsvHDe6VwDJdf.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/d73IzKzDY2AFl5GnYWH6FMw71aR.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/6wg1yoSjhPZCTuTCJDYg97aB5Ar.jpg",
           "voteAverage": "",
           "trailerKey": "slBNiCdjYtY",
           "imdbId": "tt33085567",
@@ -27927,7 +28156,7 @@
           }
         ],
         "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/xONOMna5Z102bw0jMPBM4H73B9m.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/ec0zgk4FQOP9kHvvgASPw1LGjaX.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
         "voteAverage": "8.1",
@@ -28072,7 +28301,7 @@
             "動畫"
           ],
           "synopsis": "數十年來，一心想抓住嗶嗶鳥的威利狼，不斷向阿卡米公司購買各式各樣的神奇產品。沒想到，不僅追不上狡猾的宿敵，還一次次慘遭產品反噬！忍無可忍的威利狼，找上專門處理看板意外案件、同樣有著倒楣人生的律師凱文，正式向阿卡米公司提起訴訟！這次，威利狼能否扭轉倒楣命運，贏得人生第一場勝利？一場荒唐又笑料百出的世紀法律攻防戰就此展開！",
-          "poster": "https://image.tmdb.org/t/p/w500/xONOMna5Z102bw0jMPBM4H73B9m.jpg",
+          "poster": "https://image.tmdb.org/t/p/w500/ec0zgk4FQOP9kHvvgASPw1LGjaX.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
           "voteAverage": "8.1",
           "trailerKey": null,
@@ -29778,6 +30007,267 @@
         "sourceBucket": "tmdb"
       },
       {
+        "id": 1466228,
+        "titleZh": "復出之王",
+        "titleEn": "The Comeback King",
+        "releaseDate": "2027-02-05",
+        "releaseYear": "2027",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-02-05",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/oAnoPXMcyfiDkWwbVyyhO5KLo1e.jpg",
+        "voteAverage": "",
+        "genre": [
+          "喜劇",
+          "西部",
+          "愛情"
+        ],
+        "duration": "",
+        "synopsis": "",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "葛倫·鮑威爾",
+            "char": "Aubrey King",
+            "photo": "https://image.tmdb.org/t/p/w500/7eG0GB1GY3RXI7Tg3GoKrLO9mPW.jpg"
+          },
+          {
+            "name": "克莉絲汀·米利歐提",
+            "char": "Sam",
+            "photo": "https://image.tmdb.org/t/p/w500/aiOOWmej3qYSiR9cUs3lm5x5SkB.jpg"
+          },
+          {
+            "name": "Madelyn Cline",
+            "char": "Missy",
+            "photo": "https://image.tmdb.org/t/p/w500/6bFItWARGJFRrkhBaZtvLJf6VRQ.jpg"
+          },
+          {
+            "name": "Stavros Halkias",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/ifNnV7bO0DHzDEn1Dr5lKYW1mkp.jpg"
+          },
+          {
+            "name": "Jin Hao Li",
+            "char": "Jeff",
+            "photo": "https://image.tmdb.org/t/p/w500/8eJ3ZfZwm0isORIEoTPJsDaNCgs.jpg"
+          },
+          {
+            "name": "莉安·摩根",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/e2BhxZdgZKzDxita7MUbo3c9JgK.jpg"
+          },
+          {
+            "name": "庫梅爾·南賈尼",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/9EyrK1Cv7ey1h1GgmsVAOn45w6G.jpg"
+          },
+          {
+            "name": "Reba McEntire",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/q4T5XDHzVepqQi4NoqI9GKJcD3s.jpg"
+          },
+          {
+            "name": "泰格·諾塔洛",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/tdZ6XLzIaK0HWWPSM2B5OrOqUC0.jpg"
+          },
+          {
+            "name": "Mike Birbiglia",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/cHMnptX86nuvQfpWox2uhIs0OMl.jpg"
+          },
+          {
+            "name": "Vanessa Bayer",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/8IUjlVY8l7S7BEVhfHzKNgVGpUX.jpg"
+          },
+          {
+            "name": "Atsuko Okatsuka",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/iHMzMqLfiKcyOvXcR4KekkS6vII.jpg"
+          },
+          {
+            "name": "Chris Fleming",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/qahUJqkMc2DrLOT88CaPUx4XCLl.jpg"
+          },
+          {
+            "name": "Big Fella",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/8n3umPNcRnWZB7ltFlAaKUK2iGQ.jpg"
+          },
+          {
+            "name": "Jelly Roll",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/zRW0Tb9JJq7pfLZAGbXxufsgGWU.jpg"
+          },
+          {
+            "name": "莎賓娜·卡本特",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/h2JcSqZ220VXDqb6xKBVcRquGGN.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Judd Apatow",
+            "job": "Director"
+          },
+          {
+            "name": "Judd Apatow",
+            "job": "Screenplay"
+          },
+          {
+            "name": "葛倫·鮑威爾",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Post Production",
+        "origLang": "en",
+        "origTitle": "The Comeback King",
+        "platforms": [],
+        "popularity": 4.1726,
+        "imdbId": "tt36593129",
+        "countries": [
+          "United States"
+        ],
+        "detail": {
+          "duration": "",
+          "genres": [
+            "喜劇",
+            "西部",
+            "愛情"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/oAnoPXMcyfiDkWwbVyyhO5KLo1e.jpg",
+          "voteAverage": "",
+          "trailerKey": null,
+          "imdbId": "tt36593129",
+          "countries": [
+            "United States"
+          ],
+          "cast": [
+            {
+              "name": "葛倫·鮑威爾",
+              "char": "Aubrey King",
+              "photo": "https://image.tmdb.org/t/p/w500/7eG0GB1GY3RXI7Tg3GoKrLO9mPW.jpg"
+            },
+            {
+              "name": "克莉絲汀·米利歐提",
+              "char": "Sam",
+              "photo": "https://image.tmdb.org/t/p/w500/aiOOWmej3qYSiR9cUs3lm5x5SkB.jpg"
+            },
+            {
+              "name": "Madelyn Cline",
+              "char": "Missy",
+              "photo": "https://image.tmdb.org/t/p/w500/6bFItWARGJFRrkhBaZtvLJf6VRQ.jpg"
+            },
+            {
+              "name": "Stavros Halkias",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/ifNnV7bO0DHzDEn1Dr5lKYW1mkp.jpg"
+            },
+            {
+              "name": "Jin Hao Li",
+              "char": "Jeff",
+              "photo": "https://image.tmdb.org/t/p/w500/8eJ3ZfZwm0isORIEoTPJsDaNCgs.jpg"
+            },
+            {
+              "name": "莉安·摩根",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/e2BhxZdgZKzDxita7MUbo3c9JgK.jpg"
+            },
+            {
+              "name": "庫梅爾·南賈尼",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/9EyrK1Cv7ey1h1GgmsVAOn45w6G.jpg"
+            },
+            {
+              "name": "Reba McEntire",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/q4T5XDHzVepqQi4NoqI9GKJcD3s.jpg"
+            },
+            {
+              "name": "泰格·諾塔洛",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/tdZ6XLzIaK0HWWPSM2B5OrOqUC0.jpg"
+            },
+            {
+              "name": "Mike Birbiglia",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/cHMnptX86nuvQfpWox2uhIs0OMl.jpg"
+            },
+            {
+              "name": "Vanessa Bayer",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/8IUjlVY8l7S7BEVhfHzKNgVGpUX.jpg"
+            },
+            {
+              "name": "Atsuko Okatsuka",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/iHMzMqLfiKcyOvXcR4KekkS6vII.jpg"
+            },
+            {
+              "name": "Chris Fleming",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/qahUJqkMc2DrLOT88CaPUx4XCLl.jpg"
+            },
+            {
+              "name": "Big Fella",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/8n3umPNcRnWZB7ltFlAaKUK2iGQ.jpg"
+            },
+            {
+              "name": "Jelly Roll",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/zRW0Tb9JJq7pfLZAGbXxufsgGWU.jpg"
+            },
+            {
+              "name": "莎賓娜·卡本特",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/h2JcSqZ220VXDqb6xKBVcRquGGN.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Judd Apatow",
+              "job": "Director"
+            },
+            {
+              "name": "Judd Apatow",
+              "job": "Screenplay"
+            },
+            {
+              "name": "葛倫·鮑威爾",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Post Production",
+          "origLang": "en",
+          "origTitle": "The Comeback King",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1466228?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
         "id": 1518062,
         "titleZh": "我的棋王爺爺",
         "titleEn": "我的棋王爺爺",
@@ -30215,6 +30705,275 @@
           "platforms": []
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/1147572?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1599230,
+        "titleZh": "艾爾西諾",
+        "titleEn": "Elsinore",
+        "releaseDate": "2027-02-10",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-02-10",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
+        "voteAverage": "8.2",
+        "genre": [
+          "劇情"
+        ],
+        "duration": 111,
+        "synopsis": "",
+        "imdb": "7.8",
+        "rt": "85%",
+        "mc": "75",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 1501,
+            "lastChanged": "2026-12-11T02:51:46.863527+08:00"
+          },
+          "rt": {
+            "source": "mdblist",
+            "votes": 155,
+            "lastChanged": "2026-12-11T02:51:46.863527+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 37,
+            "lastChanged": "2026-12-11T02:51:46.863527+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "安德魯·史考特",
+            "char": "Ian Charleson",
+            "photo": "https://image.tmdb.org/t/p/w500/4F8XpjyQCvtuu21WFm5d8RF5Rl.jpg"
+          },
+          {
+            "name": "奧莉薇雅柯爾曼",
+            "char": "Margaret Johnson",
+            "photo": "https://image.tmdb.org/t/p/w500/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
+          },
+          {
+            "name": "Billie Piper",
+            "char": "Patsy",
+            "photo": "https://image.tmdb.org/t/p/w500/yCzwrP8iPQac943hW3nNA4ViuDd.jpg"
+          },
+          {
+            "name": "強尼·弗林",
+            "char": "Richard Eyre",
+            "photo": "https://image.tmdb.org/t/p/w500/tS3HIDFJbD8uSLAvaxZfrPc3aM0.jpg"
+          },
+          {
+            "name": "盧克·湯普森",
+            "char": "Georgie Randall",
+            "photo": "https://image.tmdb.org/t/p/w500/2MG3W8vmwYLcZaZzARv5O7GaLe2.jpg"
+          },
+          {
+            "name": "David Dawson",
+            "char": "Derek Jarman",
+            "photo": "https://image.tmdb.org/t/p/w500/9sHtnm3knBGygvoxybwVBTR4S7a.jpg"
+          },
+          {
+            "name": "馬修·比爾德",
+            "char": "Sean",
+            "photo": "https://image.tmdb.org/t/p/w500/qbFEcaQLnE0bU8xutnsmYzKrjn0.jpg"
+          },
+          {
+            "name": "喬·洛克",
+            "char": "Nicholas",
+            "photo": "https://image.tmdb.org/t/p/w500/h9yUwpFMoJhfCVZXzVmoNDDUhti.jpg"
+          },
+          {
+            "name": "Monica Dolan",
+            "char": "Linda",
+            "photo": "https://image.tmdb.org/t/p/w500/lR61knP6P7ESFYUapWNhG22TA3s.jpg"
+          },
+          {
+            "name": "Georgie Glen",
+            "char": "Jean Charleson",
+            "photo": "https://image.tmdb.org/t/p/w500/21xo3xVkP44qcoxoYwGFhMNU8uB.jpg"
+          },
+          {
+            "name": "Sadie Soverall",
+            "char": "Alice",
+            "photo": "https://image.tmdb.org/t/p/w500/42Px418cE5HMWhio5qBRk4K8XHO.jpg"
+          },
+          {
+            "name": "艾迪爾·阿克塔爾",
+            "char": "Shahid",
+            "photo": "https://image.tmdb.org/t/p/w500/z1FSCVRLYP5FmHloQ2V9RGC3YYY.jpg"
+          },
+          {
+            "name": "Dickie Beau",
+            "char": "Sister Belladonna",
+            "photo": "https://image.tmdb.org/t/p/w500/o6DwlOtoXLOEJ1giqQLmswD1gsE.jpg"
+          },
+          {
+            "name": "卡迪夫·麒麟",
+            "char": "Sister Frigidity of the Nocturnal Emission",
+            "photo": "https://image.tmdb.org/t/p/w500/3AG36VEfMGOvamBewyEHZ5KGyVb.jpg"
+          },
+          {
+            "name": "Juliet Stevenson",
+            "char": "Sylvia",
+            "photo": "https://image.tmdb.org/t/p/w500/qiS6E7t5EbqRpWToggQwC3xIdDF.jpg"
+          },
+          {
+            "name": "彼得·穆蘭",
+            "char": "Jack Charleson",
+            "photo": "https://image.tmdb.org/t/p/w500/dvu5PWJK6Vv4xnYyMzdMvH73Laj.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Simon Stone",
+            "job": "Director"
+          },
+          {
+            "name": "史蒂文·貝雷斯福德",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "Elsinore",
+        "platforms": [],
+        "popularity": 10.0628,
+        "imdbId": "tt37363222",
+        "countries": [
+          "Italy",
+          "United Kingdom",
+          "United States"
+        ],
+        "detail": {
+          "duration": 111,
+          "genres": [
+            "劇情"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
+          "voteAverage": "8.2",
+          "trailerKey": null,
+          "imdbId": "tt37363222",
+          "countries": [
+            "Italy",
+            "United Kingdom",
+            "United States"
+          ],
+          "cast": [
+            {
+              "name": "安德魯·史考特",
+              "char": "Ian Charleson",
+              "photo": "https://image.tmdb.org/t/p/w500/4F8XpjyQCvtuu21WFm5d8RF5Rl.jpg"
+            },
+            {
+              "name": "奧莉薇雅柯爾曼",
+              "char": "Margaret Johnson",
+              "photo": "https://image.tmdb.org/t/p/w500/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
+            },
+            {
+              "name": "Billie Piper",
+              "char": "Patsy",
+              "photo": "https://image.tmdb.org/t/p/w500/yCzwrP8iPQac943hW3nNA4ViuDd.jpg"
+            },
+            {
+              "name": "強尼·弗林",
+              "char": "Richard Eyre",
+              "photo": "https://image.tmdb.org/t/p/w500/tS3HIDFJbD8uSLAvaxZfrPc3aM0.jpg"
+            },
+            {
+              "name": "盧克·湯普森",
+              "char": "Georgie Randall",
+              "photo": "https://image.tmdb.org/t/p/w500/2MG3W8vmwYLcZaZzARv5O7GaLe2.jpg"
+            },
+            {
+              "name": "David Dawson",
+              "char": "Derek Jarman",
+              "photo": "https://image.tmdb.org/t/p/w500/9sHtnm3knBGygvoxybwVBTR4S7a.jpg"
+            },
+            {
+              "name": "馬修·比爾德",
+              "char": "Sean",
+              "photo": "https://image.tmdb.org/t/p/w500/qbFEcaQLnE0bU8xutnsmYzKrjn0.jpg"
+            },
+            {
+              "name": "喬·洛克",
+              "char": "Nicholas",
+              "photo": "https://image.tmdb.org/t/p/w500/h9yUwpFMoJhfCVZXzVmoNDDUhti.jpg"
+            },
+            {
+              "name": "Monica Dolan",
+              "char": "Linda",
+              "photo": "https://image.tmdb.org/t/p/w500/lR61knP6P7ESFYUapWNhG22TA3s.jpg"
+            },
+            {
+              "name": "Georgie Glen",
+              "char": "Jean Charleson",
+              "photo": "https://image.tmdb.org/t/p/w500/21xo3xVkP44qcoxoYwGFhMNU8uB.jpg"
+            },
+            {
+              "name": "Sadie Soverall",
+              "char": "Alice",
+              "photo": "https://image.tmdb.org/t/p/w500/42Px418cE5HMWhio5qBRk4K8XHO.jpg"
+            },
+            {
+              "name": "艾迪爾·阿克塔爾",
+              "char": "Shahid",
+              "photo": "https://image.tmdb.org/t/p/w500/z1FSCVRLYP5FmHloQ2V9RGC3YYY.jpg"
+            },
+            {
+              "name": "Dickie Beau",
+              "char": "Sister Belladonna",
+              "photo": "https://image.tmdb.org/t/p/w500/o6DwlOtoXLOEJ1giqQLmswD1gsE.jpg"
+            },
+            {
+              "name": "卡迪夫·麒麟",
+              "char": "Sister Frigidity of the Nocturnal Emission",
+              "photo": "https://image.tmdb.org/t/p/w500/3AG36VEfMGOvamBewyEHZ5KGyVb.jpg"
+            },
+            {
+              "name": "Juliet Stevenson",
+              "char": "Sylvia",
+              "photo": "https://image.tmdb.org/t/p/w500/qiS6E7t5EbqRpWToggQwC3xIdDF.jpg"
+            },
+            {
+              "name": "彼得·穆蘭",
+              "char": "Jack Charleson",
+              "photo": "https://image.tmdb.org/t/p/w500/dvu5PWJK6Vv4xnYyMzdMvH73Laj.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Simon Stone",
+              "job": "Director"
+            },
+            {
+              "name": "史蒂文·貝雷斯福德",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "Elsinore",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1599230?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
@@ -30885,7 +31644,7 @@
           {
             "name": "安卓亞霍娜",
             "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/hzu7OqTmNCT1xdCdmwBSf2yJvaO.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/xbYQ0I5rDY3g3Ra0NpJQVMacEG7.jpg"
           },
           {
             "name": "肯尼斯·布萊納",
@@ -30963,7 +31722,7 @@
             {
               "name": "安卓亞霍娜",
               "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/hzu7OqTmNCT1xdCdmwBSf2yJvaO.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/xbYQ0I5rDY3g3Ra0NpJQVMacEG7.jpg"
             },
             {
               "name": "肯尼斯·布萊納",
@@ -31294,7 +32053,7 @@
         "twReleaseDateVerified": true,
         "poster": "https://image.tmdb.org/t/p/w500/uYfSuEnQbWJc0XVRyi7qvFD2BkT.jpg",
         "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/dJyNIzED9PPLraxEdKU5hGkXM0x.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/etB2OT0nUknOAPZV7EgbEbt6HJh.jpg",
         "voteAverage": "",
         "genre": [
           "動畫",
@@ -31426,7 +32185,7 @@
           ],
           "synopsis": "居住在威尼斯的黑貓尼祿，不僅不會游泳，還欠下貓界黑幫老大洛可一屁股債！當牠意外遇上年輕街頭小提琴家瑪雅，一人一貓將穿梭威尼斯的神祕運河、屋頂與古老宮殿，展開一場尋找生命意義的奇幻冒險。",
           "poster": "https://image.tmdb.org/t/p/w500/uYfSuEnQbWJc0XVRyi7qvFD2BkT.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/dJyNIzED9PPLraxEdKU5hGkXM0x.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/etB2OT0nUknOAPZV7EgbEbt6HJh.jpg",
           "voteAverage": "",
           "trailerKey": "YqgvJ1aYIxI",
           "imdbId": "tt26443610",
@@ -31929,6 +32688,199 @@
           "platforms": []
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/1592024?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1288438,
+        "titleZh": "哥吉拉與金剛：超新星",
+        "titleEn": "Godzilla x Kong: Supernova",
+        "releaseDate": "2027-03-26",
+        "releaseYear": "2027",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-03-26",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/te3tfcwTadbDU3sCo72fBbOgbtH.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/8BPQq2qic7qpbZTIm5ZGYR7bBfy.jpg",
+        "voteAverage": "",
+        "genre": [
+          "科幻",
+          "動作",
+          "冒險"
+        ],
+        "duration": "",
+        "synopsis": "",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "凱特琳·德弗",
+            "char": "Jesse Portman",
+            "photo": "https://image.tmdb.org/t/p/w500/np5rBCFRdeS1sXePL8uY09ktoC4.jpg"
+          },
+          {
+            "name": "傑克·歐康納",
+            "char": "John Portman",
+            "photo": "https://image.tmdb.org/t/p/w500/tCzR4clrIkbkijuJBYsNoEuwRDa.jpg"
+          },
+          {
+            "name": "Dan Stevens",
+            "char": "Trapper",
+            "photo": "https://image.tmdb.org/t/p/w500/fFsgginZKH527o38ZfdDxuzx7Ew.jpg"
+          },
+          {
+            "name": "山姆·尼爾",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg"
+          },
+          {
+            "name": "Matthew Modine",
+            "char": "E.D.N. General Fulton",
+            "photo": "https://image.tmdb.org/t/p/w500/z974QEHL12qUvLyk6hlWGAmDgom.jpg"
+          },
+          {
+            "name": "戴洛依·林多",
+            "char": "Monarch Director Conway",
+            "photo": "https://image.tmdb.org/t/p/w500/kLwUBBmEIdchrLqwsYzgLB2B6q5.jpg"
+          },
+          {
+            "name": "Alycia Debnam-Carey",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/upeSfJVt6IW0H8RzJ39iVHDh09d.jpg"
+          },
+          {
+            "name": "Ryan Panizza",
+            "char": "Ryan",
+            "photo": "https://image.tmdb.org/t/p/w500/qXqyiptta4EZR52ckGsaFLoLphl.jpg"
+          },
+          {
+            "name": "Josh Thomson",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/pQXIK0Us9sj4szRPMhX5t5ftQ4i.jpg"
+          },
+          {
+            "name": "Harriet Joyce",
+            "char": "Young Jesse Portman",
+            "photo": "https://image.tmdb.org/t/p/w500/y9SndKJkR24Ig31sQV5qKqVMQMH.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Grant Sputore",
+            "job": "Director"
+          },
+          {
+            "name": "大衛·卡拉哈姆",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Post Production",
+        "origLang": "en",
+        "origTitle": "Godzilla x Kong: Supernova",
+        "platforms": [],
+        "popularity": 34.454,
+        "imdbId": "tt32561550",
+        "countries": [
+          "United States"
+        ],
+        "detail": {
+          "duration": "",
+          "genres": [
+            "科幻",
+            "動作",
+            "冒險"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/te3tfcwTadbDU3sCo72fBbOgbtH.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/8BPQq2qic7qpbZTIm5ZGYR7bBfy.jpg",
+          "voteAverage": "",
+          "trailerKey": null,
+          "imdbId": "tt32561550",
+          "countries": [
+            "United States"
+          ],
+          "cast": [
+            {
+              "name": "凱特琳·德弗",
+              "char": "Jesse Portman",
+              "photo": "https://image.tmdb.org/t/p/w500/np5rBCFRdeS1sXePL8uY09ktoC4.jpg"
+            },
+            {
+              "name": "傑克·歐康納",
+              "char": "John Portman",
+              "photo": "https://image.tmdb.org/t/p/w500/tCzR4clrIkbkijuJBYsNoEuwRDa.jpg"
+            },
+            {
+              "name": "Dan Stevens",
+              "char": "Trapper",
+              "photo": "https://image.tmdb.org/t/p/w500/fFsgginZKH527o38ZfdDxuzx7Ew.jpg"
+            },
+            {
+              "name": "山姆·尼爾",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/iIfuxalf37xUayuGyK0zG7z6WEZ.jpg"
+            },
+            {
+              "name": "Matthew Modine",
+              "char": "E.D.N. General Fulton",
+              "photo": "https://image.tmdb.org/t/p/w500/z974QEHL12qUvLyk6hlWGAmDgom.jpg"
+            },
+            {
+              "name": "戴洛依·林多",
+              "char": "Monarch Director Conway",
+              "photo": "https://image.tmdb.org/t/p/w500/kLwUBBmEIdchrLqwsYzgLB2B6q5.jpg"
+            },
+            {
+              "name": "Alycia Debnam-Carey",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/upeSfJVt6IW0H8RzJ39iVHDh09d.jpg"
+            },
+            {
+              "name": "Ryan Panizza",
+              "char": "Ryan",
+              "photo": "https://image.tmdb.org/t/p/w500/qXqyiptta4EZR52ckGsaFLoLphl.jpg"
+            },
+            {
+              "name": "Josh Thomson",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/pQXIK0Us9sj4szRPMhX5t5ftQ4i.jpg"
+            },
+            {
+              "name": "Harriet Joyce",
+              "char": "Young Jesse Portman",
+              "photo": "https://image.tmdb.org/t/p/w500/y9SndKJkR24Ig31sQV5qKqVMQMH.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Grant Sputore",
+              "job": "Director"
+            },
+            {
+              "name": "大衛·卡拉哈姆",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Post Production",
+          "origLang": "en",
+          "origTitle": "Godzilla x Kong: Supernova",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1288438?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
@@ -32517,9 +33469,9 @@
           }
         ],
         "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/7ovWq4fPBukr5IeRNuJkeKL43am.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/1NOxCc87EHGQ0tMO4hHaxjyNlUp.jpg",
         "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/53gv4cp6SBckYdyzNTqGloaXAo2.jpg",
         "voteAverage": "",
         "genre": [
           "動畫",
@@ -32612,8 +33564,8 @@
             "科幻"
           ],
           "synopsis": "",
-          "poster": "https://image.tmdb.org/t/p/w500/7ovWq4fPBukr5IeRNuJkeKL43am.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/pu9qQUWDfWdp50Cy6sz9Apd9K7P.jpg",
+          "poster": "https://image.tmdb.org/t/p/w500/1NOxCc87EHGQ0tMO4hHaxjyNlUp.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/53gv4cp6SBckYdyzNTqGloaXAo2.jpg",
           "voteAverage": "",
           "trailerKey": "cfquEcHAQX8",
           "imdbId": "tt43609247",
