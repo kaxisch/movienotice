@@ -1,12 +1,276 @@
 {
-  "generated_at": "2026-12-12T14:06:55.578427+08:00",
+  "generated_at": "2026-12-13T06:42:17.396851+08:00",
   "source": "api.themoviedb.org",
   "summary": {
-    "now_count": 92,
-    "soon_count": 61
+    "now_count": 90,
+    "soon_count": 67
   },
   "movies": {
     "now": [
+      {
+        "id": 1381071,
+        "titleZh": "哥吉拉-0.0",
+        "titleEn": "ゴジラ-0.0",
+        "releaseDate": "2026-12-11",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-11",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/smf7tL7UcRPfFSeFTbvii9sgNlp.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+        "voteAverage": "7.6",
+        "genre": [
+          "科幻",
+          "恐怖",
+          "動作"
+        ],
+        "duration": 140,
+        "synopsis": "戰爭讓日本歸零，而哥吉拉將一切推向負數深淵。兩年過去，日本歷經無數艱難掙扎，努力重建家園，終於一步步找回原本的日常。就在人類好不容易守住得來不易的和平之際，新的威脅驟然襲來，瞬間粉碎了希望。",
+        "imdb": "",
+        "rt": "91%",
+        "mc": "74",
+        "ratingMeta": {
+          "rt": {
+            "source": "mdblist",
+            "votes": 230,
+            "lastChanged": "2026-11-24T10:32:53.502312+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 44,
+            "lastChanged": "2026-11-06T19:28:46.924765+08:00"
+          }
+        },
+        "trailerKey": "ej4rt2o9OlA",
+        "cast": [
+          {
+            "name": "神木隆之介",
+            "char": "Kōichi Shikishima",
+            "photo": "https://image.tmdb.org/t/p/w500/ut7ewXjdgUmgkhJ1EtbOo9tbc7s.jpg"
+          },
+          {
+            "name": "濱邊美波",
+            "char": "Noriko Shikishima",
+            "photo": "https://image.tmdb.org/t/p/w500/eQN8N2chINckvQDiNqzDXI0v9vN.jpg"
+          },
+          {
+            "name": "吉岡秀隆",
+            "char": "Kenji Noda",
+            "photo": "https://image.tmdb.org/t/p/w500/xWNS6qStVthhWoxmKDfNS729BjJ.jpg"
+          },
+          {
+            "name": "田中泯",
+            "char": "Kanji Murakami",
+            "photo": "https://image.tmdb.org/t/p/w500/bXmBnejA48Da7LzLdJqTKSVPCwd.jpg"
+          },
+          {
+            "name": "長澤雅美",
+            "char": "Makoto Aoyama",
+            "photo": "https://image.tmdb.org/t/p/w500/yvHhfDOral1DeyBRSzpxsoHz60t.jpg"
+          },
+          {
+            "name": "山田裕貴",
+            "char": "Shiro Mizushima",
+            "photo": "https://image.tmdb.org/t/p/w500/1oRe8UYddBYzyqAjlSwMTIFgg4K.jpg"
+          },
+          {
+            "name": "佐佐木藏之介",
+            "char": "Seiji Akitsu",
+            "photo": "https://image.tmdb.org/t/p/w500/lPDKfLKIKDCBdqig3uhYnPjwY5h.jpg"
+          },
+          {
+            "name": "安藤櫻",
+            "char": "Sumiko Ōta",
+            "photo": "https://image.tmdb.org/t/p/w500/k2R2ryEFEuUe2f3Dsd5yH8aRdqV.jpg"
+          },
+          {
+            "name": "國村隼",
+            "char": "Dr. Ogata",
+            "photo": "https://image.tmdb.org/t/p/w500/zC0GbuXQGPur7i8AkdPUWedmDKz.jpg"
+          },
+          {
+            "name": "田中美央",
+            "char": "Captain Tatsuo Hotta",
+            "photo": "https://image.tmdb.org/t/p/w500/4dXKZqcF1K6n6yVAGVVRlsc1RU0.jpg"
+          },
+          {
+            "name": "永谷咲笑",
+            "char": "Akiko Shikishima",
+            "photo": "https://image.tmdb.org/t/p/w500/tfHWenV2BLQ7qfr6mbHIeFrETFT.jpg"
+          },
+          {
+            "name": "青木崇高",
+            "char": "Sosaku Tachibana",
+            "photo": "https://image.tmdb.org/t/p/w500/l5GdFPBBz717Kiimyqp5ieaglVo.jpg"
+          },
+          {
+            "name": "前原滉",
+            "char": "Akira Hagiwara",
+            "photo": "https://image.tmdb.org/t/p/w500/fpcOA4a1kJ5lFK8iUaWIEhoenhk.jpg"
+          },
+          {
+            "name": "飯田基祐",
+            "char": "Akio Itagaki",
+            "photo": "https://image.tmdb.org/t/p/w500/iPz9FYCpT1XdUtBCE7qTiOD9dFx.jpg"
+          },
+          {
+            "name": "水橋研二",
+            "char": "Kunio Tsuruno",
+            "photo": "https://image.tmdb.org/t/p/w500/2ydE4b4j3gFmx7kPPrGOuVyM4DX.jpg"
+          },
+          {
+            "name": "奧野瑛太",
+            "char": "Heikichi Tokiwa",
+            "photo": "https://image.tmdb.org/t/p/w500/fgtXphm3vU3MYulHbmTTObJQQON.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "山崎貴",
+            "job": "Director"
+          },
+          {
+            "name": "山崎貴",
+            "job": "Writer"
+          }
+        ],
+        "budget": 15000000,
+        "revenue": 125400000,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "ゴジラ-0.0",
+        "platforms": [],
+        "popularity": 50.6143,
+        "imdbId": "tt34384661",
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 140,
+          "genres": [
+            "科幻",
+            "恐怖",
+            "動作"
+          ],
+          "synopsis": "戰爭讓日本歸零，而哥吉拉將一切推向負數深淵。兩年過去，日本歷經無數艱難掙扎，努力重建家園，終於一步步找回原本的日常。就在人類好不容易守住得來不易的和平之際，新的威脅驟然襲來，瞬間粉碎了希望。",
+          "poster": "https://image.tmdb.org/t/p/w500/smf7tL7UcRPfFSeFTbvii9sgNlp.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
+          "voteAverage": "7.6",
+          "trailerKey": "ej4rt2o9OlA",
+          "imdbId": "tt34384661",
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "神木隆之介",
+              "char": "Kōichi Shikishima",
+              "photo": "https://image.tmdb.org/t/p/w500/ut7ewXjdgUmgkhJ1EtbOo9tbc7s.jpg"
+            },
+            {
+              "name": "濱邊美波",
+              "char": "Noriko Shikishima",
+              "photo": "https://image.tmdb.org/t/p/w500/eQN8N2chINckvQDiNqzDXI0v9vN.jpg"
+            },
+            {
+              "name": "吉岡秀隆",
+              "char": "Kenji Noda",
+              "photo": "https://image.tmdb.org/t/p/w500/xWNS6qStVthhWoxmKDfNS729BjJ.jpg"
+            },
+            {
+              "name": "田中泯",
+              "char": "Kanji Murakami",
+              "photo": "https://image.tmdb.org/t/p/w500/bXmBnejA48Da7LzLdJqTKSVPCwd.jpg"
+            },
+            {
+              "name": "長澤雅美",
+              "char": "Makoto Aoyama",
+              "photo": "https://image.tmdb.org/t/p/w500/yvHhfDOral1DeyBRSzpxsoHz60t.jpg"
+            },
+            {
+              "name": "山田裕貴",
+              "char": "Shiro Mizushima",
+              "photo": "https://image.tmdb.org/t/p/w500/1oRe8UYddBYzyqAjlSwMTIFgg4K.jpg"
+            },
+            {
+              "name": "佐佐木藏之介",
+              "char": "Seiji Akitsu",
+              "photo": "https://image.tmdb.org/t/p/w500/lPDKfLKIKDCBdqig3uhYnPjwY5h.jpg"
+            },
+            {
+              "name": "安藤櫻",
+              "char": "Sumiko Ōta",
+              "photo": "https://image.tmdb.org/t/p/w500/k2R2ryEFEuUe2f3Dsd5yH8aRdqV.jpg"
+            },
+            {
+              "name": "國村隼",
+              "char": "Dr. Ogata",
+              "photo": "https://image.tmdb.org/t/p/w500/zC0GbuXQGPur7i8AkdPUWedmDKz.jpg"
+            },
+            {
+              "name": "田中美央",
+              "char": "Captain Tatsuo Hotta",
+              "photo": "https://image.tmdb.org/t/p/w500/4dXKZqcF1K6n6yVAGVVRlsc1RU0.jpg"
+            },
+            {
+              "name": "永谷咲笑",
+              "char": "Akiko Shikishima",
+              "photo": "https://image.tmdb.org/t/p/w500/tfHWenV2BLQ7qfr6mbHIeFrETFT.jpg"
+            },
+            {
+              "name": "青木崇高",
+              "char": "Sosaku Tachibana",
+              "photo": "https://image.tmdb.org/t/p/w500/l5GdFPBBz717Kiimyqp5ieaglVo.jpg"
+            },
+            {
+              "name": "前原滉",
+              "char": "Akira Hagiwara",
+              "photo": "https://image.tmdb.org/t/p/w500/fpcOA4a1kJ5lFK8iUaWIEhoenhk.jpg"
+            },
+            {
+              "name": "飯田基祐",
+              "char": "Akio Itagaki",
+              "photo": "https://image.tmdb.org/t/p/w500/iPz9FYCpT1XdUtBCE7qTiOD9dFx.jpg"
+            },
+            {
+              "name": "水橋研二",
+              "char": "Kunio Tsuruno",
+              "photo": "https://image.tmdb.org/t/p/w500/2ydE4b4j3gFmx7kPPrGOuVyM4DX.jpg"
+            },
+            {
+              "name": "奧野瑛太",
+              "char": "Heikichi Tokiwa",
+              "photo": "https://image.tmdb.org/t/p/w500/fgtXphm3vU3MYulHbmTTObJQQON.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "山崎貴",
+              "job": "Director"
+            },
+            {
+              "name": "山崎貴",
+              "job": "Writer"
+            }
+          ],
+          "budget": 15000000,
+          "revenue": 125400000,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "ゴジラ-0.0",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1381071?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
       {
         "id": 8426,
         "titleZh": "燕尾蝶",
@@ -1193,270 +1457,6 @@
           "platforms": []
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/1262983?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1381071,
-        "titleZh": "哥吉拉-0.0",
-        "titleEn": "ゴジラ-0.0",
-        "releaseDate": "2026-12-11",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-11",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/smf7tL7UcRPfFSeFTbvii9sgNlp.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-        "voteAverage": "7.6",
-        "genre": [
-          "科幻",
-          "恐怖",
-          "動作"
-        ],
-        "duration": 140,
-        "synopsis": "戰爭讓日本歸零，而哥吉拉將一切推向負數深淵。兩年過去，日本歷經無數艱難掙扎，努力重建家園，終於一步步找回原本的日常。就在人類好不容易守住得來不易的和平之際，新的威脅驟然襲來，瞬間粉碎了希望。",
-        "imdb": "",
-        "rt": "91%",
-        "mc": "74",
-        "ratingMeta": {
-          "rt": {
-            "source": "mdblist",
-            "votes": 230,
-            "lastChanged": "2026-11-24T10:32:53.502312+08:00"
-          },
-          "mc": {
-            "source": "mdblist",
-            "votes": 44,
-            "lastChanged": "2026-11-06T19:28:46.924765+08:00"
-          }
-        },
-        "trailerKey": "ej4rt2o9OlA",
-        "cast": [
-          {
-            "name": "神木隆之介",
-            "char": "Kōichi Shikishima",
-            "photo": "https://image.tmdb.org/t/p/w500/ut7ewXjdgUmgkhJ1EtbOo9tbc7s.jpg"
-          },
-          {
-            "name": "濱邊美波",
-            "char": "Noriko Shikishima",
-            "photo": "https://image.tmdb.org/t/p/w500/eQN8N2chINckvQDiNqzDXI0v9vN.jpg"
-          },
-          {
-            "name": "吉岡秀隆",
-            "char": "Kenji Noda",
-            "photo": "https://image.tmdb.org/t/p/w500/xWNS6qStVthhWoxmKDfNS729BjJ.jpg"
-          },
-          {
-            "name": "田中泯",
-            "char": "Kanji Murakami",
-            "photo": "https://image.tmdb.org/t/p/w500/bXmBnejA48Da7LzLdJqTKSVPCwd.jpg"
-          },
-          {
-            "name": "長澤雅美",
-            "char": "Makoto Aoyama",
-            "photo": "https://image.tmdb.org/t/p/w500/yvHhfDOral1DeyBRSzpxsoHz60t.jpg"
-          },
-          {
-            "name": "山田裕貴",
-            "char": "Shiro Mizushima",
-            "photo": "https://image.tmdb.org/t/p/w500/1oRe8UYddBYzyqAjlSwMTIFgg4K.jpg"
-          },
-          {
-            "name": "佐佐木藏之介",
-            "char": "Seiji Akitsu",
-            "photo": "https://image.tmdb.org/t/p/w500/lPDKfLKIKDCBdqig3uhYnPjwY5h.jpg"
-          },
-          {
-            "name": "安藤櫻",
-            "char": "Sumiko Ōta",
-            "photo": "https://image.tmdb.org/t/p/w500/k2R2ryEFEuUe2f3Dsd5yH8aRdqV.jpg"
-          },
-          {
-            "name": "國村隼",
-            "char": "Dr. Ogata",
-            "photo": "https://image.tmdb.org/t/p/w500/zC0GbuXQGPur7i8AkdPUWedmDKz.jpg"
-          },
-          {
-            "name": "田中美央",
-            "char": "Captain Tatsuo Hotta",
-            "photo": "https://image.tmdb.org/t/p/w500/4dXKZqcF1K6n6yVAGVVRlsc1RU0.jpg"
-          },
-          {
-            "name": "永谷咲笑",
-            "char": "Akiko Shikishima",
-            "photo": "https://image.tmdb.org/t/p/w500/tfHWenV2BLQ7qfr6mbHIeFrETFT.jpg"
-          },
-          {
-            "name": "青木崇高",
-            "char": "Sosaku Tachibana",
-            "photo": "https://image.tmdb.org/t/p/w500/l5GdFPBBz717Kiimyqp5ieaglVo.jpg"
-          },
-          {
-            "name": "前原滉",
-            "char": "Akira Hagiwara",
-            "photo": "https://image.tmdb.org/t/p/w500/fpcOA4a1kJ5lFK8iUaWIEhoenhk.jpg"
-          },
-          {
-            "name": "飯田基祐",
-            "char": "Akio Itagaki",
-            "photo": "https://image.tmdb.org/t/p/w500/iPz9FYCpT1XdUtBCE7qTiOD9dFx.jpg"
-          },
-          {
-            "name": "水橋研二",
-            "char": "Kunio Tsuruno",
-            "photo": "https://image.tmdb.org/t/p/w500/2ydE4b4j3gFmx7kPPrGOuVyM4DX.jpg"
-          },
-          {
-            "name": "奧野瑛太",
-            "char": "Heikichi Tokiwa",
-            "photo": "https://image.tmdb.org/t/p/w500/fgtXphm3vU3MYulHbmTTObJQQON.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "山崎貴",
-            "job": "Director"
-          },
-          {
-            "name": "山崎貴",
-            "job": "Writer"
-          }
-        ],
-        "budget": 15000000,
-        "revenue": 125400000,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "ゴジラ-0.0",
-        "platforms": [],
-        "popularity": 50.6143,
-        "imdbId": "tt34384661",
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 140,
-          "genres": [
-            "科幻",
-            "恐怖",
-            "動作"
-          ],
-          "synopsis": "戰爭讓日本歸零，而哥吉拉將一切推向負數深淵。兩年過去，日本歷經無數艱難掙扎，努力重建家園，終於一步步找回原本的日常。就在人類好不容易守住得來不易的和平之際，新的威脅驟然襲來，瞬間粉碎了希望。",
-          "poster": "https://image.tmdb.org/t/p/w500/smf7tL7UcRPfFSeFTbvii9sgNlp.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-          "voteAverage": "7.6",
-          "trailerKey": "ej4rt2o9OlA",
-          "imdbId": "tt34384661",
-          "countries": [
-            "Japan"
-          ],
-          "cast": [
-            {
-              "name": "神木隆之介",
-              "char": "Kōichi Shikishima",
-              "photo": "https://image.tmdb.org/t/p/w500/ut7ewXjdgUmgkhJ1EtbOo9tbc7s.jpg"
-            },
-            {
-              "name": "濱邊美波",
-              "char": "Noriko Shikishima",
-              "photo": "https://image.tmdb.org/t/p/w500/eQN8N2chINckvQDiNqzDXI0v9vN.jpg"
-            },
-            {
-              "name": "吉岡秀隆",
-              "char": "Kenji Noda",
-              "photo": "https://image.tmdb.org/t/p/w500/xWNS6qStVthhWoxmKDfNS729BjJ.jpg"
-            },
-            {
-              "name": "田中泯",
-              "char": "Kanji Murakami",
-              "photo": "https://image.tmdb.org/t/p/w500/bXmBnejA48Da7LzLdJqTKSVPCwd.jpg"
-            },
-            {
-              "name": "長澤雅美",
-              "char": "Makoto Aoyama",
-              "photo": "https://image.tmdb.org/t/p/w500/yvHhfDOral1DeyBRSzpxsoHz60t.jpg"
-            },
-            {
-              "name": "山田裕貴",
-              "char": "Shiro Mizushima",
-              "photo": "https://image.tmdb.org/t/p/w500/1oRe8UYddBYzyqAjlSwMTIFgg4K.jpg"
-            },
-            {
-              "name": "佐佐木藏之介",
-              "char": "Seiji Akitsu",
-              "photo": "https://image.tmdb.org/t/p/w500/lPDKfLKIKDCBdqig3uhYnPjwY5h.jpg"
-            },
-            {
-              "name": "安藤櫻",
-              "char": "Sumiko Ōta",
-              "photo": "https://image.tmdb.org/t/p/w500/k2R2ryEFEuUe2f3Dsd5yH8aRdqV.jpg"
-            },
-            {
-              "name": "國村隼",
-              "char": "Dr. Ogata",
-              "photo": "https://image.tmdb.org/t/p/w500/zC0GbuXQGPur7i8AkdPUWedmDKz.jpg"
-            },
-            {
-              "name": "田中美央",
-              "char": "Captain Tatsuo Hotta",
-              "photo": "https://image.tmdb.org/t/p/w500/4dXKZqcF1K6n6yVAGVVRlsc1RU0.jpg"
-            },
-            {
-              "name": "永谷咲笑",
-              "char": "Akiko Shikishima",
-              "photo": "https://image.tmdb.org/t/p/w500/tfHWenV2BLQ7qfr6mbHIeFrETFT.jpg"
-            },
-            {
-              "name": "青木崇高",
-              "char": "Sosaku Tachibana",
-              "photo": "https://image.tmdb.org/t/p/w500/l5GdFPBBz717Kiimyqp5ieaglVo.jpg"
-            },
-            {
-              "name": "前原滉",
-              "char": "Akira Hagiwara",
-              "photo": "https://image.tmdb.org/t/p/w500/fpcOA4a1kJ5lFK8iUaWIEhoenhk.jpg"
-            },
-            {
-              "name": "飯田基祐",
-              "char": "Akio Itagaki",
-              "photo": "https://image.tmdb.org/t/p/w500/iPz9FYCpT1XdUtBCE7qTiOD9dFx.jpg"
-            },
-            {
-              "name": "水橋研二",
-              "char": "Kunio Tsuruno",
-              "photo": "https://image.tmdb.org/t/p/w500/2ydE4b4j3gFmx7kPPrGOuVyM4DX.jpg"
-            },
-            {
-              "name": "奧野瑛太",
-              "char": "Heikichi Tokiwa",
-              "photo": "https://image.tmdb.org/t/p/w500/fgtXphm3vU3MYulHbmTTObJQQON.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "山崎貴",
-              "job": "Director"
-            },
-            {
-              "name": "山崎貴",
-              "job": "Writer"
-            }
-          ],
-          "budget": 15000000,
-          "revenue": 125400000,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "ゴジラ-0.0",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1381071?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
@@ -2666,7 +2666,7 @@
           {
             "name": "艾美莉卡·弗利拉",
             "char": "Mom (Carmen) (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/7q9uUWnaIjveX8DTU2lcA7mA3dp.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/wbh7DIXy2ZOPcufeK2HUlYXP3YT.jpg"
           },
           {
             "name": "Paula Pell",
@@ -2793,7 +2793,7 @@
             {
               "name": "艾美莉卡·弗利拉",
               "char": "Mom (Carmen) (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/7q9uUWnaIjveX8DTU2lcA7mA3dp.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/wbh7DIXy2ZOPcufeK2HUlYXP3YT.jpg"
             },
             {
               "name": "Paula Pell",
@@ -2892,13 +2892,13 @@
         "duration": 87,
         "synopsis": "三名太空人在返航途中遭遇大氣層事故，失事的太空返回艙沉入海底，三名倖存的太空人被死死困在金屬牢籠裡。隨著外殼在巨大水壓下發出瀕臨碎裂的聲響，艙內氧氣也正迅速耗盡。沒有訊號、沒有援軍，唯一生機在遙遠的海面之上，但氧氣根本不夠三個人一起活著離開。",
         "imdb": "",
-        "rt": "25%",
+        "rt": "27%",
         "mc": "30",
         "ratingMeta": {
           "rt": {
             "source": "mdblist",
-            "votes": 20,
-            "lastChanged": "2026-12-09T07:47:00.503620+08:00"
+            "votes": 22,
+            "lastChanged": "2026-12-13T06:42:17.396851+08:00"
           },
           "mc": {
             "source": "mdblist",
@@ -2936,16 +2936,16 @@
         ],
         "crew": [
           {
+            "name": "Elizabeth Morris",
+            "job": "Writer"
+          },
+          {
+            "name": "Matt Mitchell",
+            "job": "Writer"
+          },
+          {
             "name": "Martin Owen",
             "job": "Director"
-          },
-          {
-            "name": "伊卓瑞斯·艾巴",
-            "job": "Director"
-          },
-          {
-            "name": "Vicki Sargent",
-            "job": "Writer"
           }
         ],
         "budget": 0,
@@ -3005,16 +3005,16 @@
           ],
           "crew": [
             {
+              "name": "Elizabeth Morris",
+              "job": "Writer"
+            },
+            {
+              "name": "Matt Mitchell",
+              "job": "Writer"
+            },
+            {
               "name": "Martin Owen",
               "job": "Director"
-            },
-            {
-              "name": "伊卓瑞斯·艾巴",
-              "job": "Director"
-            },
-            {
-              "name": "Vicki Sargent",
-              "job": "Writer"
             }
           ],
           "budget": 0,
@@ -5073,12 +5073,12 @@
         ],
         "crew": [
           {
-            "name": "James Ivory",
-            "job": "Director"
-          },
-          {
             "name": "露絲·鮑爾·賈華拉",
             "job": "Screenplay"
+          },
+          {
+            "name": "James Ivory",
+            "job": "Director"
           }
         ],
         "budget": 3000000,
@@ -5191,12 +5191,12 @@
           ],
           "crew": [
             {
-              "name": "James Ivory",
-              "job": "Director"
-            },
-            {
               "name": "露絲·鮑爾·賈華拉",
               "job": "Screenplay"
+            },
+            {
+              "name": "James Ivory",
+              "job": "Director"
             }
           ],
           "budget": 3000000,
@@ -6546,7 +6546,7 @@
         "origLang": "en",
         "origTitle": "Michael Jackson's HiStory: The King of Pop 1958-2009",
         "platforms": [],
-        "popularity": 0.7895,
+        "popularity": 0.7411,
         "imdbId": null,
         "countries": [],
         "detail": {
@@ -6883,7 +6883,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/pmlGJnCqFDdUnixgsIsol1gbBgu.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
-        "voteAverage": "6.8",
+        "voteAverage": "6.7",
         "genre": [
           "恐怖",
           "懸疑",
@@ -7025,7 +7025,7 @@
           "synopsis": "一名失蹤36年的男子屍體在一樁駭人命案現場被發現，他的女兒梅格由此追查父親隱密的黑暗過往。",
           "poster": "https://image.tmdb.org/t/p/w500/pmlGJnCqFDdUnixgsIsol1gbBgu.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
-          "voteAverage": "6.8",
+          "voteAverage": "6.7",
           "trailerKey": "aOW8auL09m0",
           "imdbId": "tt32358390",
           "countries": [
@@ -7283,7 +7283,7 @@
         "origLang": "en",
         "origTitle": "Everybody Digs Bill Evans",
         "platforms": [],
-        "popularity": 3.963,
+        "popularity": 3.7573,
         "imdbId": "tt34347792",
         "countries": [
           "Ireland",
@@ -7547,7 +7547,7 @@
         "origLang": "en",
         "origTitle": "Focker In-Law",
         "platforms": [],
-        "popularity": 41.8245,
+        "popularity": 38.9259,
         "imdbId": "tt34966140",
         "countries": [
           "United States"
@@ -7977,7 +7977,7 @@
         "origLang": "ja",
         "origTitle": "踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ！",
         "platforms": [],
-        "popularity": 1.2083,
+        "popularity": 1.1081,
         "imdbId": "tt40826527",
         "countries": [
           "Japan"
@@ -8228,7 +8228,7 @@
         "origLang": "ja",
         "origTitle": "パリに咲くエトワール",
         "platforms": [],
-        "popularity": 1.8326,
+        "popularity": 1.863,
         "imdbId": "tt37874634",
         "countries": [
           "Japan"
@@ -8754,7 +8754,7 @@
         "origLang": "en",
         "origTitle": "Hexed",
         "platforms": [],
-        "popularity": 61.3212,
+        "popularity": 59.7058,
         "imdbId": "tt38077943",
         "countries": [
           "United States",
@@ -8918,7 +8918,7 @@
         "ratingMeta": {
           "rt": {
             "source": "mdblist",
-            "votes": 211,
+            "votes": 213,
             "lastChanged": "2026-12-06T16:05:29.535676+08:00"
           },
           "mc": {
@@ -9621,7 +9621,7 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 184,
+            "votes": 186,
             "lastChanged": "2026-12-06T08:31:47.625811+08:00"
           },
           "mc": {
@@ -9729,7 +9729,7 @@
         "origLang": "en",
         "origTitle": "Paper Tiger",
         "platforms": [],
-        "popularity": 15.6734,
+        "popularity": 13.9007,
         "imdbId": "tt34385689",
         "countries": [
           "United States",
@@ -10635,7 +10635,7 @@
         "origLang": "ja",
         "origTitle": "純愛上等！",
         "platforms": [],
-        "popularity": 1.0892,
+        "popularity": 1.095,
         "imdbId": "tt42289343",
         "countries": [
           "Japan"
@@ -10867,7 +10867,7 @@
         "origLang": "te",
         "origTitle": "Bāhubali: The Epic",
         "platforms": [],
-        "popularity": 2.6052,
+        "popularity": 2.8366,
         "imdbId": "tt37893389",
         "countries": [
           "India"
@@ -11922,7 +11922,7 @@
         "origLang": "ja",
         "origTitle": "黒牢城",
         "platforms": [],
-        "popularity": 5.4478,
+        "popularity": 5.9799,
         "imdbId": "tt39602215",
         "countries": [
           "Japan"
@@ -12438,7 +12438,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/rCzPWWRHat2k5eSqDMAxIVWkVB4.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-        "voteAverage": "6.4",
+        "voteAverage": "6.5",
         "genre": [
           "動作",
           "犯罪",
@@ -12575,7 +12575,7 @@
           "synopsis": "一群深諳社群媒體操作的銀行搶匪，將一場場大膽搶案全程直播，卻不知道日益高漲的網路聲量，已讓他們成為一名資深 FBI 探員與一位天才軟體工程師鎖定的目標。即使這對意想不到的搭檔逐步逼近，這群大盜仍不斷突破極限，為了他們的信念押上一切，籌劃最野心勃勃的終極搶案。",
           "poster": "https://image.tmdb.org/t/p/w500/rCzPWWRHat2k5eSqDMAxIVWkVB4.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
-          "voteAverage": "6.4",
+          "voteAverage": "6.5",
           "trailerKey": "5rEgAVkGkDk",
           "imdbId": "tt35866986",
           "countries": [
@@ -12852,7 +12852,7 @@
           {
             "name": "山田杏奈",
             "char": "Ai",
-            "photo": "https://image.tmdb.org/t/p/w500/2cCWdsCpZbG67HJ96QdI9VVvh0G.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/tY9KPglRDadZm099Bbw6Rmaucc3.jpg"
           },
           {
             "name": "青木柚",
@@ -12970,7 +12970,7 @@
             {
               "name": "山田杏奈",
               "char": "Ai",
-              "photo": "https://image.tmdb.org/t/p/w500/2cCWdsCpZbG67HJ96QdI9VVvh0G.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/tY9KPglRDadZm099Bbw6Rmaucc3.jpg"
             },
             {
               "name": "青木柚",
@@ -13086,7 +13086,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/rrXav7xlmgOmKmAEy6VY5tWs0AA.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/zAaCSWZCs9IgEn7GiUkDuEtYQKf.jpg",
-        "voteAverage": "6.0",
+        "voteAverage": "8.0",
         "genre": [
           "懸疑",
           "劇情"
@@ -13160,7 +13160,7 @@
           "synopsis": "突破激烈的競爭，6名求職者進到最終面試。他們在一個月內準備小組討論，夢想著能獲得這份工作。但現在，他們必須在兩個小時內，自行選出唯一一名錄取者。在觀察攝影機的逼迫下，為了決定錄取者人選，他們不斷進行討論與投票，後來他們發現了寫著各自名字的神祕信封。每當打開一個信封，就會公開不知是否為真的真相，原本約好要在最終面試時公平競爭的他們，開始轉變成一場失控的爆料大戰……揭發履歷上沒寫的祕密！犯人是否就在我們之中？",
           "poster": "https://image.tmdb.org/t/p/w500/rrXav7xlmgOmKmAEy6VY5tWs0AA.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/zAaCSWZCs9IgEn7GiUkDuEtYQKf.jpg",
-          "voteAverage": "6.0",
+          "voteAverage": "8.0",
           "trailerKey": "ojaJjxAFHR0",
           "imdbId": "tt44980509",
           "countries": [
@@ -13352,7 +13352,7 @@
         "origLang": "th",
         "origTitle": "ธี่หยด: สมิงเขาขวาง",
         "platforms": [],
-        "popularity": 6.8856,
+        "popularity": 6.5385,
         "imdbId": "tt42680348",
         "countries": [
           "Thailand"
@@ -13820,7 +13820,7 @@
         "origLang": "zh",
         "origTitle": "黑潮",
         "platforms": [],
-        "popularity": 1.2942,
+        "popularity": 1.5543,
         "imdbId": "tt35486825",
         "countries": [
           "Malaysia"
@@ -14003,7 +14003,7 @@
         "origLang": "cn",
         "origTitle": "廚師發辦",
         "platforms": [],
-        "popularity": 0.4171,
+        "popularity": 0.5232,
         "imdbId": null,
         "countries": [
           "Hong Kong SAR China",
@@ -14494,8 +14494,8 @@
         ],
         "crew": [
           {
-            "name": "Barbara Miller",
-            "job": "Director"
+            "name": "Philip Delaquis",
+            "job": "Writer"
           },
           {
             "name": "Barbara Miller",
@@ -14542,8 +14542,8 @@
           ],
           "crew": [
             {
-              "name": "Barbara Miller",
-              "job": "Director"
+              "name": "Philip Delaquis",
+              "job": "Writer"
             },
             {
               "name": "Barbara Miller",
@@ -15257,7 +15257,7 @@
             "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
           }
         ],
-        "popularity": 5.5493,
+        "popularity": 4.9305,
         "imdbId": "tt1533117",
         "countries": [
           "China",
@@ -15815,12 +15815,12 @@
         ],
         "crew": [
           {
-            "name": "Mark Vanselow",
-            "job": "Director"
-          },
-          {
             "name": "Thompson Evans",
             "job": "Writer"
+          },
+          {
+            "name": "Mark Vanselow",
+            "job": "Director"
           }
         ],
         "budget": 0,
@@ -15933,12 +15933,12 @@
           ],
           "crew": [
             {
-              "name": "Mark Vanselow",
-              "job": "Director"
-            },
-            {
               "name": "Thompson Evans",
               "job": "Writer"
+            },
+            {
+              "name": "Mark Vanselow",
+              "job": "Director"
             }
           ],
           "budget": 0,
@@ -16327,7 +16327,7 @@
       {
         "id": 1061798,
         "titleZh": "Jim Queen：肌情四射",
-        "titleEn": "Jim Queen à la Recherche de la Chloroqueer",
+        "titleEn": "Jim Queen à la recherche de la Chloroqueer",
         "releaseDate": "2026-10-23",
         "releaseYear": "2026",
         "isRerelease": false,
@@ -16438,11 +16438,11 @@
         ],
         "crew": [
           {
-            "name": "Nicolas Athané",
+            "name": "Marco Nguyen",
             "job": "Director"
           },
           {
-            "name": "Marco Nguyen",
+            "name": "Nicolas Athané",
             "job": "Director"
           },
           {
@@ -16454,7 +16454,7 @@
         "revenue": 0,
         "status": "Released",
         "origLang": "fr",
-        "origTitle": "Jim Queen à la Recherche de la Chloroqueer",
+        "origTitle": "Jim Queen à la recherche de la Chloroqueer",
         "platforms": [],
         "popularity": 5.6719,
         "imdbId": "tt36955518",
@@ -16547,11 +16547,11 @@
           ],
           "crew": [
             {
-              "name": "Nicolas Athané",
+              "name": "Marco Nguyen",
               "job": "Director"
             },
             {
-              "name": "Marco Nguyen",
+              "name": "Nicolas Athané",
               "job": "Director"
             },
             {
@@ -16563,7 +16563,7 @@
           "revenue": 0,
           "status": "Released",
           "origLang": "fr",
-          "origTitle": "Jim Queen à la Recherche de la Chloroqueer",
+          "origTitle": "Jim Queen à la recherche de la Chloroqueer",
           "platforms": []
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/1061798?language=zh-TW",
@@ -16987,7 +16987,7 @@
             "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
           }
         ],
-        "popularity": 233.1029,
+        "popularity": 227.0997,
         "imdbId": "tt34890576",
         "countries": [
           "United States"
@@ -17121,6 +17121,187 @@
           ]
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/1400940?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1590933,
+        "titleZh": "宛如星辰的你",
+        "titleEn": "汝、星のごとく",
+        "releaseDate": "2026-10-16",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-10-16",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/roOo3p5xBdeBYcq3BB8xtvVA7ri.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/fGwgblkNDNAnwrHckFkWSkJNR4W.jpg",
+        "voteAverage": "7.3",
+        "genre": [
+          "劇情",
+          "愛情"
+        ],
+        "duration": 135,
+        "synopsis": "在擁有美麗的海景和天空的某座瀨戶內海島嶼上，轉學到島上的男高中生櫂，遇見了在這座島上長大的曉海。原生家庭都不美滿的兩人，成為彼此唯一的心靈支柱而相戀了。為了抓住夢想而到東京的櫂，為了家人而在島上工作的曉海，兩人無情地面臨無數條岔路。15年戀愛的結果，兩人所做出的決定究竟是……",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": "7M-467y5LlM",
+        "cast": [
+          {
+            "name": "橫濱流星",
+            "char": "Kai Aono",
+            "photo": "https://image.tmdb.org/t/p/w500/1CuhDbqhCf5QNsjfpBxQzzlCLYh.jpg"
+          },
+          {
+            "name": "廣瀨鈴",
+            "char": "Akimi Inoue",
+            "photo": "https://image.tmdb.org/t/p/w500/rLBh5L2vwjF8cuSuVR0RydlzuID.jpg"
+          },
+          {
+            "name": "松村北斗",
+            "char": "Naoto Kuzumi",
+            "photo": "https://image.tmdb.org/t/p/w500/d6pnNaGtddyT4A9Luj3kRsGsKyz.jpg"
+          },
+          {
+            "name": "中村杏",
+            "char": "Eri Nikaidō",
+            "photo": "https://image.tmdb.org/t/p/w500/1E74om6R0oaTedZoBfJ768kuisi.jpg"
+          },
+          {
+            "name": "濱田岳",
+            "char": "Jūshi Ueki",
+            "photo": "https://image.tmdb.org/t/p/w500/ynU2RcHBVbTX7aaXiaSKY7njvpx.jpg"
+          },
+          {
+            "name": "尾野真千子",
+            "char": "Honoka Aono",
+            "photo": "https://image.tmdb.org/t/p/w500/yGD1ENVq3sRsOyPDtZMFIynXDUc.jpg"
+          },
+          {
+            "name": "木村佳乃",
+            "char": "Shiho Inoue",
+            "photo": "https://image.tmdb.org/t/p/w500/fI0ALURUC3CO96fEb33f4iijlF.jpg"
+          },
+          {
+            "name": "石田百合子",
+            "char": "Tōko Hayashi",
+            "photo": "https://image.tmdb.org/t/p/w500/cADoBCi603Chz2IaxcwWT2mNwCf.jpg"
+          },
+          {
+            "name": "長谷川博己",
+            "char": "Sōsuke Kitahara",
+            "photo": "https://image.tmdb.org/t/p/w500/aWfpj9ndyDq2xsSrABRRscAkcaa.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "藤井道人",
+            "job": "Director"
+          },
+          {
+            "name": "安達奈緒子",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 15003000,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "汝、星のごとく",
+        "platforms": [],
+        "popularity": 4.3803,
+        "imdbId": "tt43738759",
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 135,
+          "genres": [
+            "劇情",
+            "愛情"
+          ],
+          "synopsis": "在擁有美麗的海景和天空的某座瀨戶內海島嶼上，轉學到島上的男高中生櫂，遇見了在這座島上長大的曉海。原生家庭都不美滿的兩人，成為彼此唯一的心靈支柱而相戀了。為了抓住夢想而到東京的櫂，為了家人而在島上工作的曉海，兩人無情地面臨無數條岔路。15年戀愛的結果，兩人所做出的決定究竟是……",
+          "poster": "https://image.tmdb.org/t/p/w500/roOo3p5xBdeBYcq3BB8xtvVA7ri.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/fGwgblkNDNAnwrHckFkWSkJNR4W.jpg",
+          "voteAverage": "7.3",
+          "trailerKey": "7M-467y5LlM",
+          "imdbId": "tt43738759",
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "橫濱流星",
+              "char": "Kai Aono",
+              "photo": "https://image.tmdb.org/t/p/w500/1CuhDbqhCf5QNsjfpBxQzzlCLYh.jpg"
+            },
+            {
+              "name": "廣瀨鈴",
+              "char": "Akimi Inoue",
+              "photo": "https://image.tmdb.org/t/p/w500/rLBh5L2vwjF8cuSuVR0RydlzuID.jpg"
+            },
+            {
+              "name": "松村北斗",
+              "char": "Naoto Kuzumi",
+              "photo": "https://image.tmdb.org/t/p/w500/d6pnNaGtddyT4A9Luj3kRsGsKyz.jpg"
+            },
+            {
+              "name": "中村杏",
+              "char": "Eri Nikaidō",
+              "photo": "https://image.tmdb.org/t/p/w500/1E74om6R0oaTedZoBfJ768kuisi.jpg"
+            },
+            {
+              "name": "濱田岳",
+              "char": "Jūshi Ueki",
+              "photo": "https://image.tmdb.org/t/p/w500/ynU2RcHBVbTX7aaXiaSKY7njvpx.jpg"
+            },
+            {
+              "name": "尾野真千子",
+              "char": "Honoka Aono",
+              "photo": "https://image.tmdb.org/t/p/w500/yGD1ENVq3sRsOyPDtZMFIynXDUc.jpg"
+            },
+            {
+              "name": "木村佳乃",
+              "char": "Shiho Inoue",
+              "photo": "https://image.tmdb.org/t/p/w500/fI0ALURUC3CO96fEb33f4iijlF.jpg"
+            },
+            {
+              "name": "石田百合子",
+              "char": "Tōko Hayashi",
+              "photo": "https://image.tmdb.org/t/p/w500/cADoBCi603Chz2IaxcwWT2mNwCf.jpg"
+            },
+            {
+              "name": "長谷川博己",
+              "char": "Sōsuke Kitahara",
+              "photo": "https://image.tmdb.org/t/p/w500/aWfpj9ndyDq2xsSrABRRscAkcaa.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "藤井道人",
+              "job": "Director"
+            },
+            {
+              "name": "安達奈緒子",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 15003000,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "汝、星のごとく",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1590933?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
@@ -17277,310 +17458,6 @@
         "sourceBucket": "tmdb"
       },
       {
-        "id": 1590933,
-        "titleZh": "宛如星辰的你",
-        "titleEn": "汝、星のごとく",
-        "releaseDate": "2026-10-16",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-10-16",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/roOo3p5xBdeBYcq3BB8xtvVA7ri.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/fGwgblkNDNAnwrHckFkWSkJNR4W.jpg",
-        "voteAverage": "7.3",
-        "genre": [
-          "劇情",
-          "愛情"
-        ],
-        "duration": 135,
-        "synopsis": "在擁有美麗的海景和天空的某座瀨戶內海島嶼上，轉學到島上的男高中生櫂，遇見了在這座島上長大的曉海。原生家庭都不美滿的兩人，成為彼此唯一的心靈支柱而相戀了。為了抓住夢想而到東京的櫂，為了家人而在島上工作的曉海，兩人無情地面臨無數條岔路。15年戀愛的結果，兩人所做出的決定究竟是……",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": "7M-467y5LlM",
-        "cast": [
-          {
-            "name": "橫濱流星",
-            "char": "Kai Aono",
-            "photo": "https://image.tmdb.org/t/p/w500/1CuhDbqhCf5QNsjfpBxQzzlCLYh.jpg"
-          },
-          {
-            "name": "廣瀨鈴",
-            "char": "Akimi Inoue",
-            "photo": "https://image.tmdb.org/t/p/w500/rLBh5L2vwjF8cuSuVR0RydlzuID.jpg"
-          },
-          {
-            "name": "松村北斗",
-            "char": "Naoto Kuzumi",
-            "photo": "https://image.tmdb.org/t/p/w500/d6pnNaGtddyT4A9Luj3kRsGsKyz.jpg"
-          },
-          {
-            "name": "中村杏",
-            "char": "Eri Nikaidō",
-            "photo": "https://image.tmdb.org/t/p/w500/1E74om6R0oaTedZoBfJ768kuisi.jpg"
-          },
-          {
-            "name": "濱田岳",
-            "char": "Jūshi Ueki",
-            "photo": "https://image.tmdb.org/t/p/w500/ynU2RcHBVbTX7aaXiaSKY7njvpx.jpg"
-          },
-          {
-            "name": "尾野真千子",
-            "char": "Honoka Aono",
-            "photo": "https://image.tmdb.org/t/p/w500/yGD1ENVq3sRsOyPDtZMFIynXDUc.jpg"
-          },
-          {
-            "name": "木村佳乃",
-            "char": "Shiho Inoue",
-            "photo": "https://image.tmdb.org/t/p/w500/fI0ALURUC3CO96fEb33f4iijlF.jpg"
-          },
-          {
-            "name": "石田百合子",
-            "char": "Tōko Hayashi",
-            "photo": "https://image.tmdb.org/t/p/w500/cADoBCi603Chz2IaxcwWT2mNwCf.jpg"
-          },
-          {
-            "name": "長谷川博己",
-            "char": "Sōsuke Kitahara",
-            "photo": "https://image.tmdb.org/t/p/w500/aWfpj9ndyDq2xsSrABRRscAkcaa.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "藤井道人",
-            "job": "Director"
-          },
-          {
-            "name": "安達奈緒子",
-            "job": "Screenplay"
-          }
-        ],
-        "budget": 0,
-        "revenue": 15003000,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "汝、星のごとく",
-        "platforms": [],
-        "popularity": 4.0442,
-        "imdbId": "tt43738759",
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 135,
-          "genres": [
-            "劇情",
-            "愛情"
-          ],
-          "synopsis": "在擁有美麗的海景和天空的某座瀨戶內海島嶼上，轉學到島上的男高中生櫂，遇見了在這座島上長大的曉海。原生家庭都不美滿的兩人，成為彼此唯一的心靈支柱而相戀了。為了抓住夢想而到東京的櫂，為了家人而在島上工作的曉海，兩人無情地面臨無數條岔路。15年戀愛的結果，兩人所做出的決定究竟是……",
-          "poster": "https://image.tmdb.org/t/p/w500/roOo3p5xBdeBYcq3BB8xtvVA7ri.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/fGwgblkNDNAnwrHckFkWSkJNR4W.jpg",
-          "voteAverage": "7.3",
-          "trailerKey": "7M-467y5LlM",
-          "imdbId": "tt43738759",
-          "countries": [
-            "Japan"
-          ],
-          "cast": [
-            {
-              "name": "橫濱流星",
-              "char": "Kai Aono",
-              "photo": "https://image.tmdb.org/t/p/w500/1CuhDbqhCf5QNsjfpBxQzzlCLYh.jpg"
-            },
-            {
-              "name": "廣瀨鈴",
-              "char": "Akimi Inoue",
-              "photo": "https://image.tmdb.org/t/p/w500/rLBh5L2vwjF8cuSuVR0RydlzuID.jpg"
-            },
-            {
-              "name": "松村北斗",
-              "char": "Naoto Kuzumi",
-              "photo": "https://image.tmdb.org/t/p/w500/d6pnNaGtddyT4A9Luj3kRsGsKyz.jpg"
-            },
-            {
-              "name": "中村杏",
-              "char": "Eri Nikaidō",
-              "photo": "https://image.tmdb.org/t/p/w500/1E74om6R0oaTedZoBfJ768kuisi.jpg"
-            },
-            {
-              "name": "濱田岳",
-              "char": "Jūshi Ueki",
-              "photo": "https://image.tmdb.org/t/p/w500/ynU2RcHBVbTX7aaXiaSKY7njvpx.jpg"
-            },
-            {
-              "name": "尾野真千子",
-              "char": "Honoka Aono",
-              "photo": "https://image.tmdb.org/t/p/w500/yGD1ENVq3sRsOyPDtZMFIynXDUc.jpg"
-            },
-            {
-              "name": "木村佳乃",
-              "char": "Shiho Inoue",
-              "photo": "https://image.tmdb.org/t/p/w500/fI0ALURUC3CO96fEb33f4iijlF.jpg"
-            },
-            {
-              "name": "石田百合子",
-              "char": "Tōko Hayashi",
-              "photo": "https://image.tmdb.org/t/p/w500/cADoBCi603Chz2IaxcwWT2mNwCf.jpg"
-            },
-            {
-              "name": "長谷川博己",
-              "char": "Sōsuke Kitahara",
-              "photo": "https://image.tmdb.org/t/p/w500/aWfpj9ndyDq2xsSrABRRscAkcaa.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "藤井道人",
-              "job": "Director"
-            },
-            {
-              "name": "安達奈緒子",
-              "job": "Screenplay"
-            }
-          ],
-          "budget": 0,
-          "revenue": 15003000,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "汝、星のごとく",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1590933?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1729116,
-        "titleZh": "麵包超人電影版：潘坦與約定之星",
-        "titleEn": "それいけ！アンパンマン　パンタンと約束の星",
-        "releaseDate": "2026-10-16",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-10-16",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/3yJDUQ71qCGC5A63znFFjormKTs.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": null,
-        "voteAverage": "",
-        "genre": [
-          "動畫",
-          "家庭",
-          "冒險"
-        ],
-        "duration": 62,
-        "synopsis": "",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "戶田惠子",
-            "char": "Anpanman",
-            "photo": "https://image.tmdb.org/t/p/w500/jRJIfQLmMyHaNnvlBnnNp3kPx6I.jpg"
-          },
-          {
-            "name": "中尾隆聖",
-            "char": "Baikinman",
-            "photo": "https://image.tmdb.org/t/p/w500/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
-          },
-          {
-            "name": "土屋太鳳",
-            "char": "Pantan",
-            "photo": "https://image.tmdb.org/t/p/w500/n2665l3bguzDTm5CnyP99ipU9Z0.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "矢野博之",
-            "job": "Director"
-          },
-          {
-            "name": "米村正二",
-            "job": "Writer"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "それいけ！アンパンマン　パンタンと約束の星",
-        "platforms": [],
-        "popularity": 0.9161,
-        "imdbId": null,
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 62,
-          "genres": [
-            "動畫",
-            "家庭",
-            "冒險"
-          ],
-          "synopsis": "",
-          "poster": "https://image.tmdb.org/t/p/w500/3yJDUQ71qCGC5A63znFFjormKTs.jpg",
-          "backdrop": null,
-          "voteAverage": "",
-          "trailerKey": null,
-          "imdbId": null,
-          "countries": [
-            "Japan"
-          ],
-          "cast": [
-            {
-              "name": "戶田惠子",
-              "char": "Anpanman",
-              "photo": "https://image.tmdb.org/t/p/w500/jRJIfQLmMyHaNnvlBnnNp3kPx6I.jpg"
-            },
-            {
-              "name": "中尾隆聖",
-              "char": "Baikinman",
-              "photo": "https://image.tmdb.org/t/p/w500/fsxlwNIWj7taqpXRYETmXFk0x1P.jpg"
-            },
-            {
-              "name": "土屋太鳳",
-              "char": "Pantan",
-              "photo": "https://image.tmdb.org/t/p/w500/n2665l3bguzDTm5CnyP99ipU9Z0.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "矢野博之",
-              "job": "Director"
-            },
-            {
-              "name": "米村正二",
-              "job": "Writer"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "それいけ！アンパンマン　パンタンと約束の星",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1729116?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
         "id": 1400837,
         "titleZh": "另一個媽咪",
         "titleEn": "Other Mommy",
@@ -17712,7 +17589,7 @@
           }
         ],
         "budget": 18000000,
-        "revenue": 123233429,
+        "revenue": 123247123,
         "status": "Released",
         "origLang": "en",
         "origTitle": "Other Mommy",
@@ -17722,7 +17599,7 @@
             "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
           }
         ],
-        "popularity": 43.6318,
+        "popularity": 40.9395,
         "imdbId": "tt36586020",
         "countries": [
           "United States"
@@ -17834,7 +17711,7 @@
             }
           ],
           "budget": 18000000,
-          "revenue": 123233429,
+          "revenue": 123247123,
           "status": "Released",
           "origLang": "en",
           "origTitle": "Other Mommy",
@@ -18483,7 +18360,7 @@
         "origLang": "en",
         "origTitle": "Digger",
         "platforms": [],
-        "popularity": 38.2759,
+        "popularity": 36.587,
         "imdbId": "tt31450459",
         "countries": [
           "United States"
@@ -18787,85 +18664,6 @@
         "sourceBucket": "tmdb"
       },
       {
-        "id": 1585389,
-        "titleZh": "讓建築歌唱～徐亞英的交響人生",
-        "titleEn": "讓建築歌唱～徐亞英的交響人生",
-        "releaseDate": "2026-09-24",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-09-24",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/ctoY2dhrVO5cAUXa7IqzDmaarK5.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/v6WdSc1ACVzGirjjxYiJyHjaHju.jpg",
-        "voteAverage": "",
-        "genre": [
-          "紀錄"
-        ],
-        "duration": 111,
-        "synopsis": "華裔建築聲學大師徐亞英長年與貝聿銘、法蘭克蓋瑞等多位普立茲克獎得主的建築大師合作，以隱形的聲學設計著稱，在世界各地設計和建造了近百座文化演出和藝術展覽性建築，而他晚年的集大成之作就在台灣的衛武營國家藝術文化中心，更是他最滿意之作。建築聲學是物理、音樂、建築及科學的總合，聲學家賦予音樂穿梭於經過設計的空間，讓美好的樂音能感動人心。我們跟隨著徐老師清瘦而穩健的步伐，重回他最具代表性的作品，如羅浮宮金字塔、盧森堡愛樂音樂廳等，娓娓道來他如何為建築師解決問題，成爲波宗巴克口中的『Why not』先生。他對聲學的熱情也驅使他不辭勞苦地奔波於每個設計案工地，投入一甲子的光陰追求聲音美學與空間和諧。",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": "GEHfdN147-k",
-        "cast": [],
-        "crew": [
-          {
-            "name": "楊守義",
-            "job": "Director"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "zh",
-        "origTitle": "讓建築歌唱～徐亞英的交響人生",
-        "platforms": [],
-        "popularity": 0.0514,
-        "imdbId": null,
-        "countries": [
-          "Taiwan"
-        ],
-        "detail": {
-          "duration": 111,
-          "genres": [
-            "紀錄"
-          ],
-          "synopsis": "華裔建築聲學大師徐亞英長年與貝聿銘、法蘭克蓋瑞等多位普立茲克獎得主的建築大師合作，以隱形的聲學設計著稱，在世界各地設計和建造了近百座文化演出和藝術展覽性建築，而他晚年的集大成之作就在台灣的衛武營國家藝術文化中心，更是他最滿意之作。建築聲學是物理、音樂、建築及科學的總合，聲學家賦予音樂穿梭於經過設計的空間，讓美好的樂音能感動人心。我們跟隨著徐老師清瘦而穩健的步伐，重回他最具代表性的作品，如羅浮宮金字塔、盧森堡愛樂音樂廳等，娓娓道來他如何為建築師解決問題，成爲波宗巴克口中的『Why not』先生。他對聲學的熱情也驅使他不辭勞苦地奔波於每個設計案工地，投入一甲子的光陰追求聲音美學與空間和諧。",
-          "poster": "https://image.tmdb.org/t/p/w500/ctoY2dhrVO5cAUXa7IqzDmaarK5.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/v6WdSc1ACVzGirjjxYiJyHjaHju.jpg",
-          "voteAverage": "",
-          "trailerKey": "GEHfdN147-k",
-          "imdbId": null,
-          "countries": [
-            "Taiwan"
-          ],
-          "cast": [],
-          "crew": [
-            {
-              "name": "楊守義",
-              "job": "Director"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "zh",
-          "origTitle": "讓建築歌唱～徐亞英的交響人生",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1585389?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
         "id": 1423191,
         "titleZh": "惡靈古堡：爆發夜",
         "titleEn": "Resident Evil",
@@ -18913,9 +18711,9 @@
             "photo": "https://image.tmdb.org/t/p/w500/nvbJNwyhIICUFcS4lhxj9mGvL5z.jpg"
           },
           {
-            "name": "保羅·沃爾特·豪澤爾",
-            "char": "Paul",
-            "photo": "https://image.tmdb.org/t/p/w500/hXjjbYg1Ah8mFf5ZcaakyXzDKMx.jpg"
+            "name": "Zach Cherry",
+            "char": "Carl",
+            "photo": "https://image.tmdb.org/t/p/w500/fT3Wv8ef0Vn0daHWAObCp2Bd4Y.jpg"
           },
           {
             "name": "卡莉·瑞斯",
@@ -18923,34 +18721,24 @@
             "photo": "https://image.tmdb.org/t/p/w500/ruLDXHnKA4aHEQCcFGDAJ7bLTdt.jpg"
           },
           {
-            "name": "Zach Cherry",
-            "char": "Carl",
-            "photo": "https://image.tmdb.org/t/p/w500/fT3Wv8ef0Vn0daHWAObCp2Bd4Y.jpg"
-          },
-          {
-            "name": "強諾·威爾森",
-            "char": "Officer Wilson",
-            "photo": "https://image.tmdb.org/t/p/w500/eZtBoBE0F7Qb9ZyNpacMOQtmWnM.jpg"
-          },
-          {
-            "name": "Shaun W. Loeser",
-            "char": "Puker",
-            "photo": "https://image.tmdb.org/t/p/w500/pMV7kzy7OHk4X93uRGbrdvuFgQB.jpg"
-          },
-          {
-            "name": "札克·克瑞格",
-            "char": "Voice on Intercom (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/bpFGFfWYIrZVK7WjwkVLwIoMKEb.jpg"
-          },
-          {
-            "name": "Emily Piggford",
-            "char": "Dr. Maria Stokes",
-            "photo": "https://image.tmdb.org/t/p/w500/ruijvaNNXzGXqGphQXsoHts1Ovc.jpg"
+            "name": "保羅·沃爾特·豪澤爾",
+            "char": "Paul",
+            "photo": "https://image.tmdb.org/t/p/w500/hXjjbYg1Ah8mFf5ZcaakyXzDKMx.jpg"
           },
           {
             "name": "威爾·梅瑞克",
             "char": "Dave",
             "photo": "https://image.tmdb.org/t/p/w500/zqyH01TJ9WW6TaAULCG2ChSbNwI.jpg"
+          },
+          {
+            "name": "Andrea Miltner",
+            "char": "Pedestrian",
+            "photo": "https://image.tmdb.org/t/p/w500/oBdyio9RROvtUgauXJH6kE2dWEY.jpg"
+          },
+          {
+            "name": "Karel Dobrý",
+            "char": "Farmer",
+            "photo": "https://image.tmdb.org/t/p/w500/mcvTqsqIPTVZiT4saALPljNUQ5B.jpg"
           },
           {
             "name": "Zoé Bellas",
@@ -18968,24 +18756,34 @@
             "photo": "https://image.tmdb.org/t/p/w500/vRnjx2UGdMhvFn5coYZJLKHVWbq.jpg"
           },
           {
-            "name": "Magdalena Šittová",
-            "char": "Agatha",
-            "photo": "https://image.tmdb.org/t/p/w500/6QDtKNoL6DXwJHpzDrvWG3rKSwa.jpg"
+            "name": "Jo Martin",
+            "char": "Andrea Vasquez",
+            "photo": "https://image.tmdb.org/t/p/w500/laBhqkm8ME6dE0BHgla42m9DyQT.jpg"
           },
           {
-            "name": "Andrea Miltner",
-            "char": "Pedestrian",
-            "photo": "https://image.tmdb.org/t/p/w500/oBdyio9RROvtUgauXJH6kE2dWEY.jpg"
+            "name": "Emily Piggford",
+            "char": "Dr. Maria Stokes",
+            "photo": "https://image.tmdb.org/t/p/w500/ruijvaNNXzGXqGphQXsoHts1Ovc.jpg"
+          },
+          {
+            "name": "強諾·威爾森",
+            "char": "Officer Wilson",
+            "photo": "https://image.tmdb.org/t/p/w500/eZtBoBE0F7Qb9ZyNpacMOQtmWnM.jpg"
+          },
+          {
+            "name": "Isla McRae",
+            "char": "RV Girl",
+            "photo": "https://image.tmdb.org/t/p/w500/t39ROabYVn1fmcA8TUWWyfDy6xN.jpg"
+          },
+          {
+            "name": "James Beaumont",
+            "char": "Surgeon",
+            "photo": "https://image.tmdb.org/t/p/w500/aUbnLE9cXhom7k2EaA7OQuuzer8.jpg"
           },
           {
             "name": "Sara Paxton",
-            "char": "Voice of Michelle (voice)",
+            "char": "Michelle (voice)",
             "photo": "https://image.tmdb.org/t/p/w500/DWrjFhjSLY4EFanCMKNPrUmP2p.jpg"
-          },
-          {
-            "name": "Karel Dobrý",
-            "char": "Farmer",
-            "photo": "https://image.tmdb.org/t/p/w500/mcvTqsqIPTVZiT4saALPljNUQ5B.jpg"
           }
         ],
         "crew": [
@@ -19045,9 +18843,9 @@
               "photo": "https://image.tmdb.org/t/p/w500/nvbJNwyhIICUFcS4lhxj9mGvL5z.jpg"
             },
             {
-              "name": "保羅·沃爾特·豪澤爾",
-              "char": "Paul",
-              "photo": "https://image.tmdb.org/t/p/w500/hXjjbYg1Ah8mFf5ZcaakyXzDKMx.jpg"
+              "name": "Zach Cherry",
+              "char": "Carl",
+              "photo": "https://image.tmdb.org/t/p/w500/fT3Wv8ef0Vn0daHWAObCp2Bd4Y.jpg"
             },
             {
               "name": "卡莉·瑞斯",
@@ -19055,34 +18853,24 @@
               "photo": "https://image.tmdb.org/t/p/w500/ruLDXHnKA4aHEQCcFGDAJ7bLTdt.jpg"
             },
             {
-              "name": "Zach Cherry",
-              "char": "Carl",
-              "photo": "https://image.tmdb.org/t/p/w500/fT3Wv8ef0Vn0daHWAObCp2Bd4Y.jpg"
-            },
-            {
-              "name": "強諾·威爾森",
-              "char": "Officer Wilson",
-              "photo": "https://image.tmdb.org/t/p/w500/eZtBoBE0F7Qb9ZyNpacMOQtmWnM.jpg"
-            },
-            {
-              "name": "Shaun W. Loeser",
-              "char": "Puker",
-              "photo": "https://image.tmdb.org/t/p/w500/pMV7kzy7OHk4X93uRGbrdvuFgQB.jpg"
-            },
-            {
-              "name": "札克·克瑞格",
-              "char": "Voice on Intercom (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/bpFGFfWYIrZVK7WjwkVLwIoMKEb.jpg"
-            },
-            {
-              "name": "Emily Piggford",
-              "char": "Dr. Maria Stokes",
-              "photo": "https://image.tmdb.org/t/p/w500/ruijvaNNXzGXqGphQXsoHts1Ovc.jpg"
+              "name": "保羅·沃爾特·豪澤爾",
+              "char": "Paul",
+              "photo": "https://image.tmdb.org/t/p/w500/hXjjbYg1Ah8mFf5ZcaakyXzDKMx.jpg"
             },
             {
               "name": "威爾·梅瑞克",
               "char": "Dave",
               "photo": "https://image.tmdb.org/t/p/w500/zqyH01TJ9WW6TaAULCG2ChSbNwI.jpg"
+            },
+            {
+              "name": "Andrea Miltner",
+              "char": "Pedestrian",
+              "photo": "https://image.tmdb.org/t/p/w500/oBdyio9RROvtUgauXJH6kE2dWEY.jpg"
+            },
+            {
+              "name": "Karel Dobrý",
+              "char": "Farmer",
+              "photo": "https://image.tmdb.org/t/p/w500/mcvTqsqIPTVZiT4saALPljNUQ5B.jpg"
             },
             {
               "name": "Zoé Bellas",
@@ -19100,24 +18888,34 @@
               "photo": "https://image.tmdb.org/t/p/w500/vRnjx2UGdMhvFn5coYZJLKHVWbq.jpg"
             },
             {
-              "name": "Magdalena Šittová",
-              "char": "Agatha",
-              "photo": "https://image.tmdb.org/t/p/w500/6QDtKNoL6DXwJHpzDrvWG3rKSwa.jpg"
+              "name": "Jo Martin",
+              "char": "Andrea Vasquez",
+              "photo": "https://image.tmdb.org/t/p/w500/laBhqkm8ME6dE0BHgla42m9DyQT.jpg"
             },
             {
-              "name": "Andrea Miltner",
-              "char": "Pedestrian",
-              "photo": "https://image.tmdb.org/t/p/w500/oBdyio9RROvtUgauXJH6kE2dWEY.jpg"
+              "name": "Emily Piggford",
+              "char": "Dr. Maria Stokes",
+              "photo": "https://image.tmdb.org/t/p/w500/ruijvaNNXzGXqGphQXsoHts1Ovc.jpg"
+            },
+            {
+              "name": "強諾·威爾森",
+              "char": "Officer Wilson",
+              "photo": "https://image.tmdb.org/t/p/w500/eZtBoBE0F7Qb9ZyNpacMOQtmWnM.jpg"
+            },
+            {
+              "name": "Isla McRae",
+              "char": "RV Girl",
+              "photo": "https://image.tmdb.org/t/p/w500/t39ROabYVn1fmcA8TUWWyfDy6xN.jpg"
+            },
+            {
+              "name": "James Beaumont",
+              "char": "Surgeon",
+              "photo": "https://image.tmdb.org/t/p/w500/aUbnLE9cXhom7k2EaA7OQuuzer8.jpg"
             },
             {
               "name": "Sara Paxton",
-              "char": "Voice of Michelle (voice)",
+              "char": "Michelle (voice)",
               "photo": "https://image.tmdb.org/t/p/w500/DWrjFhjSLY4EFanCMKNPrUmP2p.jpg"
-            },
-            {
-              "name": "Karel Dobrý",
-              "char": "Farmer",
-              "photo": "https://image.tmdb.org/t/p/w500/mcvTqsqIPTVZiT4saALPljNUQ5B.jpg"
             }
           ],
           "crew": [
@@ -19939,7 +19737,7 @@
           {
             "name": "Dave Whitehead",
             "char": "Edric",
-            "photo": null
+            "photo": "https://image.tmdb.org/t/p/w500/gz9c12TKVvIyAxnDZXic6JGxoVg.jpg"
           },
           {
             "name": "Hassam Ghancy",
@@ -20063,7 +19861,7 @@
             {
               "name": "Dave Whitehead",
               "char": "Edric",
-              "photo": null
+              "photo": "https://image.tmdb.org/t/p/w500/gz9c12TKVvIyAxnDZXic6JGxoVg.jpg"
             },
             {
               "name": "Hassam Ghancy",
@@ -20755,11 +20553,11 @@
         ],
         "crew": [
           {
-            "name": "Alex Huston Fischer",
+            "name": "Eleanor Wilson",
             "job": "Director"
           },
           {
-            "name": "Eleanor Wilson",
+            "name": "Alex Huston Fischer",
             "job": "Director"
           },
           {
@@ -20880,11 +20678,11 @@
           ],
           "crew": [
             {
-              "name": "Alex Huston Fischer",
+              "name": "Eleanor Wilson",
               "job": "Director"
             },
             {
-              "name": "Eleanor Wilson",
+              "name": "Alex Huston Fischer",
               "job": "Director"
             },
             {
@@ -21311,7 +21109,7 @@
         "origLang": "ja",
         "origTitle": "セフレの品格 慟哭",
         "platforms": [],
-        "popularity": 1.2667,
+        "popularity": 1.1197,
         "imdbId": null,
         "countries": [
           "Japan"
@@ -21776,11 +21574,11 @@
         "crew": [
           {
             "name": "Alberto Vázquez",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "Alberto Vázquez",
-            "job": "Writer"
+            "job": "Director"
           },
           {
             "name": "F. Xavier Manuel",
@@ -21899,11 +21697,11 @@
           "crew": [
             {
               "name": "Alberto Vázquez",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "Alberto Vázquez",
-              "job": "Writer"
+              "job": "Director"
             },
             {
               "name": "F. Xavier Manuel",
@@ -21918,6 +21716,273 @@
           "platforms": []
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/1061771?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1263904,
+        "titleZh": "鬼夜班",
+        "titleEn": "Monster Pabrik Rambut",
+        "releaseDate": "2026-12-24",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-24",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/ha0niWkYQp7G3PhLxy5eiYijGlL.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/m7pUxa1AaXjuvpFJsb4hvB25Lv.jpg",
+        "voteAverage": "7.0",
+        "genre": [
+          "恐怖",
+          "奇幻"
+        ],
+        "duration": 96,
+        "synopsis": "普特里的母親因為日夜操勞、數日未眠而過世，但工廠老闆馬里亞帝宣稱她是自殺身亡。剛開始普特里信以為真，但她的妹妹伊達卻認為母親的死因是遭到鬼魂附身。為了找出母親死亡的真相，普特里決定效法母親，連續好幾天不眠不休的加班，希望可以親眼見到那個佔據母親身體的黑影……",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": "TNsotrRXxJ0",
+        "cast": [
+          {
+            "name": "Rachel Amanda",
+            "char": "Putri",
+            "photo": "https://image.tmdb.org/t/p/w500/c2Ts2WgLSUUZV6xTmptKruPhQNW.jpg"
+          },
+          {
+            "name": "Lutesha",
+            "char": "Ida",
+            "photo": "https://image.tmdb.org/t/p/w500/aSfXpXNbYlYh0tELg3kSK6BJPyl.jpg"
+          },
+          {
+            "name": "Iqbaal Ramadhan",
+            "char": "Bona",
+            "photo": "https://image.tmdb.org/t/p/w500/AoETtoy7K04cRCtPrGBKTQjJ6BV.jpg"
+          },
+          {
+            "name": "Didik Nini Thowok",
+            "char": "Maryati",
+            "photo": "https://image.tmdb.org/t/p/w500/yG7hzSctHgVFge6t9t3fFT2Uv2V.jpg"
+          },
+          {
+            "name": "Sal Priadi",
+            "char": "Rudi",
+            "photo": "https://image.tmdb.org/t/p/w500/uusnkaPJFsmLNhlCP3THvv8fp4G.jpg"
+          },
+          {
+            "name": "Kev",
+            "char": "Tohar",
+            "photo": "https://image.tmdb.org/t/p/w500/51PEKhcwYkM5GyXUsjgHOAYnfve.jpg"
+          },
+          {
+            "name": "Alit Aryani Willems",
+            "char": "Mrs. Sri",
+            "photo": "https://image.tmdb.org/t/p/w500/rlsS6qehWDVl1ahXPmFJ46SR165.jpg"
+          },
+          {
+            "name": "Ricky Cemor",
+            "char": "Soni",
+            "photo": null
+          },
+          {
+            "name": "Kaluna",
+            "char": "Mimi",
+            "photo": null
+          },
+          {
+            "name": "Yeri Mulyono",
+            "char": "Abbas",
+            "photo": null
+          },
+          {
+            "name": "Moh. Hariyanto",
+            "char": "Mrs. Ajeng",
+            "photo": null
+          },
+          {
+            "name": "Azrina Shafana",
+            "char": "Little Maryati",
+            "photo": null
+          },
+          {
+            "name": "Adinda Vega",
+            "char": "Little Maryati's Mother",
+            "photo": null
+          },
+          {
+            "name": "Hari Haryadi",
+            "char": "Cleaning Service",
+            "photo": null
+          },
+          {
+            "name": "Lisa",
+            "char": "Cleaning Service",
+            "photo": null
+          },
+          {
+            "name": "Albert",
+            "char": "Medic",
+            "photo": null
+          }
+        ],
+        "crew": [
+          {
+            "name": "Edwin",
+            "job": "Director"
+          },
+          {
+            "name": "Eka Kurniawan",
+            "job": "Writer"
+          },
+          {
+            "name": "Edwin",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "id",
+        "origTitle": "Monster Pabrik Rambut",
+        "platforms": [],
+        "popularity": 1.2029,
+        "imdbId": "tt34663597",
+        "countries": [
+          "Indonesia",
+          "Japan",
+          "Singapore",
+          "Germany",
+          "France"
+        ],
+        "detail": {
+          "duration": 96,
+          "genres": [
+            "恐怖",
+            "奇幻"
+          ],
+          "synopsis": "普特里的母親因為日夜操勞、數日未眠而過世，但工廠老闆馬里亞帝宣稱她是自殺身亡。剛開始普特里信以為真，但她的妹妹伊達卻認為母親的死因是遭到鬼魂附身。為了找出母親死亡的真相，普特里決定效法母親，連續好幾天不眠不休的加班，希望可以親眼見到那個佔據母親身體的黑影……",
+          "poster": "https://image.tmdb.org/t/p/w500/ha0niWkYQp7G3PhLxy5eiYijGlL.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/m7pUxa1AaXjuvpFJsb4hvB25Lv.jpg",
+          "voteAverage": "7.0",
+          "trailerKey": "TNsotrRXxJ0",
+          "imdbId": "tt34663597",
+          "countries": [
+            "Indonesia",
+            "Japan",
+            "Singapore",
+            "Germany",
+            "France"
+          ],
+          "cast": [
+            {
+              "name": "Rachel Amanda",
+              "char": "Putri",
+              "photo": "https://image.tmdb.org/t/p/w500/c2Ts2WgLSUUZV6xTmptKruPhQNW.jpg"
+            },
+            {
+              "name": "Lutesha",
+              "char": "Ida",
+              "photo": "https://image.tmdb.org/t/p/w500/aSfXpXNbYlYh0tELg3kSK6BJPyl.jpg"
+            },
+            {
+              "name": "Iqbaal Ramadhan",
+              "char": "Bona",
+              "photo": "https://image.tmdb.org/t/p/w500/AoETtoy7K04cRCtPrGBKTQjJ6BV.jpg"
+            },
+            {
+              "name": "Didik Nini Thowok",
+              "char": "Maryati",
+              "photo": "https://image.tmdb.org/t/p/w500/yG7hzSctHgVFge6t9t3fFT2Uv2V.jpg"
+            },
+            {
+              "name": "Sal Priadi",
+              "char": "Rudi",
+              "photo": "https://image.tmdb.org/t/p/w500/uusnkaPJFsmLNhlCP3THvv8fp4G.jpg"
+            },
+            {
+              "name": "Kev",
+              "char": "Tohar",
+              "photo": "https://image.tmdb.org/t/p/w500/51PEKhcwYkM5GyXUsjgHOAYnfve.jpg"
+            },
+            {
+              "name": "Alit Aryani Willems",
+              "char": "Mrs. Sri",
+              "photo": "https://image.tmdb.org/t/p/w500/rlsS6qehWDVl1ahXPmFJ46SR165.jpg"
+            },
+            {
+              "name": "Ricky Cemor",
+              "char": "Soni",
+              "photo": null
+            },
+            {
+              "name": "Kaluna",
+              "char": "Mimi",
+              "photo": null
+            },
+            {
+              "name": "Yeri Mulyono",
+              "char": "Abbas",
+              "photo": null
+            },
+            {
+              "name": "Moh. Hariyanto",
+              "char": "Mrs. Ajeng",
+              "photo": null
+            },
+            {
+              "name": "Azrina Shafana",
+              "char": "Little Maryati",
+              "photo": null
+            },
+            {
+              "name": "Adinda Vega",
+              "char": "Little Maryati's Mother",
+              "photo": null
+            },
+            {
+              "name": "Hari Haryadi",
+              "char": "Cleaning Service",
+              "photo": null
+            },
+            {
+              "name": "Lisa",
+              "char": "Cleaning Service",
+              "photo": null
+            },
+            {
+              "name": "Albert",
+              "char": "Medic",
+              "photo": null
+            }
+          ],
+          "crew": [
+            {
+              "name": "Edwin",
+              "job": "Director"
+            },
+            {
+              "name": "Eka Kurniawan",
+              "job": "Writer"
+            },
+            {
+              "name": "Edwin",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "id",
+          "origTitle": "Monster Pabrik Rambut",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1263904?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
@@ -22718,7 +22783,7 @@
         "origLang": "ja",
         "origTitle": "見はらし世代",
         "platforms": [],
-        "popularity": 0.8243,
+        "popularity": 0.7683,
         "imdbId": "tt36579933",
         "countries": [
           "Japan"
@@ -22886,7 +22951,7 @@
           {
             "name": "Psalm West",
             "char": "Olly (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/cD441qav5WxGGqRjDGXI3X6uQRc.jpg"
+            "photo": null
           },
           {
             "name": "James Austin Johnson",
@@ -22921,7 +22986,7 @@
           {
             "name": "麥崔伊·拉曼克莉希南",
             "char": "Ava (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/dkhYjeCU5ByYKxAr2wtXz20vb60.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/sLOiWUGC9nKIYCetNvC00Razztc.jpg"
           },
           {
             "name": "Nikki Glaser",
@@ -23016,7 +23081,7 @@
             {
               "name": "Psalm West",
               "char": "Olly (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/cD441qav5WxGGqRjDGXI3X6uQRc.jpg"
+              "photo": null
             },
             {
               "name": "James Austin Johnson",
@@ -23051,7 +23116,7 @@
             {
               "name": "麥崔伊·拉曼克莉希南",
               "char": "Ava (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/dkhYjeCU5ByYKxAr2wtXz20vb60.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/sLOiWUGC9nKIYCetNvC00Razztc.jpg"
             },
             {
               "name": "Nikki Glaser",
@@ -23178,7 +23243,7 @@
         "origLang": "en",
         "origTitle": "Pendulum",
         "platforms": [],
-        "popularity": 2.3532,
+        "popularity": 2.472,
         "imdbId": "tt34378250",
         "countries": [
           "United States"
@@ -23284,7 +23349,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
-        "voteAverage": "8.8",
+        "voteAverage": "8.4",
         "genre": [
           "劇情",
           "驚悚"
@@ -23404,7 +23469,7 @@
         "origLang": "en",
         "origTitle": "Zero A.D.: The Birth of Christ",
         "platforms": [],
-        "popularity": 20.2338,
+        "popularity": 28.5105,
         "imdbId": "tt34491649",
         "countries": [
           "United States",
@@ -23419,7 +23484,7 @@
           "synopsis": "殘暴多疑的希律王聽聞預言，將有一位改變歷史的嬰孩降生，未來將奪走他的王位。為了保住權力，希律王下令屠殺伯利恆所有的男嬰。年輕的瑪利亞與約瑟只能帶著剛出生的孩子逃亡，在希律王的血腥追殺下，守護這個被寄予救世希望的生命……",
           "poster": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
-          "voteAverage": "8.8",
+          "voteAverage": "8.4",
           "trailerKey": null,
           "imdbId": "tt34491649",
           "countries": [
@@ -23598,7 +23663,7 @@
           {
             "name": "珍娜·費舍",
             "char": "Jodi",
-            "photo": "https://image.tmdb.org/t/p/w500/mfKRbOHTPNi9jFSthtjl4FGVZv6.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/qaWWHqpRg8PmM7vChUCv6k6C2Bg.jpg"
           },
           {
             "name": "麥肯娜·葛瑞絲",
@@ -23716,7 +23781,7 @@
             {
               "name": "珍娜·費舍",
               "char": "Jodi",
-              "photo": "https://image.tmdb.org/t/p/w500/mfKRbOHTPNi9jFSthtjl4FGVZv6.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/qaWWHqpRg8PmM7vChUCv6k6C2Bg.jpg"
             },
             {
               "name": "麥肯娜·葛瑞絲",
@@ -25551,6 +25616,232 @@
         "sourceBucket": "tmdb"
       },
       {
+        "id": 1576350,
+        "titleZh": "MGA MAGICAL 10 YEARS DOCUMENTARY FILM ～THE ORIGIN～",
+        "titleEn": "MGA MAGICAL 10 YEARS DOCUMENTARY FILM 〜THE ORIGIN〜",
+        "releaseDate": "2027-01-09",
+        "releaseYear": "2025",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-01-09",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/8CXiuV5o2RQWvYpAj1haacG7Mjy.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/dZ73VPtALxBpon5Po8gVrgQrNq7.jpg",
+        "voteAverage": "",
+        "genre": [
+          "紀錄",
+          "音樂"
+        ],
+        "duration": 125,
+        "synopsis": "",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "大森元貴",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/adgNrPGgRcUG0RYOeNUDDGw18GV.jpg"
+          },
+          {
+            "name": "若井滉斗",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/6XbOSiAcSARWdIypkpYWu6U1cZT.jpg"
+          },
+          {
+            "name": "藤澤涼架",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/6qxZpJbVI6trBomxMif2YYibNGK.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "豊島圭介",
+            "job": "Director"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "MGA MAGICAL 10 YEARS DOCUMENTARY FILM 〜THE ORIGIN〜",
+        "platforms": [],
+        "popularity": 0.6899,
+        "imdbId": "tt39093430",
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 125,
+          "genres": [
+            "紀錄",
+            "音樂"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/8CXiuV5o2RQWvYpAj1haacG7Mjy.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/dZ73VPtALxBpon5Po8gVrgQrNq7.jpg",
+          "voteAverage": "",
+          "trailerKey": null,
+          "imdbId": "tt39093430",
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "大森元貴",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/adgNrPGgRcUG0RYOeNUDDGw18GV.jpg"
+            },
+            {
+              "name": "若井滉斗",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/6XbOSiAcSARWdIypkpYWu6U1cZT.jpg"
+            },
+            {
+              "name": "藤澤涼架",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/6qxZpJbVI6trBomxMif2YYibNGK.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "豊島圭介",
+              "job": "Director"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "MGA MAGICAL 10 YEARS DOCUMENTARY FILM 〜THE ORIGIN〜",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1576350?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1576359,
+        "titleZh": "MGA MAGICAL 10 YEARS ANNIVERSARY LIVE 〜FJORD〜 ON SCREEN",
+        "titleEn": "MGA MAGICAL 10 YEARS ANNIVERSARY LIVE ～FJORD～ ON SCREEN",
+        "releaseDate": "2027-01-09",
+        "releaseYear": "2025",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-01-09",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/bE7Suqtfe7Ysw8hXhFbrwaRz52T.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/bPMejLutbryptloHcADn38PHQ9z.jpg",
+        "voteAverage": "",
+        "genre": [
+          "紀錄",
+          "音樂"
+        ],
+        "duration": 158,
+        "synopsis": "",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "大森元貴",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/adgNrPGgRcUG0RYOeNUDDGw18GV.jpg"
+          },
+          {
+            "name": "若井滉斗",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/6XbOSiAcSARWdIypkpYWu6U1cZT.jpg"
+          },
+          {
+            "name": "藤澤涼架",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/6qxZpJbVI6trBomxMif2YYibNGK.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "稲垣哲朗",
+            "job": "Director"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "MGA MAGICAL 10 YEARS ANNIVERSARY LIVE ～FJORD～ ON SCREEN",
+        "platforms": [],
+        "popularity": 0.4793,
+        "imdbId": "tt37281037",
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 158,
+          "genres": [
+            "紀錄",
+            "音樂"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/bE7Suqtfe7Ysw8hXhFbrwaRz52T.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/bPMejLutbryptloHcADn38PHQ9z.jpg",
+          "voteAverage": "",
+          "trailerKey": null,
+          "imdbId": "tt37281037",
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "大森元貴",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/adgNrPGgRcUG0RYOeNUDDGw18GV.jpg"
+            },
+            {
+              "name": "若井滉斗",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/6XbOSiAcSARWdIypkpYWu6U1cZT.jpg"
+            },
+            {
+              "name": "藤澤涼架",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/6qxZpJbVI6trBomxMif2YYibNGK.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "稲垣哲朗",
+              "job": "Director"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "MGA MAGICAL 10 YEARS ANNIVERSARY LIVE ～FJORD～ ON SCREEN",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1576359?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
         "id": 661791,
         "titleZh": "詛母",
         "titleEn": "La abuela",
@@ -25810,6 +26101,270 @@
         "sourceBucket": "tmdb"
       },
       {
+        "id": 1391239,
+        "titleZh": "出道即天后",
+        "titleEn": "The Debut",
+        "releaseDate": "2027-01-15",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-01-15",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/txpUjdjSYkNvolXnTssbXpmMzAM.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+        "voteAverage": "6.1",
+        "genre": [
+          "音樂",
+          "喜劇",
+          "劇情"
+        ],
+        "duration": 105,
+        "synopsis": "家庭主婦夢娜面臨空巢期，過著平淡到近乎隱形的生活，連丈夫都不再正眼看她。她在一次心血來潮下，報名了劇場的試鏡，卻意外拿下一個角色。在嚴厲又自負的導演傑瑞百般刁難下，原本害羞內向的夢娜竟一頭栽進「方法演技」：搬進破舊旅館體驗角色人生、在排練時用角色名稱呼所有人；她甚至為了捍衛角色的「藝術完整性」，不惜與導演全面開戰。隨著首演之夜逼近，戲裡戲外的界線逐漸崩解，夢娜究竟能不能順利站上屬於自己的舞台？",
+        "imdb": "",
+        "rt": "91%",
+        "mc": "77",
+        "ratingMeta": {
+          "rt": {
+            "source": "mdblist",
+            "votes": 144,
+            "lastChanged": "2026-12-13T06:42:17.396851+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 25,
+            "lastChanged": "2026-12-13T06:42:17.396851+08:00"
+          }
+        },
+        "trailerKey": "LNmBxfByrTs",
+        "cast": [
+          {
+            "name": "茱莉安摩爾",
+            "char": "Mona Friedman",
+            "photo": "https://image.tmdb.org/t/p/w500/3YF19rWusxWfEI59ZM33dFhasRq.jpg"
+          },
+          {
+            "name": "保羅·賈麥提",
+            "char": "Jerry Blankenbuehler",
+            "photo": "https://image.tmdb.org/t/p/w500/wbrVVJRr5TwhDZuvijBgOorzcAb.jpg"
+          },
+          {
+            "name": "Halle Bailey",
+            "char": "Stef Mercer",
+            "photo": "https://image.tmdb.org/t/p/w500/1Gjdlx81P7xTeVwHNIDgjgmzZq5.jpg"
+          },
+          {
+            "name": "Colton Ryan",
+            "char": "Zachary Feldman",
+            "photo": "https://image.tmdb.org/t/p/w500/vy2NSD9O8n7K1HFK5Kct1SHPk5U.jpg"
+          },
+          {
+            "name": "Eldar İsgəndərov",
+            "char": "Piotr",
+            "photo": "https://image.tmdb.org/t/p/w500/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg"
+          },
+          {
+            "name": "K. Todd Freeman",
+            "char": "Martin Reed",
+            "photo": "https://image.tmdb.org/t/p/w500/oH93DHGXt2NTzW1sqrqEYKGBrt2.jpg"
+          },
+          {
+            "name": "Susan Blommaert",
+            "char": "Sybil Hart",
+            "photo": "https://image.tmdb.org/t/p/w500/pAzu79y0zHGaPfZNsT6t2ywTfzs.jpg"
+          },
+          {
+            "name": "傑西艾森柏格",
+            "char": "Todd Brennan",
+            "photo": "https://image.tmdb.org/t/p/w500/2ojZrkt5rdkUi857WSeCatxXdGS.jpg"
+          },
+          {
+            "name": "Bonnie Milligan",
+            "char": "Trish Donnelly",
+            "photo": "https://image.tmdb.org/t/p/w500/mZVeabOBgDBhDcdZo1XeV4So9lk.jpg"
+          },
+          {
+            "name": "Bernadette Peters",
+            "char": "Serena Cherry",
+            "photo": "https://image.tmdb.org/t/p/w500/x2hZ6AsIAfb5t512Q72SYtdNdZf.jpg"
+          },
+          {
+            "name": "派翠克·法比安",
+            "char": "Howard",
+            "photo": "https://image.tmdb.org/t/p/w500/bbsYGlnvGUTTExcabKL1OIhcKyZ.jpg"
+          },
+          {
+            "name": "Cara Buono",
+            "char": "Cassie",
+            "photo": "https://image.tmdb.org/t/p/w500/A6ndzjkovf8l4GUthLk5INwBsSQ.jpg"
+          },
+          {
+            "name": "哈瓦娜·羅斯·劉",
+            "char": "Twisty",
+            "photo": "https://image.tmdb.org/t/p/w500/lqdialbfdj5l4KYMSlL4aausMaV.jpg"
+          },
+          {
+            "name": "Megumi Nakamura",
+            "char": "Jane",
+            "photo": "https://image.tmdb.org/t/p/w500/lYi9DegonZz09jMeyHKuctnVT2J.jpg"
+          },
+          {
+            "name": "Lilli Cooper",
+            "char": "Shauna McCarthy",
+            "photo": "https://image.tmdb.org/t/p/w500/gmdCmGTaNkYHHokeRCUT6hV5RKl.jpg"
+          },
+          {
+            "name": "Maulik Pancholy",
+            "char": "Priest Eli Kaplan",
+            "photo": "https://image.tmdb.org/t/p/w500/89zHn7lNQEOfmOzv8A3LW3Gwqwm.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "傑西艾森柏格",
+            "job": "Director"
+          },
+          {
+            "name": "傑西艾森柏格",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "The Debut",
+        "platforms": [],
+        "popularity": 16.0631,
+        "imdbId": "tt34718200",
+        "countries": [
+          "United States"
+        ],
+        "detail": {
+          "duration": 105,
+          "genres": [
+            "音樂",
+            "喜劇",
+            "劇情"
+          ],
+          "synopsis": "家庭主婦夢娜面臨空巢期，過著平淡到近乎隱形的生活，連丈夫都不再正眼看她。她在一次心血來潮下，報名了劇場的試鏡，卻意外拿下一個角色。在嚴厲又自負的導演傑瑞百般刁難下，原本害羞內向的夢娜竟一頭栽進「方法演技」：搬進破舊旅館體驗角色人生、在排練時用角色名稱呼所有人；她甚至為了捍衛角色的「藝術完整性」，不惜與導演全面開戰。隨著首演之夜逼近，戲裡戲外的界線逐漸崩解，夢娜究竟能不能順利站上屬於自己的舞台？",
+          "poster": "https://image.tmdb.org/t/p/w500/txpUjdjSYkNvolXnTssbXpmMzAM.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+          "voteAverage": "6.1",
+          "trailerKey": "LNmBxfByrTs",
+          "imdbId": "tt34718200",
+          "countries": [
+            "United States"
+          ],
+          "cast": [
+            {
+              "name": "茱莉安摩爾",
+              "char": "Mona Friedman",
+              "photo": "https://image.tmdb.org/t/p/w500/3YF19rWusxWfEI59ZM33dFhasRq.jpg"
+            },
+            {
+              "name": "保羅·賈麥提",
+              "char": "Jerry Blankenbuehler",
+              "photo": "https://image.tmdb.org/t/p/w500/wbrVVJRr5TwhDZuvijBgOorzcAb.jpg"
+            },
+            {
+              "name": "Halle Bailey",
+              "char": "Stef Mercer",
+              "photo": "https://image.tmdb.org/t/p/w500/1Gjdlx81P7xTeVwHNIDgjgmzZq5.jpg"
+            },
+            {
+              "name": "Colton Ryan",
+              "char": "Zachary Feldman",
+              "photo": "https://image.tmdb.org/t/p/w500/vy2NSD9O8n7K1HFK5Kct1SHPk5U.jpg"
+            },
+            {
+              "name": "Eldar İsgəndərov",
+              "char": "Piotr",
+              "photo": "https://image.tmdb.org/t/p/w500/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg"
+            },
+            {
+              "name": "K. Todd Freeman",
+              "char": "Martin Reed",
+              "photo": "https://image.tmdb.org/t/p/w500/oH93DHGXt2NTzW1sqrqEYKGBrt2.jpg"
+            },
+            {
+              "name": "Susan Blommaert",
+              "char": "Sybil Hart",
+              "photo": "https://image.tmdb.org/t/p/w500/pAzu79y0zHGaPfZNsT6t2ywTfzs.jpg"
+            },
+            {
+              "name": "傑西艾森柏格",
+              "char": "Todd Brennan",
+              "photo": "https://image.tmdb.org/t/p/w500/2ojZrkt5rdkUi857WSeCatxXdGS.jpg"
+            },
+            {
+              "name": "Bonnie Milligan",
+              "char": "Trish Donnelly",
+              "photo": "https://image.tmdb.org/t/p/w500/mZVeabOBgDBhDcdZo1XeV4So9lk.jpg"
+            },
+            {
+              "name": "Bernadette Peters",
+              "char": "Serena Cherry",
+              "photo": "https://image.tmdb.org/t/p/w500/x2hZ6AsIAfb5t512Q72SYtdNdZf.jpg"
+            },
+            {
+              "name": "派翠克·法比安",
+              "char": "Howard",
+              "photo": "https://image.tmdb.org/t/p/w500/bbsYGlnvGUTTExcabKL1OIhcKyZ.jpg"
+            },
+            {
+              "name": "Cara Buono",
+              "char": "Cassie",
+              "photo": "https://image.tmdb.org/t/p/w500/A6ndzjkovf8l4GUthLk5INwBsSQ.jpg"
+            },
+            {
+              "name": "哈瓦娜·羅斯·劉",
+              "char": "Twisty",
+              "photo": "https://image.tmdb.org/t/p/w500/lqdialbfdj5l4KYMSlL4aausMaV.jpg"
+            },
+            {
+              "name": "Megumi Nakamura",
+              "char": "Jane",
+              "photo": "https://image.tmdb.org/t/p/w500/lYi9DegonZz09jMeyHKuctnVT2J.jpg"
+            },
+            {
+              "name": "Lilli Cooper",
+              "char": "Shauna McCarthy",
+              "photo": "https://image.tmdb.org/t/p/w500/gmdCmGTaNkYHHokeRCUT6hV5RKl.jpg"
+            },
+            {
+              "name": "Maulik Pancholy",
+              "char": "Priest Eli Kaplan",
+              "photo": "https://image.tmdb.org/t/p/w500/89zHn7lNQEOfmOzv8A3LW3Gwqwm.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "傑西艾森柏格",
+              "job": "Director"
+            },
+            {
+              "name": "傑西艾森柏格",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "The Debut",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1391239?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
         "id": 1401459,
         "titleZh": "完美家庭風暴",
         "titleEn": "Fjord",
@@ -25843,7 +26398,7 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 169,
+            "votes": 176,
             "lastChanged": "2026-11-21T10:47:32.575103+08:00"
           },
           "mc": {
@@ -26102,7 +26657,7 @@
         "twReleaseDateVerified": true,
         "poster": "https://image.tmdb.org/t/p/w500/zLFUBHP9mpEjdn4SWftBhTv7x9A.jpg",
         "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/tKTCTuG63KFQD82M5fvQbfO4fra.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
         "voteAverage": "",
         "genre": [
           "動作",
@@ -26223,7 +26778,7 @@
           ],
           "synopsis": "亞當克雷曾是祕密組織「蜂刑者」的一員，如今卻成了遭到全美通緝的逃犯。當一手培育他的「蜂刑者」集體叛變，企圖奪取整個政府的控制權，克雷必須從昔日組織的手中救出美國總統，與親手打造他的「蜂刑者」正面對決……",
           "poster": "https://image.tmdb.org/t/p/w500/zLFUBHP9mpEjdn4SWftBhTv7x9A.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/tKTCTuG63KFQD82M5fvQbfO4fra.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/zdZmiPdzrBlioFVvROuA57kPs4G.jpg",
           "voteAverage": "",
           "trailerKey": "AYXWgHPx7SU",
           "imdbId": "tt35935357",
@@ -27644,12 +28199,12 @@
         ],
         "crew": [
           {
-            "name": "Samy Burch",
-            "job": "Screenplay"
-          },
-          {
             "name": "Dave Green",
             "job": "Director"
+          },
+          {
+            "name": "Samy Burch",
+            "job": "Screenplay"
           }
         ],
         "budget": 72000000,
@@ -27764,12 +28319,12 @@
           ],
           "crew": [
             {
-              "name": "Samy Burch",
-              "job": "Screenplay"
-            },
-            {
               "name": "Dave Green",
               "job": "Director"
+            },
+            {
+              "name": "Samy Burch",
+              "job": "Screenplay"
             }
           ],
           "budget": 72000000,
@@ -28015,7 +28570,7 @@
         "origLang": "ja",
         "origTitle": "映画名探偵プリキュア！ ⠀不思議な庭と2人の秘密",
         "platforms": [],
-        "popularity": 2.2976,
+        "popularity": 2.5601,
         "imdbId": "tt41494821",
         "countries": [
           "Japan"
@@ -28274,7 +28829,7 @@
         "origLang": "en",
         "origTitle": "Jumanji: Open World",
         "platforms": [],
-        "popularity": 26.518,
+        "popularity": 26.4001,
         "imdbId": "tt26735127",
         "countries": [
           "United States"
@@ -28631,13 +29186,13 @@
         "poster": "https://image.tmdb.org/t/p/w500/zMf2TMkSbNsKebPLAtAsa0s0Zok.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/yOUg48i59CeX4Qd20ItYi8lTAW2.jpg",
-        "voteAverage": "",
+        "voteAverage": "0.5",
         "genre": [
           "動畫",
           "劇情",
           "懸疑"
         ],
-        "duration": "",
+        "duration": 119,
         "synopsis": "",
         "imdb": "",
         "rt": "",
@@ -28748,7 +29303,7 @@
           "Japan"
         ],
         "detail": {
-          "duration": "",
+          "duration": 119,
           "genres": [
             "動畫",
             "劇情",
@@ -28757,7 +29312,7 @@
           "synopsis": "",
           "poster": "https://image.tmdb.org/t/p/w500/zMf2TMkSbNsKebPLAtAsa0s0Zok.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/yOUg48i59CeX4Qd20ItYi8lTAW2.jpg",
-          "voteAverage": "",
+          "voteAverage": "0.5",
           "trailerKey": "EQK_tOvTvVI",
           "imdbId": "tt39110207",
           "countries": [
@@ -29953,7 +30508,7 @@
         "origLang": "en",
         "origTitle": "Narnia: The Magician's Nephew",
         "platforms": [],
-        "popularity": 10.6826,
+        "popularity": 10.0759,
         "imdbId": "tt9077514",
         "countries": [
           "United States",
@@ -30114,7 +30669,7 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 155,
+            "votes": 158,
             "lastChanged": "2026-12-11T02:51:46.863527+08:00"
           },
           "mc": {
@@ -31921,6 +32476,267 @@
         "sourceBucket": "tmdb"
       },
       {
+        "id": 1830664,
+        "titleZh": "桌頭-戀習生",
+        "titleEn": "桌頭-戀習生",
+        "releaseDate": "2027-03-12",
+        "releaseYear": "2027",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-03-12",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/RwjxxyMqmLjcYGN7lH25vBymhi.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": null,
+        "voteAverage": "",
+        "genre": [
+          "愛情",
+          "喜劇",
+          "奇幻"
+        ],
+        "duration": "",
+        "synopsis": "劇情描述女主角盧以恩是如何在自己的夢想與家族桌頭衣鉢做抉擇，及二位男主角施柏宇及劉子銓同時追求女主角的溫馨感人有趣的愛情故事．三個人分別挑戰不同於以往的角色風格。",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "盧以恩",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/tMiwJXOttw2hmaeb0PEjDg30zhn.jpg"
+          },
+          {
+            "name": "施柏宇",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/2pDvxSGIqPxSAp9D5g2oB6pB75B.jpg"
+          },
+          {
+            "name": "Troy Liu",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/krfHjrVoG7nrg3w2iOPYJs56axb.jpg"
+          },
+          {
+            "name": "吳佳珊",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/zLHf0GsdkVWGTsNVMbc3SKuAi5F.jpg"
+          },
+          {
+            "name": "李天柱",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/xOALijvVqmR9ZdAlADwxyvlG4d5.jpg"
+          },
+          {
+            "name": "Scott Wang",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/ovXjzCmVATzQYS0n7A8TOAbnerw.jpg"
+          },
+          {
+            "name": "張復建",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/4yM2UFQ2A1kpgKZ4Rf4BgP1gt5R.jpg"
+          },
+          {
+            "name": "余政鴻",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "陳文山",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/cn3JaZgX8O3vtqmuQ9ft9EpF0Tt.jpg"
+          },
+          {
+            "name": "鄭志偉",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "黃建群",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/mrcrXQ4IK9qauOyNs92AqRaxI8I.jpg"
+          },
+          {
+            "name": "林佑星",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/bjekqDnDcB6bmmiDb8s2zCPlLFr.jpg"
+          },
+          {
+            "name": "David Lin",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "成潤",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "林襄",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/7wOwXdxra2I6ifFDnQxHQjZKLhV.jpg"
+          },
+          {
+            "name": "李芷霖",
+            "char": "",
+            "photo": null
+          }
+        ],
+        "crew": [
+          {
+            "name": "Tso Shiao-Hu",
+            "job": "Director"
+          },
+          {
+            "name": "彭羽溱",
+            "job": "Director"
+          },
+          {
+            "name": "彭羽溱",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Post Production",
+        "origLang": "zh",
+        "origTitle": "桌頭-戀習生",
+        "platforms": [],
+        "popularity": 0.808,
+        "imdbId": null,
+        "countries": [
+          "Taiwan"
+        ],
+        "detail": {
+          "duration": "",
+          "genres": [
+            "愛情",
+            "喜劇",
+            "奇幻"
+          ],
+          "synopsis": "劇情描述女主角盧以恩是如何在自己的夢想與家族桌頭衣鉢做抉擇，及二位男主角施柏宇及劉子銓同時追求女主角的溫馨感人有趣的愛情故事．三個人分別挑戰不同於以往的角色風格。",
+          "poster": "https://image.tmdb.org/t/p/w500/RwjxxyMqmLjcYGN7lH25vBymhi.jpg",
+          "backdrop": null,
+          "voteAverage": "",
+          "trailerKey": null,
+          "imdbId": null,
+          "countries": [
+            "Taiwan"
+          ],
+          "cast": [
+            {
+              "name": "盧以恩",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/tMiwJXOttw2hmaeb0PEjDg30zhn.jpg"
+            },
+            {
+              "name": "施柏宇",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/2pDvxSGIqPxSAp9D5g2oB6pB75B.jpg"
+            },
+            {
+              "name": "Troy Liu",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/krfHjrVoG7nrg3w2iOPYJs56axb.jpg"
+            },
+            {
+              "name": "吳佳珊",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/zLHf0GsdkVWGTsNVMbc3SKuAi5F.jpg"
+            },
+            {
+              "name": "李天柱",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/xOALijvVqmR9ZdAlADwxyvlG4d5.jpg"
+            },
+            {
+              "name": "Scott Wang",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/ovXjzCmVATzQYS0n7A8TOAbnerw.jpg"
+            },
+            {
+              "name": "張復建",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/4yM2UFQ2A1kpgKZ4Rf4BgP1gt5R.jpg"
+            },
+            {
+              "name": "余政鴻",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "陳文山",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/cn3JaZgX8O3vtqmuQ9ft9EpF0Tt.jpg"
+            },
+            {
+              "name": "鄭志偉",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "黃建群",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/mrcrXQ4IK9qauOyNs92AqRaxI8I.jpg"
+            },
+            {
+              "name": "林佑星",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/bjekqDnDcB6bmmiDb8s2zCPlLFr.jpg"
+            },
+            {
+              "name": "David Lin",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "成潤",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "林襄",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/7wOwXdxra2I6ifFDnQxHQjZKLhV.jpg"
+            },
+            {
+              "name": "李芷霖",
+              "char": "",
+              "photo": null
+            }
+          ],
+          "crew": [
+            {
+              "name": "Tso Shiao-Hu",
+              "job": "Director"
+            },
+            {
+              "name": "彭羽溱",
+              "job": "Director"
+            },
+            {
+              "name": "彭羽溱",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Post Production",
+          "origLang": "zh",
+          "origTitle": "桌頭-戀習生",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1830664?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
         "id": 1592024,
         "titleZh": "天亮前的戀愛",
         "titleEn": "天亮前的戀愛",
@@ -32087,12 +32903,12 @@
           "冒險"
         ],
         "duration": "",
-        "synopsis": "",
+        "synopsis": "水晶狀的隕石墜落地球，君主計畫新進員工潔西發現，這些隕石只是第一個徵兆，預示著一場更加危險的宇宙威脅。她說服包括泰坦獸醫崔普在內的上級，與哥吉拉和金剛聯手對抗即將降臨的全球浩劫，無論人類與泰坦巨獸，各自的同盟都面臨考驗。然而，金剛遭到一心要摧毀哥吉拉的敵人感染，地球瀕臨毀滅邊緣。眼看一切岌岌可危，哥吉拉能否扭轉局勢、拯救地球？又或者，這正是末日的開端？",
         "imdb": "",
         "rt": "",
         "mc": "",
         "ratingMeta": {},
-        "trailerKey": null,
+        "trailerKey": "3puKwyhEEcw",
         "cast": [
           {
             "name": "凱特琳·德弗",
@@ -32173,11 +32989,11 @@
             "動作",
             "冒險"
           ],
-          "synopsis": "",
+          "synopsis": "水晶狀的隕石墜落地球，君主計畫新進員工潔西發現，這些隕石只是第一個徵兆，預示著一場更加危險的宇宙威脅。她說服包括泰坦獸醫崔普在內的上級，與哥吉拉和金剛聯手對抗即將降臨的全球浩劫，無論人類與泰坦巨獸，各自的同盟都面臨考驗。然而，金剛遭到一心要摧毀哥吉拉的敵人感染，地球瀕臨毀滅邊緣。眼看一切岌岌可危，哥吉拉能否扭轉局勢、拯救地球？又或者，這正是末日的開端？",
           "poster": "https://image.tmdb.org/t/p/w500/te3tfcwTadbDU3sCo72fBbOgbtH.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/8BPQq2qic7qpbZTIm5ZGYR7bBfy.jpg",
           "voteAverage": "",
-          "trailerKey": null,
+          "trailerKey": "3puKwyhEEcw",
           "imdbId": "tt32561550",
           "countries": [
             "United States"
@@ -32671,6 +33487,107 @@
           "platforms": []
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/458896?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1577569,
+        "titleZh": "南榕",
+        "titleEn": "南榕",
+        "releaseDate": "2027-04-02",
+        "releaseYear": "2027",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-04-02",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": null,
+        "posterIsBackdrop": false,
+        "backdrop": null,
+        "voteAverage": "",
+        "genre": [
+          "劇情"
+        ],
+        "duration": "",
+        "synopsis": "許多人對鄭南榕的印象是「為言論自由自焚的民主鬥士」，但其實，在他自焚前九年，他僅僅是一位賣太陽能熱水器的創業青年，與一般中產階級無異。然而就在他女兒誕生之際，台灣發生了美麗島事件、林宅血案、陳文成命案，使得鄭南榕決心放棄事業，轉而參與黨外雜誌工作。這是關於一個丈夫、一個父親、一個行動思想家，如何為了替下一代爭取言論自由，而燃燒自己生命的故事。",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "連俞涵",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/llg5dkT5W4D3tsRsLZA8VcLjaQ.jpg"
+          },
+          {
+            "name": "吳子霏",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/flLEiu1Bud3TCkPzd2O0hTzkIWw.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "鄭有傑",
+            "job": "Director"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "In Production",
+        "origLang": "zh",
+        "origTitle": "南榕",
+        "platforms": [],
+        "popularity": 0.4261,
+        "imdbId": null,
+        "countries": [
+          "Taiwan"
+        ],
+        "detail": {
+          "duration": "",
+          "genres": [
+            "劇情"
+          ],
+          "synopsis": "許多人對鄭南榕的印象是「為言論自由自焚的民主鬥士」，但其實，在他自焚前九年，他僅僅是一位賣太陽能熱水器的創業青年，與一般中產階級無異。然而就在他女兒誕生之際，台灣發生了美麗島事件、林宅血案、陳文成命案，使得鄭南榕決心放棄事業，轉而參與黨外雜誌工作。這是關於一個丈夫、一個父親、一個行動思想家，如何為了替下一代爭取言論自由，而燃燒自己生命的故事。",
+          "poster": null,
+          "backdrop": null,
+          "voteAverage": "",
+          "trailerKey": null,
+          "imdbId": null,
+          "countries": [
+            "Taiwan"
+          ],
+          "cast": [
+            {
+              "name": "連俞涵",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/llg5dkT5W4D3tsRsLZA8VcLjaQ.jpg"
+            },
+            {
+              "name": "吳子霏",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/flLEiu1Bud3TCkPzd2O0hTzkIWw.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "鄭有傑",
+              "job": "Director"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "In Production",
+          "origLang": "zh",
+          "origTitle": "南榕",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1577569?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
