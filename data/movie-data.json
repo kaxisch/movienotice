@@ -1,12 +1,1034 @@
 {
-  "generated_at": "2026-12-17T18:29:48.516607+08:00",
+  "generated_at": "2026-12-18T02:03:07.791806+08:00",
   "source": "api.themoviedb.org",
   "summary": {
-    "now_count": 75,
-    "soon_count": 65
+    "now_count": 80,
+    "soon_count": 60
   },
   "movies": {
     "now": [
+      {
+        "id": 747509,
+        "titleZh": "泡泡糖女孩",
+        "titleEn": "泡泡糖女孩",
+        "releaseDate": "2026-12-18",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-18",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/9WKeQ2rOHxVbl93DvmL8DpycF2d.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ja5SWrhlMWR1mhgECPZxnvnDT8i.jpg",
+        "voteAverage": "8.0",
+        "genre": [
+          "劇情"
+        ],
+        "duration": 99,
+        "synopsis": "1994年的新加坡，7歲的阿女剛踏進小學，卻已被迫面對連大人都難以回答的人生難題。父母分開後，她與5歲妹妹阿田、沉默寡言的爸爸及脾氣暴躁的阿嬤擠在小公寓生活，只有週末才能見到總用食物與玩具寵愛她們的媽媽。某天，媽媽突然問阿女是否願意搬去跟她一起住。一個看似簡單的選擇，卻意味著她可能必須離開爸爸與最親近的妹妹。隨著父母各自展開新的感情，妹妹也可能被送往別處，經濟壓力與生活意外接踵而來，阿女逐漸發現，自己熟悉的家庭正在悄悄瓦解。在這個大人總有祕密、承諾也未必實現的世界裡，阿女只能用孩子的眼睛理解愛與離別，努力守護妹妹與自己，也在一次次不得不做出的選擇中，被迫提早長大。",
+        "imdb": "7.8",
+        "rt": "100%",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 17,
+            "lastChanged": "2026-10-14T20:20:27.962362+08:00"
+          },
+          "rt": {
+            "source": "omdb",
+            "votes": 0,
+            "lastChanged": "2026-12-06T16:05:29.535676+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "Xuan Jing Ong",
+            "char": "Ah Girl / Ang Swee Swee Eileen",
+            "photo": null
+          },
+          {
+            "name": "Sydney Wong",
+            "char": "Ah Tian / Adelene",
+            "photo": "https://image.tmdb.org/t/p/w500/gBCGSr6PWvd5dqrTl78N2F8aBqZ.jpg"
+          },
+          {
+            "name": "Carrie Wong",
+            "char": "Mummy",
+            "photo": "https://image.tmdb.org/t/p/w500/6dEnHDEfR6EwubXICqKf5hcVBOB.jpg"
+          },
+          {
+            "name": "James Seah",
+            "char": "Kwee",
+            "photo": "https://image.tmdb.org/t/p/w500/nqobmGP5tUMNclbKk5W1YyLvJnR.jpg"
+          },
+          {
+            "name": "Doreen Toh",
+            "char": "Ah Kiew",
+            "photo": "https://image.tmdb.org/t/p/w500/yBxFCswiCNQboQeZBW5nkao3fCL.jpg"
+          },
+          {
+            "name": "Benjamin Heng",
+            "char": "Uncle Sam",
+            "photo": "https://image.tmdb.org/t/p/w500/gWT834fXx0yxEitxbrJRmCJPby5.jpg"
+          },
+          {
+            "name": "Vivianne Li",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "Joey Sin",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "Jasmin Kamal",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "Tan Yong Jia",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "Johnson Lim Kah Hong",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "Leong E-Xuan",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "Alan Tan",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/yIoM5gHB3f10mAAS2cZeRcX3Jm3.jpg"
+          },
+          {
+            "name": "Evon Teh",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "Alena Teh",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "Minsley Chin",
+            "char": "",
+            "photo": null
+          }
+        ],
+        "crew": [
+          {
+            "name": "Ang Geck Geck",
+            "job": "Writer"
+          },
+          {
+            "name": "Ang Geck Geck",
+            "job": "Director"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "zh",
+        "origTitle": "泡泡糖女孩",
+        "platforms": [],
+        "popularity": 1.6584,
+        "imdbId": "tt35683770",
+        "countries": [
+          "Singapore",
+          "Hong Kong SAR China"
+        ],
+        "detail": {
+          "duration": 99,
+          "genres": [
+            "劇情"
+          ],
+          "synopsis": "1994年的新加坡，7歲的阿女剛踏進小學，卻已被迫面對連大人都難以回答的人生難題。父母分開後，她與5歲妹妹阿田、沉默寡言的爸爸及脾氣暴躁的阿嬤擠在小公寓生活，只有週末才能見到總用食物與玩具寵愛她們的媽媽。某天，媽媽突然問阿女是否願意搬去跟她一起住。一個看似簡單的選擇，卻意味著她可能必須離開爸爸與最親近的妹妹。隨著父母各自展開新的感情，妹妹也可能被送往別處，經濟壓力與生活意外接踵而來，阿女逐漸發現，自己熟悉的家庭正在悄悄瓦解。在這個大人總有祕密、承諾也未必實現的世界裡，阿女只能用孩子的眼睛理解愛與離別，努力守護妹妹與自己，也在一次次不得不做出的選擇中，被迫提早長大。",
+          "poster": "https://image.tmdb.org/t/p/w500/9WKeQ2rOHxVbl93DvmL8DpycF2d.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/ja5SWrhlMWR1mhgECPZxnvnDT8i.jpg",
+          "voteAverage": "8.0",
+          "trailerKey": null,
+          "imdbId": "tt35683770",
+          "countries": [
+            "Singapore",
+            "Hong Kong SAR China"
+          ],
+          "cast": [
+            {
+              "name": "Xuan Jing Ong",
+              "char": "Ah Girl / Ang Swee Swee Eileen",
+              "photo": null
+            },
+            {
+              "name": "Sydney Wong",
+              "char": "Ah Tian / Adelene",
+              "photo": "https://image.tmdb.org/t/p/w500/gBCGSr6PWvd5dqrTl78N2F8aBqZ.jpg"
+            },
+            {
+              "name": "Carrie Wong",
+              "char": "Mummy",
+              "photo": "https://image.tmdb.org/t/p/w500/6dEnHDEfR6EwubXICqKf5hcVBOB.jpg"
+            },
+            {
+              "name": "James Seah",
+              "char": "Kwee",
+              "photo": "https://image.tmdb.org/t/p/w500/nqobmGP5tUMNclbKk5W1YyLvJnR.jpg"
+            },
+            {
+              "name": "Doreen Toh",
+              "char": "Ah Kiew",
+              "photo": "https://image.tmdb.org/t/p/w500/yBxFCswiCNQboQeZBW5nkao3fCL.jpg"
+            },
+            {
+              "name": "Benjamin Heng",
+              "char": "Uncle Sam",
+              "photo": "https://image.tmdb.org/t/p/w500/gWT834fXx0yxEitxbrJRmCJPby5.jpg"
+            },
+            {
+              "name": "Vivianne Li",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "Joey Sin",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "Jasmin Kamal",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "Tan Yong Jia",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "Johnson Lim Kah Hong",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "Leong E-Xuan",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "Alan Tan",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/yIoM5gHB3f10mAAS2cZeRcX3Jm3.jpg"
+            },
+            {
+              "name": "Evon Teh",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "Alena Teh",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "Minsley Chin",
+              "char": "",
+              "photo": null
+            }
+          ],
+          "crew": [
+            {
+              "name": "Ang Geck Geck",
+              "job": "Writer"
+            },
+            {
+              "name": "Ang Geck Geck",
+              "job": "Director"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "zh",
+          "origTitle": "泡泡糖女孩",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/747509?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1195803,
+        "titleZh": "就是柳柳的他",
+        "titleEn": "Wicker",
+        "releaseDate": "2026-12-18",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-18",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/jU1waMPXONkQbPCP1Ec8AVMuqZV.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+        "voteAverage": "7.5",
+        "genre": [
+          "愛情",
+          "奇幻",
+          "喜劇"
+        ],
+        "duration": 105,
+        "synopsis": "小鎮居民各司其職，無不以婚配嫁娶為志，一生期盼被頸圈套牢白紗的大喜之日。大齡漁婦小姑獨處招來訕笑，新娘拋出的喜蛋卻預言她將走上紅毯，漁婦就此向織柳匠許願一個丈夫。柳樹製成的情郎從天而降，漁婦從魚腥中脫身，陶醉於魚水之歡。專情又勇猛的柳樹男激起地方太太們的慾望、人夫們的嫉妒，異端夫婦將保守小鎮搞得天翻地覆，若完美情人能量身打造，還有什麼將橫空出世？",
+        "imdb": "7.4",
+        "rt": "95%",
+        "mc": "70",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 4315,
+            "lastChanged": "2026-10-17T10:54:48.258820+08:00"
+          },
+          "rt": {
+            "source": "mdblist",
+            "votes": 221,
+            "lastChanged": "2026-12-11T02:51:46.863527+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 39,
+            "lastChanged": "2026-11-02T00:19:31.424705+08:00"
+          }
+        },
+        "trailerKey": "0VQWpXozkv0",
+        "cast": [
+          {
+            "name": "奧莉薇雅柯爾曼",
+            "char": "The Fisherwoman / Voice of the Wicker Woman (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
+          },
+          {
+            "name": "亞歷山大·斯卡斯加德",
+            "char": "The Wicker Husband",
+            "photo": "https://image.tmdb.org/t/p/w500/yOzQcgu2y1ABr7azSCRqFxBMFdq.jpg"
+          },
+          {
+            "name": "彼得·汀克萊傑",
+            "char": "The Basketmaker",
+            "photo": "https://image.tmdb.org/t/p/w500/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
+          },
+          {
+            "name": "Elizabeth Debicki",
+            "char": "The Tailor's Wife",
+            "photo": "https://image.tmdb.org/t/p/w500/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
+          },
+          {
+            "name": "Marli Siu",
+            "char": "The Bottlewasher's Wife",
+            "photo": "https://image.tmdb.org/t/p/w500/pNi3TfnnJuDz25m93Nr2AKIYV4R.jpg"
+          },
+          {
+            "name": "Nabhaan Rizwan",
+            "char": "The Tailor",
+            "photo": "https://image.tmdb.org/t/p/w500/ljDpNmRnx9Mxe6DZbOMVZlGVXAN.jpg"
+          },
+          {
+            "name": "理查·E·格蘭特",
+            "char": "The Doctor",
+            "photo": "https://image.tmdb.org/t/p/w500/92oaBntIXhndCxUXaGywUyILIIE.jpg"
+          },
+          {
+            "name": "Phil Daniels",
+            "char": "The Butcher",
+            "photo": "https://image.tmdb.org/t/p/w500/6yNFNjo3cWEcuAUrl0CNQnAnQ5M.jpg"
+          },
+          {
+            "name": "Kiell Smith-Bynoe",
+            "char": "The Innkeeper",
+            "photo": "https://image.tmdb.org/t/p/w500/6pVa2SEgMfR2u7E3xfIUGZSqinh.jpg"
+          },
+          {
+            "name": "Emily Lloyd-Saini",
+            "char": "The Innkeeper's Wife",
+            "photo": "https://image.tmdb.org/t/p/w500/tW4TD9PmBGutKVhvUNXSWxZjkVn.jpg"
+          },
+          {
+            "name": "Ella Bruccoleri",
+            "char": "The Bakerwoman",
+            "photo": "https://image.tmdb.org/t/p/w500/xVqbUOELKqxhEdqAz5IXhFYp7Uy.jpg"
+          },
+          {
+            "name": "古斯塔夫·林德",
+            "char": "The Bottlewasher",
+            "photo": "https://image.tmdb.org/t/p/w500/qbCsiIl0C0E1vYvLXqK2T98bvyO.jpg"
+          },
+          {
+            "name": "Ben Ashenden",
+            "char": "The Bakerman",
+            "photo": "https://image.tmdb.org/t/p/w500/qwE3vNi5PDIQIOeTcYzR0iVWj8g.jpg"
+          },
+          {
+            "name": "Scott Alexander Young",
+            "char": "The Shoemaker",
+            "photo": "https://image.tmdb.org/t/p/w500/dBROs1QHWtte2pPq6rY3opMUOZg.jpg"
+          },
+          {
+            "name": "Shobu Kapoor",
+            "char": "The Shoemaker's Wife",
+            "photo": "https://image.tmdb.org/t/p/w500/xYw04alDmANRMeSw9Xi7wt5HQwm.jpg"
+          },
+          {
+            "name": "Daniel Bellus",
+            "char": "The Minister",
+            "photo": "https://image.tmdb.org/t/p/w500/1TBxI9HaLUDoqVDMKKbJvvBMvul.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Eleanor Wilson",
+            "job": "Director"
+          },
+          {
+            "name": "Alex Huston Fischer",
+            "job": "Director"
+          },
+          {
+            "name": "Alex Huston Fischer",
+            "job": "Writer"
+          }
+        ],
+        "budget": 10000000,
+        "revenue": 40570361,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "Wicker",
+        "platforms": [],
+        "popularity": 29.293,
+        "imdbId": "tt29611136",
+        "countries": [
+          "United Kingdom",
+          "United States"
+        ],
+        "detail": {
+          "duration": 105,
+          "genres": [
+            "愛情",
+            "奇幻",
+            "喜劇"
+          ],
+          "synopsis": "小鎮居民各司其職，無不以婚配嫁娶為志，一生期盼被頸圈套牢白紗的大喜之日。大齡漁婦小姑獨處招來訕笑，新娘拋出的喜蛋卻預言她將走上紅毯，漁婦就此向織柳匠許願一個丈夫。柳樹製成的情郎從天而降，漁婦從魚腥中脫身，陶醉於魚水之歡。專情又勇猛的柳樹男激起地方太太們的慾望、人夫們的嫉妒，異端夫婦將保守小鎮搞得天翻地覆，若完美情人能量身打造，還有什麼將橫空出世？",
+          "poster": "https://image.tmdb.org/t/p/w500/jU1waMPXONkQbPCP1Ec8AVMuqZV.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+          "voteAverage": "7.5",
+          "trailerKey": "0VQWpXozkv0",
+          "imdbId": "tt29611136",
+          "countries": [
+            "United Kingdom",
+            "United States"
+          ],
+          "cast": [
+            {
+              "name": "奧莉薇雅柯爾曼",
+              "char": "The Fisherwoman / Voice of the Wicker Woman (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
+            },
+            {
+              "name": "亞歷山大·斯卡斯加德",
+              "char": "The Wicker Husband",
+              "photo": "https://image.tmdb.org/t/p/w500/yOzQcgu2y1ABr7azSCRqFxBMFdq.jpg"
+            },
+            {
+              "name": "彼得·汀克萊傑",
+              "char": "The Basketmaker",
+              "photo": "https://image.tmdb.org/t/p/w500/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
+            },
+            {
+              "name": "Elizabeth Debicki",
+              "char": "The Tailor's Wife",
+              "photo": "https://image.tmdb.org/t/p/w500/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
+            },
+            {
+              "name": "Marli Siu",
+              "char": "The Bottlewasher's Wife",
+              "photo": "https://image.tmdb.org/t/p/w500/pNi3TfnnJuDz25m93Nr2AKIYV4R.jpg"
+            },
+            {
+              "name": "Nabhaan Rizwan",
+              "char": "The Tailor",
+              "photo": "https://image.tmdb.org/t/p/w500/ljDpNmRnx9Mxe6DZbOMVZlGVXAN.jpg"
+            },
+            {
+              "name": "理查·E·格蘭特",
+              "char": "The Doctor",
+              "photo": "https://image.tmdb.org/t/p/w500/92oaBntIXhndCxUXaGywUyILIIE.jpg"
+            },
+            {
+              "name": "Phil Daniels",
+              "char": "The Butcher",
+              "photo": "https://image.tmdb.org/t/p/w500/6yNFNjo3cWEcuAUrl0CNQnAnQ5M.jpg"
+            },
+            {
+              "name": "Kiell Smith-Bynoe",
+              "char": "The Innkeeper",
+              "photo": "https://image.tmdb.org/t/p/w500/6pVa2SEgMfR2u7E3xfIUGZSqinh.jpg"
+            },
+            {
+              "name": "Emily Lloyd-Saini",
+              "char": "The Innkeeper's Wife",
+              "photo": "https://image.tmdb.org/t/p/w500/tW4TD9PmBGutKVhvUNXSWxZjkVn.jpg"
+            },
+            {
+              "name": "Ella Bruccoleri",
+              "char": "The Bakerwoman",
+              "photo": "https://image.tmdb.org/t/p/w500/xVqbUOELKqxhEdqAz5IXhFYp7Uy.jpg"
+            },
+            {
+              "name": "古斯塔夫·林德",
+              "char": "The Bottlewasher",
+              "photo": "https://image.tmdb.org/t/p/w500/qbCsiIl0C0E1vYvLXqK2T98bvyO.jpg"
+            },
+            {
+              "name": "Ben Ashenden",
+              "char": "The Bakerman",
+              "photo": "https://image.tmdb.org/t/p/w500/qwE3vNi5PDIQIOeTcYzR0iVWj8g.jpg"
+            },
+            {
+              "name": "Scott Alexander Young",
+              "char": "The Shoemaker",
+              "photo": "https://image.tmdb.org/t/p/w500/dBROs1QHWtte2pPq6rY3opMUOZg.jpg"
+            },
+            {
+              "name": "Shobu Kapoor",
+              "char": "The Shoemaker's Wife",
+              "photo": "https://image.tmdb.org/t/p/w500/xYw04alDmANRMeSw9Xi7wt5HQwm.jpg"
+            },
+            {
+              "name": "Daniel Bellus",
+              "char": "The Minister",
+              "photo": "https://image.tmdb.org/t/p/w500/1TBxI9HaLUDoqVDMKKbJvvBMvul.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Eleanor Wilson",
+              "job": "Director"
+            },
+            {
+              "name": "Alex Huston Fischer",
+              "job": "Director"
+            },
+            {
+              "name": "Alex Huston Fischer",
+              "job": "Writer"
+            }
+          ],
+          "budget": 10000000,
+          "revenue": 40570361,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "Wicker",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1195803?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1364275,
+        "titleZh": "聽鯨魚在唱歌",
+        "titleEn": "La Baleine et le musicien",
+        "releaseDate": "2026-12-18",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-18",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/p4zRalmtMXExQcGoN79Qmev0gVY.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ocf6PTRd3UNGqtT8LEd8R8xJ3hl.jpg",
+        "voteAverage": "6.5",
+        "genre": [
+          "紀錄",
+          "音樂"
+        ],
+        "duration": 83,
+        "synopsis": "凱薩獎最佳電影配樂得主、法國電音奇才Rone，偶然發現自己的音樂竟能吸引鯨豚靠近。懷抱著好奇與疑惑，他攜手海洋科學家探索鯨魚歌聲的奧祕，從電子合成器到法國廣播童聲合唱團，試圖譜寫一首鯨魚也能聽懂的樂曲。循著歌聲，他遠赴印度洋留尼旺島，展開一場前所未有的音樂實驗。",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": "6qzJd8ycoOE",
+        "cast": [
+          {
+            "name": "Rone",
+            "char": "Lui-même",
+            "photo": null
+          }
+        ],
+        "crew": [
+          {
+            "name": "Valentin Paoli",
+            "job": "Director"
+          },
+          {
+            "name": "Valentin Paoli",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "fr",
+        "origTitle": "La Baleine et le musicien",
+        "platforms": [],
+        "popularity": 0.8029,
+        "imdbId": "tt35618773",
+        "countries": [
+          "France"
+        ],
+        "detail": {
+          "duration": 83,
+          "genres": [
+            "紀錄",
+            "音樂"
+          ],
+          "synopsis": "凱薩獎最佳電影配樂得主、法國電音奇才Rone，偶然發現自己的音樂竟能吸引鯨豚靠近。懷抱著好奇與疑惑，他攜手海洋科學家探索鯨魚歌聲的奧祕，從電子合成器到法國廣播童聲合唱團，試圖譜寫一首鯨魚也能聽懂的樂曲。循著歌聲，他遠赴印度洋留尼旺島，展開一場前所未有的音樂實驗。",
+          "poster": "https://image.tmdb.org/t/p/w500/p4zRalmtMXExQcGoN79Qmev0gVY.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/ocf6PTRd3UNGqtT8LEd8R8xJ3hl.jpg",
+          "voteAverage": "6.5",
+          "trailerKey": "6qzJd8ycoOE",
+          "imdbId": "tt35618773",
+          "countries": [
+            "France"
+          ],
+          "cast": [
+            {
+              "name": "Rone",
+              "char": "Lui-même",
+              "photo": null
+            }
+          ],
+          "crew": [
+            {
+              "name": "Valentin Paoli",
+              "job": "Director"
+            },
+            {
+              "name": "Valentin Paoli",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "fr",
+          "origTitle": "La Baleine et le musicien",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1364275?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1414413,
+        "titleZh": "毒境突圍",
+        "titleEn": "Brothers Under Fire",
+        "releaseDate": "2026-12-18",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-18",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/p8HdhVbRzwcHliSfuJ6LrFcDdid.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/7ip5KR4eGFojBlEWKlw4cGxQCim.jpg",
+        "voteAverage": "5.9",
+        "genre": [
+          "動作",
+          "驚悚",
+          "懸疑",
+          "劇情"
+        ],
+        "duration": 99,
+        "synopsis": "萊特上尉的軍醫在婚禮上慘遭犯罪集團首腦貝克殺害，他率領特種步兵小隊號召整個城鎮反擊，誓為戰友復仇。",
+        "imdb": "4.9",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 1992,
+            "lastChanged": "2026-12-11T02:51:46.863527+08:00"
+          }
+        },
+        "trailerKey": "wFltqt_9fXg",
+        "cast": [
+          {
+            "name": "基佛·蘇德蘭",
+            "char": "Capt. Jordan Wright",
+            "photo": "https://image.tmdb.org/t/p/w500/tK5zjdvao2NELns3bqT7PPqPeJI.jpg"
+          },
+          {
+            "name": "Tommy Martinez",
+            "char": "Alberto",
+            "photo": "https://image.tmdb.org/t/p/w500/hPPWLxCSoehYnDaOrC6O0HxXPjT.jpg"
+          },
+          {
+            "name": "Ashton Sanders",
+            "char": "Carson",
+            "photo": "https://image.tmdb.org/t/p/w500/2hMKOd6TLQWwLAS6ztUcZj8IZAC.jpg"
+          },
+          {
+            "name": "Solly McLeod",
+            "char": "Danny",
+            "photo": "https://image.tmdb.org/t/p/w500/6aMA4kUV1ji4uu3zzBzQ9fwgUDO.jpg"
+          },
+          {
+            "name": "Laura Osma",
+            "char": "Isabella",
+            "photo": "https://image.tmdb.org/t/p/w500/bz0JDDicxakQfC074MQHIF01b0N.jpg"
+          },
+          {
+            "name": "Omar Chaparro",
+            "char": "Baker",
+            "photo": "https://image.tmdb.org/t/p/w500/fAIDrbtyHBcDDbRdRZ3bvNesKU7.jpg"
+          },
+          {
+            "name": "Orlando Pineda",
+            "char": "Miguel",
+            "photo": "https://image.tmdb.org/t/p/w500/9L2IEPO4tzsVigqv31EAFHae7hB.jpg"
+          },
+          {
+            "name": "Laird Akeo",
+            "char": "Marco",
+            "photo": "https://image.tmdb.org/t/p/w500/h8CgwGsD6fXJMtRFen32DrMK2NW.jpg"
+          },
+          {
+            "name": "Flora Martínez",
+            "char": "Angelica",
+            "photo": "https://image.tmdb.org/t/p/w500/r2A4acUJEYit2Lh4ehT72a0RuNB.jpg"
+          },
+          {
+            "name": "Sebastián sierra",
+            "char": "Belisario",
+            "photo": "https://image.tmdb.org/t/p/w500/dYr2zIt3SkDJSCRnLBMGRZFBjRa.jpg"
+          },
+          {
+            "name": "Gabriel Camero",
+            "char": "Stevie",
+            "photo": "https://image.tmdb.org/t/p/w500/z9atYwTCgrExh2hJM7PfpRQOG2J.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Justin Chadwick",
+            "job": "Director"
+          },
+          {
+            "name": "Delbert Hancock",
+            "job": "Writer"
+          },
+          {
+            "name": "Ian Mackenzie Jeffers",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "Brothers Under Fire",
+        "platforms": [
+          {
+            "name": "HBO Max",
+            "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+          }
+        ],
+        "popularity": 3.506,
+        "imdbId": "tt32394984",
+        "countries": [
+          "United States"
+        ],
+        "detail": {
+          "duration": 99,
+          "genres": [
+            "動作",
+            "驚悚",
+            "懸疑",
+            "劇情"
+          ],
+          "synopsis": "萊特上尉的軍醫在婚禮上慘遭犯罪集團首腦貝克殺害，他率領特種步兵小隊號召整個城鎮反擊，誓為戰友復仇。",
+          "poster": "https://image.tmdb.org/t/p/w500/p8HdhVbRzwcHliSfuJ6LrFcDdid.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/7ip5KR4eGFojBlEWKlw4cGxQCim.jpg",
+          "voteAverage": "5.9",
+          "trailerKey": "wFltqt_9fXg",
+          "imdbId": "tt32394984",
+          "countries": [
+            "United States"
+          ],
+          "cast": [
+            {
+              "name": "基佛·蘇德蘭",
+              "char": "Capt. Jordan Wright",
+              "photo": "https://image.tmdb.org/t/p/w500/tK5zjdvao2NELns3bqT7PPqPeJI.jpg"
+            },
+            {
+              "name": "Tommy Martinez",
+              "char": "Alberto",
+              "photo": "https://image.tmdb.org/t/p/w500/hPPWLxCSoehYnDaOrC6O0HxXPjT.jpg"
+            },
+            {
+              "name": "Ashton Sanders",
+              "char": "Carson",
+              "photo": "https://image.tmdb.org/t/p/w500/2hMKOd6TLQWwLAS6ztUcZj8IZAC.jpg"
+            },
+            {
+              "name": "Solly McLeod",
+              "char": "Danny",
+              "photo": "https://image.tmdb.org/t/p/w500/6aMA4kUV1ji4uu3zzBzQ9fwgUDO.jpg"
+            },
+            {
+              "name": "Laura Osma",
+              "char": "Isabella",
+              "photo": "https://image.tmdb.org/t/p/w500/bz0JDDicxakQfC074MQHIF01b0N.jpg"
+            },
+            {
+              "name": "Omar Chaparro",
+              "char": "Baker",
+              "photo": "https://image.tmdb.org/t/p/w500/fAIDrbtyHBcDDbRdRZ3bvNesKU7.jpg"
+            },
+            {
+              "name": "Orlando Pineda",
+              "char": "Miguel",
+              "photo": "https://image.tmdb.org/t/p/w500/9L2IEPO4tzsVigqv31EAFHae7hB.jpg"
+            },
+            {
+              "name": "Laird Akeo",
+              "char": "Marco",
+              "photo": "https://image.tmdb.org/t/p/w500/h8CgwGsD6fXJMtRFen32DrMK2NW.jpg"
+            },
+            {
+              "name": "Flora Martínez",
+              "char": "Angelica",
+              "photo": "https://image.tmdb.org/t/p/w500/r2A4acUJEYit2Lh4ehT72a0RuNB.jpg"
+            },
+            {
+              "name": "Sebastián sierra",
+              "char": "Belisario",
+              "photo": "https://image.tmdb.org/t/p/w500/dYr2zIt3SkDJSCRnLBMGRZFBjRa.jpg"
+            },
+            {
+              "name": "Gabriel Camero",
+              "char": "Stevie",
+              "photo": "https://image.tmdb.org/t/p/w500/z9atYwTCgrExh2hJM7PfpRQOG2J.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Justin Chadwick",
+              "job": "Director"
+            },
+            {
+              "name": "Delbert Hancock",
+              "job": "Writer"
+            },
+            {
+              "name": "Ian Mackenzie Jeffers",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "Brothers Under Fire",
+          "platforms": [
+            {
+              "name": "HBO Max",
+              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
+            }
+          ]
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1414413?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1591402,
+        "titleZh": "情慾下的自尊：慟哭",
+        "titleEn": "セフレの品格 慟哭",
+        "releaseDate": "2026-12-18",
+        "releaseYear": "2025",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-18",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/gD3ud4YnNbY0GjOBOYLhPcqqeNy.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": null,
+        "voteAverage": "",
+        "genre": [
+          "愛情",
+          "劇情"
+        ],
+        "duration": 89,
+        "synopsis": "",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "行平あい佳",
+            "char": "Choko Morimura",
+            "photo": "https://image.tmdb.org/t/p/w500/4E1WGs2AFslZZUM3XCkPCdezBwP.jpg"
+          },
+          {
+            "name": "青柳翔",
+            "char": "Kazuki Kitada",
+            "photo": "https://image.tmdb.org/t/p/w500/pN2JQVg5OyNSdxSLAHE8ncSAnpT.jpg"
+          },
+          {
+            "name": "片山萌美",
+            "char": "Hanae Shindo",
+            "photo": "https://image.tmdb.org/t/p/w500/syqW0ezfH4mGs0fdp8ynKYccb3a.jpg"
+          },
+          {
+            "name": "Riria Sakagami",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "和合真一",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/usKYL4HqU4oomVaUy9IjmR4TtvP.jpg"
+          },
+          {
+            "name": "松本利夫",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/8iBNR31fZR2v2e6Gurh3T5UUrnJ.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "城定秀夫",
+            "job": "Director"
+          },
+          {
+            "name": "城定秀夫",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "セフレの品格 慟哭",
+        "platforms": [],
+        "popularity": 1.5075,
+        "imdbId": null,
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 89,
+          "genres": [
+            "愛情",
+            "劇情"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/gD3ud4YnNbY0GjOBOYLhPcqqeNy.jpg",
+          "backdrop": null,
+          "voteAverage": "",
+          "trailerKey": null,
+          "imdbId": null,
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "行平あい佳",
+              "char": "Choko Morimura",
+              "photo": "https://image.tmdb.org/t/p/w500/4E1WGs2AFslZZUM3XCkPCdezBwP.jpg"
+            },
+            {
+              "name": "青柳翔",
+              "char": "Kazuki Kitada",
+              "photo": "https://image.tmdb.org/t/p/w500/pN2JQVg5OyNSdxSLAHE8ncSAnpT.jpg"
+            },
+            {
+              "name": "片山萌美",
+              "char": "Hanae Shindo",
+              "photo": "https://image.tmdb.org/t/p/w500/syqW0ezfH4mGs0fdp8ynKYccb3a.jpg"
+            },
+            {
+              "name": "Riria Sakagami",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "和合真一",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/usKYL4HqU4oomVaUy9IjmR4TtvP.jpg"
+            },
+            {
+              "name": "松本利夫",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/8iBNR31fZR2v2e6Gurh3T5UUrnJ.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "城定秀夫",
+              "job": "Director"
+            },
+            {
+              "name": "城定秀夫",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "セフレの品格 慟哭",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1591402?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
       {
         "id": 1003596,
         "titleZh": "復仇者聯盟：末日崛起",
@@ -24,7 +1046,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/msr4CU48VrpuKwG3WvbhLf8tRZW.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-        "voteAverage": "6.9",
+        "voteAverage": "6.8",
         "genre": [
           "科幻",
           "動作",
@@ -160,7 +1182,7 @@
           "synopsis": "多重宇宙傳奇即將在漫威影業《復仇者聯盟：末日崛起》迎來最終章。三個不同宇宙的英雄們將面臨前所未見致命威脅。這部年度壓軸史詩鉅作，將為漫威 電影宇宙打開全新篇章。",
           "poster": "https://image.tmdb.org/t/p/w500/msr4CU48VrpuKwG3WvbhLf8tRZW.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "voteAverage": "6.9",
+          "voteAverage": "6.8",
           "trailerKey": "9kLJIKNamHg",
           "imdbId": "tt21357150",
           "countries": [
@@ -291,7 +1313,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-        "voteAverage": "7.1",
+        "voteAverage": "7.2",
         "genre": [
           "科幻",
           "冒險"
@@ -358,7 +1380,7 @@
           {
             "name": "羅伯·派汀森",
             "char": "Scytale",
-            "photo": "https://image.tmdb.org/t/p/w500/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
           },
           {
             "name": "哈維爾·巴登",
@@ -376,11 +1398,6 @@
             "photo": "https://image.tmdb.org/t/p/w500/e9kGzuYnYRMvRcPo0tBmIV2Phhy.jpg"
           },
           {
-            "name": "喬許·布洛林",
-            "char": "Gurney Halleck",
-            "photo": "https://image.tmdb.org/t/p/w500/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
-          },
-          {
             "name": "Dave Whitehead",
             "char": "Guild Navigator (voice)",
             "photo": "https://image.tmdb.org/t/p/w500/gz9c12TKVvIyAxnDZXic6JGxoVg.jpg"
@@ -392,7 +1409,12 @@
           },
           {
             "name": "Oxa Hazel",
-            "char": "Fremen servant",
+            "char": "Fremen Servant",
+            "photo": null
+          },
+          {
+            "name": "Arman Ansari",
+            "char": "Chatt",
             "photo": null
           }
         ],
@@ -431,7 +1453,7 @@
           "synopsis": "故事背景發生在保羅亞崔迪奪取帝國統治權的近二十年之後。如今已成為冷酷皇帝的保羅，在昔日盟友重現、可怕的新威脅接踵而至，而背叛的陰影更潛伏在每個角落之際，保羅必須面對他極權統治所帶來的後果。帝國崩塌的幻象與不幸身亡的愛人重現的交織景象不斷地困擾著保羅，將他捲入一場縝密又宏大的陰謀之中，而荃妮正是這重重謎團中的核心人物。隨著叛亂暗流湧動、強敵步步緊逼，保羅必須面對終極權力的真正代價，以及他摯愛之人的命運。",
           "poster": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "voteAverage": "7.1",
+          "voteAverage": "7.2",
           "trailerKey": "wY8n1ExAN-s",
           "imdbId": "tt31378509",
           "countries": [
@@ -482,7 +1504,7 @@
             {
               "name": "羅伯·派汀森",
               "char": "Scytale",
-              "photo": "https://image.tmdb.org/t/p/w500/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg"
             },
             {
               "name": "哈維爾·巴登",
@@ -500,11 +1522,6 @@
               "photo": "https://image.tmdb.org/t/p/w500/e9kGzuYnYRMvRcPo0tBmIV2Phhy.jpg"
             },
             {
-              "name": "喬許·布洛林",
-              "char": "Gurney Halleck",
-              "photo": "https://image.tmdb.org/t/p/w500/7QpneI3HoZCCDVPyWx3p3t7yeo7.jpg"
-            },
-            {
               "name": "Dave Whitehead",
               "char": "Guild Navigator (voice)",
               "photo": "https://image.tmdb.org/t/p/w500/gz9c12TKVvIyAxnDZXic6JGxoVg.jpg"
@@ -516,7 +1533,12 @@
             },
             {
               "name": "Oxa Hazel",
-              "char": "Fremen servant",
+              "char": "Fremen Servant",
+              "photo": null
+            },
+            {
+              "name": "Arman Ansari",
+              "char": "Chatt",
               "photo": null
             }
           ],
@@ -1105,8 +2127,8 @@
             "lastChanged": "2026-11-28T07:43:11.788988+08:00"
           },
           "rt": {
-            "source": "mdblist",
-            "votes": 6,
+            "source": "omdb",
+            "votes": 0,
             "lastChanged": "2026-11-28T07:43:11.788988+08:00"
           }
         },
@@ -5715,11 +6737,11 @@
         "crew": [
           {
             "name": "満仲勧",
-            "job": "Screenplay"
+            "job": "Director"
           },
           {
             "name": "満仲勧",
-            "job": "Director"
+            "job": "Screenplay"
           }
         ],
         "budget": 5000000,
@@ -5846,11 +6868,11 @@
           "crew": [
             {
               "name": "満仲勧",
-              "job": "Screenplay"
+              "job": "Director"
             },
             {
               "name": "満仲勧",
-              "job": "Director"
+              "job": "Screenplay"
             }
           ],
           "budget": 5000000,
@@ -8611,7 +9633,7 @@
           {
             "name": "海莉·史坦菲德",
             "char": "Billie Doe (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
           },
           {
             "name": "Rashida Jones",
@@ -8738,7 +9760,7 @@
             {
               "name": "海莉·史坦菲德",
               "char": "Billie Doe (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/dxSDWkiVaC6JYjrV3XRAZI7HOSS.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/qDInsG0cxWNxS1X4t59TBZ5S6x5.jpg"
             },
             {
               "name": "Rashida Jones",
@@ -9033,7 +10055,7 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 237,
+            "votes": 238,
             "lastChanged": "2026-12-11T19:08:35.359729+08:00"
           },
           "mc": {
@@ -12612,16 +13634,16 @@
         ],
         "crew": [
           {
-            "name": "Barbara Miller",
-            "job": "Director"
-          },
-          {
-            "name": "Barbara Miller",
+            "name": "Manuel Bauer",
             "job": "Writer"
           },
           {
             "name": "Philip Delaquis",
             "job": "Director"
+          },
+          {
+            "name": "Philip Delaquis",
+            "job": "Writer"
           }
         ],
         "budget": 0,
@@ -12660,16 +13682,16 @@
           ],
           "crew": [
             {
-              "name": "Barbara Miller",
-              "job": "Director"
-            },
-            {
-              "name": "Barbara Miller",
+              "name": "Manuel Bauer",
               "job": "Writer"
             },
             {
               "name": "Philip Delaquis",
               "job": "Director"
+            },
+            {
+              "name": "Philip Delaquis",
+              "job": "Writer"
             }
           ],
           "budget": 0,
@@ -13344,11 +14366,11 @@
             "job": "Director"
           },
           {
-            "name": "述平",
+            "name": "姜文",
             "job": "Screenplay"
           },
           {
-            "name": "姜文",
+            "name": "Li Bukong",
             "job": "Screenplay"
           }
         ],
@@ -13361,10 +14383,6 @@
           {
             "name": "Netflix",
             "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-          },
-          {
-            "name": "Disney Plus",
-            "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
           },
           {
             "name": "Catchplay",
@@ -13485,11 +14503,11 @@
               "job": "Director"
             },
             {
-              "name": "述平",
+              "name": "姜文",
               "job": "Screenplay"
             },
             {
-              "name": "姜文",
+              "name": "Li Bukong",
               "job": "Screenplay"
             }
           ],
@@ -13502,10 +14520,6 @@
             {
               "name": "Netflix",
               "logo": "/rK1KljqmbvO9HQa1PBFLILWah72.png"
-            },
-            {
-              "name": "Disney Plus",
-              "logo": "/5eZ872CghnHFLB1j8grszbrx0dx.png"
             },
             {
               "name": "Catchplay",
@@ -13653,11 +14667,11 @@
         "crew": [
           {
             "name": "ఎస్.ఎస్. రాజమౌళి",
-            "job": "Director"
+            "job": "Screenplay"
           },
           {
             "name": "ఎస్.ఎస్. రాజమౌళి",
-            "job": "Screenplay"
+            "job": "Director"
           }
         ],
         "budget": 69000000,
@@ -13781,11 +14795,11 @@
           "crew": [
             {
               "name": "ఎస్.ఎస్. రాజమౌళి",
-              "job": "Director"
+              "job": "Screenplay"
             },
             {
               "name": "ఎస్.ఎస్. రాజమౌళి",
-              "job": "Screenplay"
+              "job": "Director"
             }
           ],
           "budget": 69000000,
@@ -16600,1028 +17614,6 @@
     ],
     "soon": [
       {
-        "id": 747509,
-        "titleZh": "泡泡糖女孩",
-        "titleEn": "泡泡糖女孩",
-        "releaseDate": "2026-12-18",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-18",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/9WKeQ2rOHxVbl93DvmL8DpycF2d.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/ja5SWrhlMWR1mhgECPZxnvnDT8i.jpg",
-        "voteAverage": "8.0",
-        "genre": [
-          "劇情"
-        ],
-        "duration": 99,
-        "synopsis": "1994年的新加坡，7歲的阿女剛踏進小學，卻已被迫面對連大人都難以回答的人生難題。父母分開後，她與5歲妹妹阿田、沉默寡言的爸爸及脾氣暴躁的阿嬤擠在小公寓生活，只有週末才能見到總用食物與玩具寵愛她們的媽媽。某天，媽媽突然問阿女是否願意搬去跟她一起住。一個看似簡單的選擇，卻意味著她可能必須離開爸爸與最親近的妹妹。隨著父母各自展開新的感情，妹妹也可能被送往別處，經濟壓力與生活意外接踵而來，阿女逐漸發現，自己熟悉的家庭正在悄悄瓦解。在這個大人總有祕密、承諾也未必實現的世界裡，阿女只能用孩子的眼睛理解愛與離別，努力守護妹妹與自己，也在一次次不得不做出的選擇中，被迫提早長大。",
-        "imdb": "7.8",
-        "rt": "100%",
-        "mc": "",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 17,
-            "lastChanged": "2026-10-14T20:20:27.962362+08:00"
-          },
-          "rt": {
-            "source": "omdb",
-            "votes": 0,
-            "lastChanged": "2026-12-06T16:05:29.535676+08:00"
-          }
-        },
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "Xuan Jing Ong",
-            "char": "Ah Girl / Ang Swee Swee Eileen",
-            "photo": null
-          },
-          {
-            "name": "Sydney Wong",
-            "char": "Ah Tian / Adelene",
-            "photo": "https://image.tmdb.org/t/p/w500/gBCGSr6PWvd5dqrTl78N2F8aBqZ.jpg"
-          },
-          {
-            "name": "Carrie Wong",
-            "char": "Mummy",
-            "photo": "https://image.tmdb.org/t/p/w500/6dEnHDEfR6EwubXICqKf5hcVBOB.jpg"
-          },
-          {
-            "name": "James Seah",
-            "char": "Kwee",
-            "photo": "https://image.tmdb.org/t/p/w500/nqobmGP5tUMNclbKk5W1YyLvJnR.jpg"
-          },
-          {
-            "name": "Doreen Toh",
-            "char": "Ah Kiew",
-            "photo": "https://image.tmdb.org/t/p/w500/yBxFCswiCNQboQeZBW5nkao3fCL.jpg"
-          },
-          {
-            "name": "Benjamin Heng",
-            "char": "Uncle Sam",
-            "photo": "https://image.tmdb.org/t/p/w500/gWT834fXx0yxEitxbrJRmCJPby5.jpg"
-          },
-          {
-            "name": "Vivianne Li",
-            "char": "",
-            "photo": null
-          },
-          {
-            "name": "Joey Sin",
-            "char": "",
-            "photo": null
-          },
-          {
-            "name": "Jasmin Kamal",
-            "char": "",
-            "photo": null
-          },
-          {
-            "name": "Tan Yong Jia",
-            "char": "",
-            "photo": null
-          },
-          {
-            "name": "Johnson Lim Kah Hong",
-            "char": "",
-            "photo": null
-          },
-          {
-            "name": "Leong E-Xuan",
-            "char": "",
-            "photo": null
-          },
-          {
-            "name": "Alan Tan",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/yIoM5gHB3f10mAAS2cZeRcX3Jm3.jpg"
-          },
-          {
-            "name": "Evon Teh",
-            "char": "",
-            "photo": null
-          },
-          {
-            "name": "Alena Teh",
-            "char": "",
-            "photo": null
-          },
-          {
-            "name": "Minsley Chin",
-            "char": "",
-            "photo": null
-          }
-        ],
-        "crew": [
-          {
-            "name": "Ang Geck Geck",
-            "job": "Writer"
-          },
-          {
-            "name": "Ang Geck Geck",
-            "job": "Director"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "zh",
-        "origTitle": "泡泡糖女孩",
-        "platforms": [],
-        "popularity": 1.6584,
-        "imdbId": "tt35683770",
-        "countries": [
-          "Singapore",
-          "Hong Kong SAR China"
-        ],
-        "detail": {
-          "duration": 99,
-          "genres": [
-            "劇情"
-          ],
-          "synopsis": "1994年的新加坡，7歲的阿女剛踏進小學，卻已被迫面對連大人都難以回答的人生難題。父母分開後，她與5歲妹妹阿田、沉默寡言的爸爸及脾氣暴躁的阿嬤擠在小公寓生活，只有週末才能見到總用食物與玩具寵愛她們的媽媽。某天，媽媽突然問阿女是否願意搬去跟她一起住。一個看似簡單的選擇，卻意味著她可能必須離開爸爸與最親近的妹妹。隨著父母各自展開新的感情，妹妹也可能被送往別處，經濟壓力與生活意外接踵而來，阿女逐漸發現，自己熟悉的家庭正在悄悄瓦解。在這個大人總有祕密、承諾也未必實現的世界裡，阿女只能用孩子的眼睛理解愛與離別，努力守護妹妹與自己，也在一次次不得不做出的選擇中，被迫提早長大。",
-          "poster": "https://image.tmdb.org/t/p/w500/9WKeQ2rOHxVbl93DvmL8DpycF2d.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/ja5SWrhlMWR1mhgECPZxnvnDT8i.jpg",
-          "voteAverage": "8.0",
-          "trailerKey": null,
-          "imdbId": "tt35683770",
-          "countries": [
-            "Singapore",
-            "Hong Kong SAR China"
-          ],
-          "cast": [
-            {
-              "name": "Xuan Jing Ong",
-              "char": "Ah Girl / Ang Swee Swee Eileen",
-              "photo": null
-            },
-            {
-              "name": "Sydney Wong",
-              "char": "Ah Tian / Adelene",
-              "photo": "https://image.tmdb.org/t/p/w500/gBCGSr6PWvd5dqrTl78N2F8aBqZ.jpg"
-            },
-            {
-              "name": "Carrie Wong",
-              "char": "Mummy",
-              "photo": "https://image.tmdb.org/t/p/w500/6dEnHDEfR6EwubXICqKf5hcVBOB.jpg"
-            },
-            {
-              "name": "James Seah",
-              "char": "Kwee",
-              "photo": "https://image.tmdb.org/t/p/w500/nqobmGP5tUMNclbKk5W1YyLvJnR.jpg"
-            },
-            {
-              "name": "Doreen Toh",
-              "char": "Ah Kiew",
-              "photo": "https://image.tmdb.org/t/p/w500/yBxFCswiCNQboQeZBW5nkao3fCL.jpg"
-            },
-            {
-              "name": "Benjamin Heng",
-              "char": "Uncle Sam",
-              "photo": "https://image.tmdb.org/t/p/w500/gWT834fXx0yxEitxbrJRmCJPby5.jpg"
-            },
-            {
-              "name": "Vivianne Li",
-              "char": "",
-              "photo": null
-            },
-            {
-              "name": "Joey Sin",
-              "char": "",
-              "photo": null
-            },
-            {
-              "name": "Jasmin Kamal",
-              "char": "",
-              "photo": null
-            },
-            {
-              "name": "Tan Yong Jia",
-              "char": "",
-              "photo": null
-            },
-            {
-              "name": "Johnson Lim Kah Hong",
-              "char": "",
-              "photo": null
-            },
-            {
-              "name": "Leong E-Xuan",
-              "char": "",
-              "photo": null
-            },
-            {
-              "name": "Alan Tan",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/yIoM5gHB3f10mAAS2cZeRcX3Jm3.jpg"
-            },
-            {
-              "name": "Evon Teh",
-              "char": "",
-              "photo": null
-            },
-            {
-              "name": "Alena Teh",
-              "char": "",
-              "photo": null
-            },
-            {
-              "name": "Minsley Chin",
-              "char": "",
-              "photo": null
-            }
-          ],
-          "crew": [
-            {
-              "name": "Ang Geck Geck",
-              "job": "Writer"
-            },
-            {
-              "name": "Ang Geck Geck",
-              "job": "Director"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "zh",
-          "origTitle": "泡泡糖女孩",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/747509?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1195803,
-        "titleZh": "就是柳柳的他",
-        "titleEn": "Wicker",
-        "releaseDate": "2026-12-18",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-18",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/jU1waMPXONkQbPCP1Ec8AVMuqZV.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-        "voteAverage": "7.5",
-        "genre": [
-          "愛情",
-          "奇幻",
-          "喜劇"
-        ],
-        "duration": 105,
-        "synopsis": "小鎮居民各司其職，無不以婚配嫁娶為志，一生期盼被頸圈套牢白紗的大喜之日。大齡漁婦小姑獨處招來訕笑，新娘拋出的喜蛋卻預言她將走上紅毯，漁婦就此向織柳匠許願一個丈夫。柳樹製成的情郎從天而降，漁婦從魚腥中脫身，陶醉於魚水之歡。專情又勇猛的柳樹男激起地方太太們的慾望、人夫們的嫉妒，異端夫婦將保守小鎮搞得天翻地覆，若完美情人能量身打造，還有什麼將橫空出世？",
-        "imdb": "7.4",
-        "rt": "95%",
-        "mc": "70",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 4315,
-            "lastChanged": "2026-10-17T10:54:48.258820+08:00"
-          },
-          "rt": {
-            "source": "mdblist",
-            "votes": 221,
-            "lastChanged": "2026-12-11T02:51:46.863527+08:00"
-          },
-          "mc": {
-            "source": "mdblist",
-            "votes": 39,
-            "lastChanged": "2026-11-02T00:19:31.424705+08:00"
-          }
-        },
-        "trailerKey": "0VQWpXozkv0",
-        "cast": [
-          {
-            "name": "奧莉薇雅柯爾曼",
-            "char": "The Fisherwoman / Voice of the Wicker Woman (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
-          },
-          {
-            "name": "亞歷山大·斯卡斯加德",
-            "char": "The Wicker Husband",
-            "photo": "https://image.tmdb.org/t/p/w500/yOzQcgu2y1ABr7azSCRqFxBMFdq.jpg"
-          },
-          {
-            "name": "彼得·汀克萊傑",
-            "char": "The Basketmaker",
-            "photo": "https://image.tmdb.org/t/p/w500/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
-          },
-          {
-            "name": "Elizabeth Debicki",
-            "char": "The Tailor's Wife",
-            "photo": "https://image.tmdb.org/t/p/w500/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
-          },
-          {
-            "name": "Marli Siu",
-            "char": "The Bottlewasher's Wife",
-            "photo": "https://image.tmdb.org/t/p/w500/pNi3TfnnJuDz25m93Nr2AKIYV4R.jpg"
-          },
-          {
-            "name": "Nabhaan Rizwan",
-            "char": "The Tailor",
-            "photo": "https://image.tmdb.org/t/p/w500/ljDpNmRnx9Mxe6DZbOMVZlGVXAN.jpg"
-          },
-          {
-            "name": "理查·E·格蘭特",
-            "char": "The Doctor",
-            "photo": "https://image.tmdb.org/t/p/w500/92oaBntIXhndCxUXaGywUyILIIE.jpg"
-          },
-          {
-            "name": "Phil Daniels",
-            "char": "The Butcher",
-            "photo": "https://image.tmdb.org/t/p/w500/6yNFNjo3cWEcuAUrl0CNQnAnQ5M.jpg"
-          },
-          {
-            "name": "Kiell Smith-Bynoe",
-            "char": "The Innkeeper",
-            "photo": "https://image.tmdb.org/t/p/w500/6pVa2SEgMfR2u7E3xfIUGZSqinh.jpg"
-          },
-          {
-            "name": "Emily Lloyd-Saini",
-            "char": "The Innkeeper's Wife",
-            "photo": "https://image.tmdb.org/t/p/w500/tW4TD9PmBGutKVhvUNXSWxZjkVn.jpg"
-          },
-          {
-            "name": "Ella Bruccoleri",
-            "char": "The Bakerwoman",
-            "photo": "https://image.tmdb.org/t/p/w500/xVqbUOELKqxhEdqAz5IXhFYp7Uy.jpg"
-          },
-          {
-            "name": "古斯塔夫·林德",
-            "char": "The Bottlewasher",
-            "photo": "https://image.tmdb.org/t/p/w500/qbCsiIl0C0E1vYvLXqK2T98bvyO.jpg"
-          },
-          {
-            "name": "Ben Ashenden",
-            "char": "The Bakerman",
-            "photo": "https://image.tmdb.org/t/p/w500/qwE3vNi5PDIQIOeTcYzR0iVWj8g.jpg"
-          },
-          {
-            "name": "Scott Alexander Young",
-            "char": "The Shoemaker",
-            "photo": "https://image.tmdb.org/t/p/w500/dBROs1QHWtte2pPq6rY3opMUOZg.jpg"
-          },
-          {
-            "name": "Shobu Kapoor",
-            "char": "The Shoemaker's Wife",
-            "photo": "https://image.tmdb.org/t/p/w500/xYw04alDmANRMeSw9Xi7wt5HQwm.jpg"
-          },
-          {
-            "name": "Daniel Bellus",
-            "char": "The Minister",
-            "photo": "https://image.tmdb.org/t/p/w500/1TBxI9HaLUDoqVDMKKbJvvBMvul.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "Eleanor Wilson",
-            "job": "Director"
-          },
-          {
-            "name": "Alex Huston Fischer",
-            "job": "Director"
-          },
-          {
-            "name": "Alex Huston Fischer",
-            "job": "Writer"
-          }
-        ],
-        "budget": 10000000,
-        "revenue": 40570361,
-        "status": "Released",
-        "origLang": "en",
-        "origTitle": "Wicker",
-        "platforms": [],
-        "popularity": 29.293,
-        "imdbId": "tt29611136",
-        "countries": [
-          "United Kingdom",
-          "United States"
-        ],
-        "detail": {
-          "duration": 105,
-          "genres": [
-            "愛情",
-            "奇幻",
-            "喜劇"
-          ],
-          "synopsis": "小鎮居民各司其職，無不以婚配嫁娶為志，一生期盼被頸圈套牢白紗的大喜之日。大齡漁婦小姑獨處招來訕笑，新娘拋出的喜蛋卻預言她將走上紅毯，漁婦就此向織柳匠許願一個丈夫。柳樹製成的情郎從天而降，漁婦從魚腥中脫身，陶醉於魚水之歡。專情又勇猛的柳樹男激起地方太太們的慾望、人夫們的嫉妒，異端夫婦將保守小鎮搞得天翻地覆，若完美情人能量身打造，還有什麼將橫空出世？",
-          "poster": "https://image.tmdb.org/t/p/w500/jU1waMPXONkQbPCP1Ec8AVMuqZV.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-          "voteAverage": "7.5",
-          "trailerKey": "0VQWpXozkv0",
-          "imdbId": "tt29611136",
-          "countries": [
-            "United Kingdom",
-            "United States"
-          ],
-          "cast": [
-            {
-              "name": "奧莉薇雅柯爾曼",
-              "char": "The Fisherwoman / Voice of the Wicker Woman (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/lawJUdbLb1YW0niaYjiVGR9IBG8.jpg"
-            },
-            {
-              "name": "亞歷山大·斯卡斯加德",
-              "char": "The Wicker Husband",
-              "photo": "https://image.tmdb.org/t/p/w500/yOzQcgu2y1ABr7azSCRqFxBMFdq.jpg"
-            },
-            {
-              "name": "彼得·汀克萊傑",
-              "char": "The Basketmaker",
-              "photo": "https://image.tmdb.org/t/p/w500/9CAd7wr8QZyIN0E7nm8v1B6WkGn.jpg"
-            },
-            {
-              "name": "Elizabeth Debicki",
-              "char": "The Tailor's Wife",
-              "photo": "https://image.tmdb.org/t/p/w500/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg"
-            },
-            {
-              "name": "Marli Siu",
-              "char": "The Bottlewasher's Wife",
-              "photo": "https://image.tmdb.org/t/p/w500/pNi3TfnnJuDz25m93Nr2AKIYV4R.jpg"
-            },
-            {
-              "name": "Nabhaan Rizwan",
-              "char": "The Tailor",
-              "photo": "https://image.tmdb.org/t/p/w500/ljDpNmRnx9Mxe6DZbOMVZlGVXAN.jpg"
-            },
-            {
-              "name": "理查·E·格蘭特",
-              "char": "The Doctor",
-              "photo": "https://image.tmdb.org/t/p/w500/92oaBntIXhndCxUXaGywUyILIIE.jpg"
-            },
-            {
-              "name": "Phil Daniels",
-              "char": "The Butcher",
-              "photo": "https://image.tmdb.org/t/p/w500/6yNFNjo3cWEcuAUrl0CNQnAnQ5M.jpg"
-            },
-            {
-              "name": "Kiell Smith-Bynoe",
-              "char": "The Innkeeper",
-              "photo": "https://image.tmdb.org/t/p/w500/6pVa2SEgMfR2u7E3xfIUGZSqinh.jpg"
-            },
-            {
-              "name": "Emily Lloyd-Saini",
-              "char": "The Innkeeper's Wife",
-              "photo": "https://image.tmdb.org/t/p/w500/tW4TD9PmBGutKVhvUNXSWxZjkVn.jpg"
-            },
-            {
-              "name": "Ella Bruccoleri",
-              "char": "The Bakerwoman",
-              "photo": "https://image.tmdb.org/t/p/w500/xVqbUOELKqxhEdqAz5IXhFYp7Uy.jpg"
-            },
-            {
-              "name": "古斯塔夫·林德",
-              "char": "The Bottlewasher",
-              "photo": "https://image.tmdb.org/t/p/w500/qbCsiIl0C0E1vYvLXqK2T98bvyO.jpg"
-            },
-            {
-              "name": "Ben Ashenden",
-              "char": "The Bakerman",
-              "photo": "https://image.tmdb.org/t/p/w500/qwE3vNi5PDIQIOeTcYzR0iVWj8g.jpg"
-            },
-            {
-              "name": "Scott Alexander Young",
-              "char": "The Shoemaker",
-              "photo": "https://image.tmdb.org/t/p/w500/dBROs1QHWtte2pPq6rY3opMUOZg.jpg"
-            },
-            {
-              "name": "Shobu Kapoor",
-              "char": "The Shoemaker's Wife",
-              "photo": "https://image.tmdb.org/t/p/w500/xYw04alDmANRMeSw9Xi7wt5HQwm.jpg"
-            },
-            {
-              "name": "Daniel Bellus",
-              "char": "The Minister",
-              "photo": "https://image.tmdb.org/t/p/w500/1TBxI9HaLUDoqVDMKKbJvvBMvul.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "Eleanor Wilson",
-              "job": "Director"
-            },
-            {
-              "name": "Alex Huston Fischer",
-              "job": "Director"
-            },
-            {
-              "name": "Alex Huston Fischer",
-              "job": "Writer"
-            }
-          ],
-          "budget": 10000000,
-          "revenue": 40570361,
-          "status": "Released",
-          "origLang": "en",
-          "origTitle": "Wicker",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1195803?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1364275,
-        "titleZh": "聽鯨魚在唱歌",
-        "titleEn": "La Baleine et le musicien",
-        "releaseDate": "2026-12-18",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-18",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/p4zRalmtMXExQcGoN79Qmev0gVY.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/ocf6PTRd3UNGqtT8LEd8R8xJ3hl.jpg",
-        "voteAverage": "6.5",
-        "genre": [
-          "紀錄",
-          "音樂"
-        ],
-        "duration": 83,
-        "synopsis": "凱薩獎最佳電影配樂得主、法國電音奇才Rone，偶然發現自己的音樂竟能吸引鯨豚靠近。懷抱著好奇與疑惑，他攜手海洋科學家探索鯨魚歌聲的奧祕，從電子合成器到法國廣播童聲合唱團，試圖譜寫一首鯨魚也能聽懂的樂曲。循著歌聲，他遠赴印度洋留尼旺島，展開一場前所未有的音樂實驗。",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": "6qzJd8ycoOE",
-        "cast": [
-          {
-            "name": "Rone",
-            "char": "Lui-même",
-            "photo": null
-          }
-        ],
-        "crew": [
-          {
-            "name": "Valentin Paoli",
-            "job": "Director"
-          },
-          {
-            "name": "Valentin Paoli",
-            "job": "Screenplay"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "fr",
-        "origTitle": "La Baleine et le musicien",
-        "platforms": [],
-        "popularity": 0.8029,
-        "imdbId": "tt35618773",
-        "countries": [
-          "France"
-        ],
-        "detail": {
-          "duration": 83,
-          "genres": [
-            "紀錄",
-            "音樂"
-          ],
-          "synopsis": "凱薩獎最佳電影配樂得主、法國電音奇才Rone，偶然發現自己的音樂竟能吸引鯨豚靠近。懷抱著好奇與疑惑，他攜手海洋科學家探索鯨魚歌聲的奧祕，從電子合成器到法國廣播童聲合唱團，試圖譜寫一首鯨魚也能聽懂的樂曲。循著歌聲，他遠赴印度洋留尼旺島，展開一場前所未有的音樂實驗。",
-          "poster": "https://image.tmdb.org/t/p/w500/p4zRalmtMXExQcGoN79Qmev0gVY.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/ocf6PTRd3UNGqtT8LEd8R8xJ3hl.jpg",
-          "voteAverage": "6.5",
-          "trailerKey": "6qzJd8ycoOE",
-          "imdbId": "tt35618773",
-          "countries": [
-            "France"
-          ],
-          "cast": [
-            {
-              "name": "Rone",
-              "char": "Lui-même",
-              "photo": null
-            }
-          ],
-          "crew": [
-            {
-              "name": "Valentin Paoli",
-              "job": "Director"
-            },
-            {
-              "name": "Valentin Paoli",
-              "job": "Screenplay"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "fr",
-          "origTitle": "La Baleine et le musicien",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1364275?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1414413,
-        "titleZh": "毒境突圍",
-        "titleEn": "Brothers Under Fire",
-        "releaseDate": "2026-12-18",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-18",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/p8HdhVbRzwcHliSfuJ6LrFcDdid.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/7ip5KR4eGFojBlEWKlw4cGxQCim.jpg",
-        "voteAverage": "5.9",
-        "genre": [
-          "動作",
-          "驚悚",
-          "懸疑",
-          "劇情"
-        ],
-        "duration": 99,
-        "synopsis": "萊特上尉的軍醫在婚禮上慘遭犯罪集團首腦貝克殺害，他率領特種步兵小隊號召整個城鎮反擊，誓為戰友復仇。",
-        "imdb": "4.9",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 1992,
-            "lastChanged": "2026-12-11T02:51:46.863527+08:00"
-          }
-        },
-        "trailerKey": "wFltqt_9fXg",
-        "cast": [
-          {
-            "name": "基佛·蘇德蘭",
-            "char": "Capt. Jordan Wright",
-            "photo": "https://image.tmdb.org/t/p/w500/tK5zjdvao2NELns3bqT7PPqPeJI.jpg"
-          },
-          {
-            "name": "Tommy Martinez",
-            "char": "Alberto",
-            "photo": "https://image.tmdb.org/t/p/w500/hPPWLxCSoehYnDaOrC6O0HxXPjT.jpg"
-          },
-          {
-            "name": "Ashton Sanders",
-            "char": "Carson",
-            "photo": "https://image.tmdb.org/t/p/w500/2hMKOd6TLQWwLAS6ztUcZj8IZAC.jpg"
-          },
-          {
-            "name": "Solly McLeod",
-            "char": "Danny",
-            "photo": "https://image.tmdb.org/t/p/w500/6aMA4kUV1ji4uu3zzBzQ9fwgUDO.jpg"
-          },
-          {
-            "name": "Laura Osma",
-            "char": "Isabella",
-            "photo": "https://image.tmdb.org/t/p/w500/bz0JDDicxakQfC074MQHIF01b0N.jpg"
-          },
-          {
-            "name": "Omar Chaparro",
-            "char": "Baker",
-            "photo": "https://image.tmdb.org/t/p/w500/fAIDrbtyHBcDDbRdRZ3bvNesKU7.jpg"
-          },
-          {
-            "name": "Orlando Pineda",
-            "char": "Miguel",
-            "photo": "https://image.tmdb.org/t/p/w500/9L2IEPO4tzsVigqv31EAFHae7hB.jpg"
-          },
-          {
-            "name": "Laird Akeo",
-            "char": "Marco",
-            "photo": "https://image.tmdb.org/t/p/w500/h8CgwGsD6fXJMtRFen32DrMK2NW.jpg"
-          },
-          {
-            "name": "Flora Martínez",
-            "char": "Angelica",
-            "photo": "https://image.tmdb.org/t/p/w500/r2A4acUJEYit2Lh4ehT72a0RuNB.jpg"
-          },
-          {
-            "name": "Sebastián sierra",
-            "char": "Belisario",
-            "photo": "https://image.tmdb.org/t/p/w500/dYr2zIt3SkDJSCRnLBMGRZFBjRa.jpg"
-          },
-          {
-            "name": "Gabriel Camero",
-            "char": "Stevie",
-            "photo": "https://image.tmdb.org/t/p/w500/z9atYwTCgrExh2hJM7PfpRQOG2J.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "Justin Chadwick",
-            "job": "Director"
-          },
-          {
-            "name": "Delbert Hancock",
-            "job": "Writer"
-          },
-          {
-            "name": "Ian Mackenzie Jeffers",
-            "job": "Writer"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "en",
-        "origTitle": "Brothers Under Fire",
-        "platforms": [
-          {
-            "name": "HBO Max",
-            "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
-          }
-        ],
-        "popularity": 3.506,
-        "imdbId": "tt32394984",
-        "countries": [
-          "United States"
-        ],
-        "detail": {
-          "duration": 99,
-          "genres": [
-            "動作",
-            "驚悚",
-            "懸疑",
-            "劇情"
-          ],
-          "synopsis": "萊特上尉的軍醫在婚禮上慘遭犯罪集團首腦貝克殺害，他率領特種步兵小隊號召整個城鎮反擊，誓為戰友復仇。",
-          "poster": "https://image.tmdb.org/t/p/w500/p8HdhVbRzwcHliSfuJ6LrFcDdid.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/7ip5KR4eGFojBlEWKlw4cGxQCim.jpg",
-          "voteAverage": "5.9",
-          "trailerKey": "wFltqt_9fXg",
-          "imdbId": "tt32394984",
-          "countries": [
-            "United States"
-          ],
-          "cast": [
-            {
-              "name": "基佛·蘇德蘭",
-              "char": "Capt. Jordan Wright",
-              "photo": "https://image.tmdb.org/t/p/w500/tK5zjdvao2NELns3bqT7PPqPeJI.jpg"
-            },
-            {
-              "name": "Tommy Martinez",
-              "char": "Alberto",
-              "photo": "https://image.tmdb.org/t/p/w500/hPPWLxCSoehYnDaOrC6O0HxXPjT.jpg"
-            },
-            {
-              "name": "Ashton Sanders",
-              "char": "Carson",
-              "photo": "https://image.tmdb.org/t/p/w500/2hMKOd6TLQWwLAS6ztUcZj8IZAC.jpg"
-            },
-            {
-              "name": "Solly McLeod",
-              "char": "Danny",
-              "photo": "https://image.tmdb.org/t/p/w500/6aMA4kUV1ji4uu3zzBzQ9fwgUDO.jpg"
-            },
-            {
-              "name": "Laura Osma",
-              "char": "Isabella",
-              "photo": "https://image.tmdb.org/t/p/w500/bz0JDDicxakQfC074MQHIF01b0N.jpg"
-            },
-            {
-              "name": "Omar Chaparro",
-              "char": "Baker",
-              "photo": "https://image.tmdb.org/t/p/w500/fAIDrbtyHBcDDbRdRZ3bvNesKU7.jpg"
-            },
-            {
-              "name": "Orlando Pineda",
-              "char": "Miguel",
-              "photo": "https://image.tmdb.org/t/p/w500/9L2IEPO4tzsVigqv31EAFHae7hB.jpg"
-            },
-            {
-              "name": "Laird Akeo",
-              "char": "Marco",
-              "photo": "https://image.tmdb.org/t/p/w500/h8CgwGsD6fXJMtRFen32DrMK2NW.jpg"
-            },
-            {
-              "name": "Flora Martínez",
-              "char": "Angelica",
-              "photo": "https://image.tmdb.org/t/p/w500/r2A4acUJEYit2Lh4ehT72a0RuNB.jpg"
-            },
-            {
-              "name": "Sebastián sierra",
-              "char": "Belisario",
-              "photo": "https://image.tmdb.org/t/p/w500/dYr2zIt3SkDJSCRnLBMGRZFBjRa.jpg"
-            },
-            {
-              "name": "Gabriel Camero",
-              "char": "Stevie",
-              "photo": "https://image.tmdb.org/t/p/w500/z9atYwTCgrExh2hJM7PfpRQOG2J.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "Justin Chadwick",
-              "job": "Director"
-            },
-            {
-              "name": "Delbert Hancock",
-              "job": "Writer"
-            },
-            {
-              "name": "Ian Mackenzie Jeffers",
-              "job": "Writer"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "en",
-          "origTitle": "Brothers Under Fire",
-          "platforms": [
-            {
-              "name": "HBO Max",
-              "logo": "/skypuy7SXuugIQeYg0IglmzoKaS.png"
-            }
-          ]
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1414413?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1591402,
-        "titleZh": "情慾下的自尊：慟哭",
-        "titleEn": "セフレの品格 慟哭",
-        "releaseDate": "2026-12-18",
-        "releaseYear": "2025",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-18",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/gD3ud4YnNbY0GjOBOYLhPcqqeNy.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": null,
-        "voteAverage": "",
-        "genre": [
-          "愛情",
-          "劇情"
-        ],
-        "duration": 89,
-        "synopsis": "",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "行平あい佳",
-            "char": "Choko Morimura",
-            "photo": "https://image.tmdb.org/t/p/w500/4E1WGs2AFslZZUM3XCkPCdezBwP.jpg"
-          },
-          {
-            "name": "青柳翔",
-            "char": "Kazuki Kitada",
-            "photo": "https://image.tmdb.org/t/p/w500/pN2JQVg5OyNSdxSLAHE8ncSAnpT.jpg"
-          },
-          {
-            "name": "片山萌美",
-            "char": "Hanae Shindo",
-            "photo": "https://image.tmdb.org/t/p/w500/syqW0ezfH4mGs0fdp8ynKYccb3a.jpg"
-          },
-          {
-            "name": "Riria Sakagami",
-            "char": "",
-            "photo": null
-          },
-          {
-            "name": "和合真一",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/usKYL4HqU4oomVaUy9IjmR4TtvP.jpg"
-          },
-          {
-            "name": "松本利夫",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/8iBNR31fZR2v2e6Gurh3T5UUrnJ.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "城定秀夫",
-            "job": "Director"
-          },
-          {
-            "name": "城定秀夫",
-            "job": "Screenplay"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "セフレの品格 慟哭",
-        "platforms": [],
-        "popularity": 1.5075,
-        "imdbId": null,
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 89,
-          "genres": [
-            "愛情",
-            "劇情"
-          ],
-          "synopsis": "",
-          "poster": "https://image.tmdb.org/t/p/w500/gD3ud4YnNbY0GjOBOYLhPcqqeNy.jpg",
-          "backdrop": null,
-          "voteAverage": "",
-          "trailerKey": null,
-          "imdbId": null,
-          "countries": [
-            "Japan"
-          ],
-          "cast": [
-            {
-              "name": "行平あい佳",
-              "char": "Choko Morimura",
-              "photo": "https://image.tmdb.org/t/p/w500/4E1WGs2AFslZZUM3XCkPCdezBwP.jpg"
-            },
-            {
-              "name": "青柳翔",
-              "char": "Kazuki Kitada",
-              "photo": "https://image.tmdb.org/t/p/w500/pN2JQVg5OyNSdxSLAHE8ncSAnpT.jpg"
-            },
-            {
-              "name": "片山萌美",
-              "char": "Hanae Shindo",
-              "photo": "https://image.tmdb.org/t/p/w500/syqW0ezfH4mGs0fdp8ynKYccb3a.jpg"
-            },
-            {
-              "name": "Riria Sakagami",
-              "char": "",
-              "photo": null
-            },
-            {
-              "name": "和合真一",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/usKYL4HqU4oomVaUy9IjmR4TtvP.jpg"
-            },
-            {
-              "name": "松本利夫",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/8iBNR31fZR2v2e6Gurh3T5UUrnJ.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "城定秀夫",
-              "job": "Director"
-            },
-            {
-              "name": "城定秀夫",
-              "job": "Screenplay"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "セフレの品格 慟哭",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1591402?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
         "id": 72592,
         "titleZh": "蜂蜜幸運草",
         "titleEn": "ハチミツとクローバー",
@@ -19525,7 +19517,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
-        "voteAverage": "7.7",
+        "voteAverage": "7.5",
         "genre": [
           "劇情",
           "驚悚"
@@ -19665,7 +19657,7 @@
           "synopsis": "殘暴多疑的希律王聽聞預言，將有一位改變歷史的嬰孩降生，未來將奪走他的王位。為了保住權力，希律王下令屠殺伯利恆所有的男嬰。年輕的瑪利亞與約瑟只能帶著剛出生的孩子逃亡，在希律王的血腥追殺下，守護這個被寄予救世希望的生命……",
           "poster": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
-          "voteAverage": "7.7",
+          "voteAverage": "7.5",
           "trailerKey": "8BFaauXtKB0",
           "imdbId": "tt34491649",
           "countries": [
@@ -21107,11 +21099,11 @@
         "crew": [
           {
             "name": "馬丁·麥克唐納",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "馬丁·麥克唐納",
-            "job": "Writer"
+            "job": "Director"
           }
         ],
         "budget": 15000000,
@@ -21228,11 +21220,11 @@
           "crew": [
             {
               "name": "馬丁·麥克唐納",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "馬丁·麥克唐納",
-              "job": "Writer"
+              "job": "Director"
             }
           ],
           "budget": 15000000,
@@ -21361,11 +21353,11 @@
         ],
         "crew": [
           {
-            "name": "Chalit Krileadmongkon",
+            "name": "ภาคภูมิ วงษ์จินดา",
             "job": "Director"
           },
           {
-            "name": "ภาคภูมิ วงษ์จินดา",
+            "name": "Chalit Krileadmongkon",
             "job": "Director"
           },
           {
@@ -21484,11 +21476,11 @@
           ],
           "crew": [
             {
-              "name": "Chalit Krileadmongkon",
+              "name": "ภาคภูมิ วงษ์จินดา",
               "job": "Director"
             },
             {
-              "name": "ภาคภูมิ วงษ์จินดา",
+              "name": "Chalit Krileadmongkon",
               "job": "Director"
             },
             {
@@ -22579,7 +22571,7 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 176,
+            "votes": 179,
             "lastChanged": "2026-11-21T10:47:32.575103+08:00"
           },
           "mc": {
@@ -24310,7 +24302,7 @@
           {
             "name": "辛西婭·艾利沃",
             "char": "Admiral Kaea",
-            "photo": "https://image.tmdb.org/t/p/w500/eiFzhLYPkKuud8DIUsganj6K9ip.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/gIAXqZwZCBqkh2ppfAV4xcnMxki.jpg"
           },
           {
             "name": "伊卓瑞斯·艾巴",
@@ -24433,7 +24425,7 @@
             {
               "name": "辛西婭·艾利沃",
               "char": "Admiral Kaea",
-              "photo": "https://image.tmdb.org/t/p/w500/eiFzhLYPkKuud8DIUsganj6K9ip.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/gIAXqZwZCBqkh2ppfAV4xcnMxki.jpg"
             },
             {
               "name": "伊卓瑞斯·艾巴",
@@ -24643,12 +24635,12 @@
         ],
         "crew": [
           {
-            "name": "Dave Green",
-            "job": "Director"
-          },
-          {
             "name": "Samy Burch",
             "job": "Screenplay"
+          },
+          {
+            "name": "Dave Green",
+            "job": "Director"
           }
         ],
         "budget": 72000000,
@@ -24763,12 +24755,12 @@
           ],
           "crew": [
             {
-              "name": "Dave Green",
-              "job": "Director"
-            },
-            {
               "name": "Samy Burch",
               "job": "Screenplay"
+            },
+            {
+              "name": "Dave Green",
+              "job": "Director"
             }
           ],
           "budget": 72000000,
@@ -26399,7 +26391,7 @@
           "西部",
           "愛情"
         ],
-        "duration": "",
+        "duration": 129,
         "synopsis": "",
         "imdb": "",
         "rt": "",
@@ -26514,7 +26506,7 @@
           "United States"
         ],
         "detail": {
-          "duration": "",
+          "duration": 129,
           "genres": [
             "喜劇",
             "西部",
@@ -27093,7 +27085,7 @@
           }
         ],
         "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/y2BZETwvKUdVRuRAsHYdi93syPG.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
         "voteAverage": "8.3",
@@ -27101,7 +27093,7 @@
           "劇情"
         ],
         "duration": 111,
-        "synopsis": "",
+        "synopsis": "當年憑藉電影《火戰車》聲名大噪的伊恩，卻始終渴望重返劇場，找回最初為表演而燃燒的熱情。終於，他迎來夢寐以求的機會，獲邀登上英國國家劇院，擔綱莎士比亞經典名劇《哈姆雷特》主角，卻在演出前夕被診斷出罹患愛滋病。面對日漸惡化的病情與生命倒數，伊恩並未向命運低頭。當生命逐漸走向終點，他能否用盡最後的力量，在舞台上綻放最耀眼的光芒？",
         "imdb": "7.8",
         "rt": "84%",
         "mc": "75",
@@ -27233,8 +27225,8 @@
           "genres": [
             "劇情"
           ],
-          "synopsis": "",
-          "poster": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+          "synopsis": "當年憑藉電影《火戰車》聲名大噪的伊恩，卻始終渴望重返劇場，找回最初為表演而燃燒的熱情。終於，他迎來夢寐以求的機會，獲邀登上英國國家劇院，擔綱莎士比亞經典名劇《哈姆雷特》主角，卻在演出前夕被診斷出罹患愛滋病。面對日漸惡化的病情與生命倒數，伊恩並未向命運低頭。當生命逐漸走向終點，他能否用盡最後的力量，在舞台上綻放最耀眼的光芒？",
+          "poster": "https://image.tmdb.org/t/p/w500/y2BZETwvKUdVRuRAsHYdi93syPG.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
           "voteAverage": "8.3",
           "trailerKey": null,
@@ -27816,7 +27808,7 @@
           }
         ],
         "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/yk39FvF0Lrj6C39rSSU7p4zt3lb.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/uVrTqZpwKc3ohVDl1N3W4qbzVk1.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/96b7nJKbqNuQ1O8tip08PZhvPuI.jpg",
         "voteAverage": "",
@@ -27903,7 +27895,7 @@
             "歷史"
           ],
           "synopsis": "警察接連慘死，所有線索都指向是同一人所為──── 一名臉帶傷疤、來無影去無蹤的神祕女子，江湖人稱「花臉貓」。她手持雙刀，為了幫心愛的人討回公道，踏上不歸路。日警清水奉命緝捕花臉貓，深入調查後發現案情並不單純。依法緝兇的他，遇上私刑報復的她，兩人的命運就此有了微妙難解的交會。而她的復仇之路，究竟會通向何方？",
-          "poster": "https://image.tmdb.org/t/p/w500/yk39FvF0Lrj6C39rSSU7p4zt3lb.jpg",
+          "poster": "https://image.tmdb.org/t/p/w500/uVrTqZpwKc3ohVDl1N3W4qbzVk1.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/96b7nJKbqNuQ1O8tip08PZhvPuI.jpg",
           "voteAverage": "",
           "trailerKey": "CIkJgmWIzVQ",
