@@ -1,12 +1,575 @@
 {
-  "generated_at": "2026-12-19T23:10:29.592422+08:00",
+  "generated_at": "2026-12-20T03:17:23.822329+08:00",
   "source": "api.themoviedb.org",
   "summary": {
-    "now_count": 66,
-    "soon_count": 78
+    "now_count": 68,
+    "soon_count": 76
   },
   "movies": {
     "now": [
+      {
+        "id": 2742,
+        "titleZh": "裸體午餐",
+        "titleEn": "Naked Lunch",
+        "releaseDate": "2026-12-20",
+        "releaseYear": "1991",
+        "isRerelease": true,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-20",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/gJRMBxHJV3AQ9zo2gxJfWLqy8Ur.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/mBteXONDhdVyXRNxj54eMNGNqyT.jpg",
+        "voteAverage": "7.0",
+        "genre": [
+          "犯罪",
+          "劇情"
+        ],
+        "duration": 115,
+        "synopsis": "前癮君子比爾，表面上是個生活無趣的滅蟲員，私底下的他會在每天驅蟲工作之餘，孤獨地進行寫作。某天，比爾發現妻子沉迷於注射殺蟲粉，於是請求戒毒醫生協助。他們的生活開始出現異象，平凡的日子逐漸失控……",
+        "imdb": "6.9",
+        "rt": "71%",
+        "mc": "67",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 61564,
+            "lastChanged": "2026-12-18T21:17:48.842783+08:00"
+          },
+          "rt": {
+            "source": "mdblist",
+            "votes": 38,
+            "lastChanged": "2026-12-18T21:17:48.842783+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 16,
+            "lastChanged": "2026-12-18T21:17:48.842783+08:00"
+          }
+        },
+        "trailerKey": "4y7hQK8PG0A",
+        "cast": [
+          {
+            "name": "Peter Weller",
+            "char": "Bill Lee",
+            "photo": "https://image.tmdb.org/t/p/w500/mVRJX38zabRadVPJe0XOTObVzhp.jpg"
+          },
+          {
+            "name": "Judy Davis",
+            "char": "Joan Frost",
+            "photo": "https://image.tmdb.org/t/p/w500/yAwsKkca91QJdsf1suUm637mwUx.jpg"
+          },
+          {
+            "name": "伊恩·霍姆",
+            "char": "Tom Frost",
+            "photo": "https://image.tmdb.org/t/p/w500/cOJDgvgj4nMec6Inzj1H5nugTO5.jpg"
+          },
+          {
+            "name": "Roy Scheider",
+            "char": "Dr. Benway",
+            "photo": "https://image.tmdb.org/t/p/w500/yyZ0DwUz3qAelJIUGVoOktGgMIh.jpg"
+          },
+          {
+            "name": "朱麗安·桑德斯",
+            "char": "Yves Cloquet",
+            "photo": "https://image.tmdb.org/t/p/w500/8TYtEyKZle2B3cUYT7FBM9HJRtZ.jpg"
+          },
+          {
+            "name": "Monique Mercure",
+            "char": "Fadela",
+            "photo": "https://image.tmdb.org/t/p/w500/1LSyXZgGoiWEel5XyJoyZ0wBwn.jpg"
+          },
+          {
+            "name": "Nicholas Campbell",
+            "char": "Hank",
+            "photo": "https://image.tmdb.org/t/p/w500/gjagM8gc9taZpvRxtalCLi5ncef.jpg"
+          },
+          {
+            "name": "Michael Zelniker",
+            "char": "Martin",
+            "photo": "https://image.tmdb.org/t/p/w500/7iYCoX0uxAS3ROguA3pXoqiiaNA.jpg"
+          },
+          {
+            "name": "Robert A. Silverman",
+            "char": "Hans",
+            "photo": "https://image.tmdb.org/t/p/w500/adI4xTnDp01vxWnzXo3fcAl6YRS.jpg"
+          },
+          {
+            "name": "Joseph Scoren",
+            "char": "Kiki",
+            "photo": "https://image.tmdb.org/t/p/w500/wQy3PVWzOEn9oiAtaEPlia56lJP.jpg"
+          },
+          {
+            "name": "Peter Boretski",
+            "char": "Creature Voices / Exterminator #2",
+            "photo": null
+          },
+          {
+            "name": "Yuval Daniel",
+            "char": "Hafid",
+            "photo": null
+          },
+          {
+            "name": "John Friesen",
+            "char": "Hauser",
+            "photo": "https://image.tmdb.org/t/p/w500/3MdA9AmdyotX0MYjF7MSN0r8nqA.jpg"
+          },
+          {
+            "name": "Sean McCann",
+            "char": "O'Brien",
+            "photo": "https://image.tmdb.org/t/p/w500/sVT3HB2rIkfgZ87mCiGmYS2OrzF.jpg"
+          },
+          {
+            "name": "Howard Jerome",
+            "char": "A.J. Cohen",
+            "photo": "https://image.tmdb.org/t/p/w500/5q2wyYLuw92zOovk22zIyJi8PQo.jpg"
+          },
+          {
+            "name": "Michael Caruana",
+            "char": "Pawnbroker",
+            "photo": "https://image.tmdb.org/t/p/w500/vKaHsHYqPTL8AFnPHgfRdqphIlk.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "David Cronenberg",
+            "job": "Director"
+          },
+          {
+            "name": "David Cronenberg",
+            "job": "Writer"
+          }
+        ],
+        "budget": 16000000,
+        "revenue": 2641357,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "Naked Lunch",
+        "platforms": [],
+        "popularity": 3.2056,
+        "imdbId": "tt0102511",
+        "countries": [
+          "Canada",
+          "United Kingdom",
+          "Japan",
+          "Netherlands"
+        ],
+        "detail": {
+          "duration": 115,
+          "genres": [
+            "犯罪",
+            "劇情"
+          ],
+          "synopsis": "前癮君子比爾，表面上是個生活無趣的滅蟲員，私底下的他會在每天驅蟲工作之餘，孤獨地進行寫作。某天，比爾發現妻子沉迷於注射殺蟲粉，於是請求戒毒醫生協助。他們的生活開始出現異象，平凡的日子逐漸失控……",
+          "poster": "https://image.tmdb.org/t/p/w500/gJRMBxHJV3AQ9zo2gxJfWLqy8Ur.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/mBteXONDhdVyXRNxj54eMNGNqyT.jpg",
+          "voteAverage": "7.0",
+          "trailerKey": "4y7hQK8PG0A",
+          "imdbId": "tt0102511",
+          "countries": [
+            "Canada",
+            "United Kingdom",
+            "Japan",
+            "Netherlands"
+          ],
+          "cast": [
+            {
+              "name": "Peter Weller",
+              "char": "Bill Lee",
+              "photo": "https://image.tmdb.org/t/p/w500/mVRJX38zabRadVPJe0XOTObVzhp.jpg"
+            },
+            {
+              "name": "Judy Davis",
+              "char": "Joan Frost",
+              "photo": "https://image.tmdb.org/t/p/w500/yAwsKkca91QJdsf1suUm637mwUx.jpg"
+            },
+            {
+              "name": "伊恩·霍姆",
+              "char": "Tom Frost",
+              "photo": "https://image.tmdb.org/t/p/w500/cOJDgvgj4nMec6Inzj1H5nugTO5.jpg"
+            },
+            {
+              "name": "Roy Scheider",
+              "char": "Dr. Benway",
+              "photo": "https://image.tmdb.org/t/p/w500/yyZ0DwUz3qAelJIUGVoOktGgMIh.jpg"
+            },
+            {
+              "name": "朱麗安·桑德斯",
+              "char": "Yves Cloquet",
+              "photo": "https://image.tmdb.org/t/p/w500/8TYtEyKZle2B3cUYT7FBM9HJRtZ.jpg"
+            },
+            {
+              "name": "Monique Mercure",
+              "char": "Fadela",
+              "photo": "https://image.tmdb.org/t/p/w500/1LSyXZgGoiWEel5XyJoyZ0wBwn.jpg"
+            },
+            {
+              "name": "Nicholas Campbell",
+              "char": "Hank",
+              "photo": "https://image.tmdb.org/t/p/w500/gjagM8gc9taZpvRxtalCLi5ncef.jpg"
+            },
+            {
+              "name": "Michael Zelniker",
+              "char": "Martin",
+              "photo": "https://image.tmdb.org/t/p/w500/7iYCoX0uxAS3ROguA3pXoqiiaNA.jpg"
+            },
+            {
+              "name": "Robert A. Silverman",
+              "char": "Hans",
+              "photo": "https://image.tmdb.org/t/p/w500/adI4xTnDp01vxWnzXo3fcAl6YRS.jpg"
+            },
+            {
+              "name": "Joseph Scoren",
+              "char": "Kiki",
+              "photo": "https://image.tmdb.org/t/p/w500/wQy3PVWzOEn9oiAtaEPlia56lJP.jpg"
+            },
+            {
+              "name": "Peter Boretski",
+              "char": "Creature Voices / Exterminator #2",
+              "photo": null
+            },
+            {
+              "name": "Yuval Daniel",
+              "char": "Hafid",
+              "photo": null
+            },
+            {
+              "name": "John Friesen",
+              "char": "Hauser",
+              "photo": "https://image.tmdb.org/t/p/w500/3MdA9AmdyotX0MYjF7MSN0r8nqA.jpg"
+            },
+            {
+              "name": "Sean McCann",
+              "char": "O'Brien",
+              "photo": "https://image.tmdb.org/t/p/w500/sVT3HB2rIkfgZ87mCiGmYS2OrzF.jpg"
+            },
+            {
+              "name": "Howard Jerome",
+              "char": "A.J. Cohen",
+              "photo": "https://image.tmdb.org/t/p/w500/5q2wyYLuw92zOovk22zIyJi8PQo.jpg"
+            },
+            {
+              "name": "Michael Caruana",
+              "char": "Pawnbroker",
+              "photo": "https://image.tmdb.org/t/p/w500/vKaHsHYqPTL8AFnPHgfRdqphIlk.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "David Cronenberg",
+              "job": "Director"
+            },
+            {
+              "name": "David Cronenberg",
+              "job": "Writer"
+            }
+          ],
+          "budget": 16000000,
+          "revenue": 2641357,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "Naked Lunch",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/2742?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 24016,
+        "titleZh": "遮蔽的天空",
+        "titleEn": "The Sheltering Sky",
+        "releaseDate": "2026-12-20",
+        "releaseYear": "1990",
+        "isRerelease": true,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-20",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/mcaypmWykltQMLjjSuD2vxylZHV.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/27nvfP0Y7cBP2Bd7ewqv90HZltq.jpg",
+        "voteAverage": "6.5",
+        "genre": [
+          "劇情",
+          "冒險"
+        ],
+        "duration": 138,
+        "synopsis": "",
+        "imdb": "6.7",
+        "rt": "44%",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 14981,
+            "lastChanged": "2026-12-18T21:17:48.842783+08:00"
+          },
+          "rt": {
+            "source": "mdblist",
+            "votes": 25,
+            "lastChanged": "2026-12-18T21:17:48.842783+08:00"
+          }
+        },
+        "trailerKey": "wd42P8vasdw",
+        "cast": [
+          {
+            "name": "黛博拉·溫姬",
+            "char": "Kit",
+            "photo": "https://image.tmdb.org/t/p/w500/iHZ2mZHEaNYFhEpnSguk043SKVE.jpg"
+          },
+          {
+            "name": "約翰·馬克維奇",
+            "char": "Port",
+            "photo": "https://image.tmdb.org/t/p/w500/7GoOdGNc4ra1L0F5nJTkmIB37iu.jpg"
+          },
+          {
+            "name": "Campbell Scott",
+            "char": "Tunner",
+            "photo": "https://image.tmdb.org/t/p/w500/1kj769jco2U73xasSEu0TyX9I5w.jpg"
+          },
+          {
+            "name": "Jill Bennett",
+            "char": "Mrs. Lyle",
+            "photo": "https://image.tmdb.org/t/p/w500/tu3VAoft4YFcC6U9qOJhKjAEeww.jpg"
+          },
+          {
+            "name": "提摩西·司伯",
+            "char": "Eric Lyle",
+            "photo": "https://image.tmdb.org/t/p/w500/pcR6t8kpAgGwIUo4UjlP5gyKkNA.jpg"
+          },
+          {
+            "name": "Eric Vu-An",
+            "char": "Belqassim",
+            "photo": "https://image.tmdb.org/t/p/w500/sQEr9F1ujsYpboRx3vBjESxmDGd.jpg"
+          },
+          {
+            "name": "Amina Annabi",
+            "char": "Mahrnia",
+            "photo": "https://image.tmdb.org/t/p/w500/9jc703d5CeB0mBUqpXd1SHh1RIP.jpg"
+          },
+          {
+            "name": "Philippe Morier-Genoud",
+            "char": "Captain Broussard",
+            "photo": "https://image.tmdb.org/t/p/w500/vMGXntjEzXx7n1gyWi11I2urB9k.jpg"
+          },
+          {
+            "name": "Sotigui Kouyaté",
+            "char": "Abdelkader",
+            "photo": "https://image.tmdb.org/t/p/w500/vfS7ToOCyUIgzvtN6e7rO0TZJpB.jpg"
+          },
+          {
+            "name": "Tom Novembre",
+            "char": "French Immigration Officer",
+            "photo": "https://image.tmdb.org/t/p/w500/YHLQQ5Z4PSsj1PoXWb7Jr6xmiO.jpg"
+          },
+          {
+            "name": "Mohamed Ben Smail",
+            "char": "Smail",
+            "photo": null
+          },
+          {
+            "name": "Kamel Cherif",
+            "char": "Ticket Seller",
+            "photo": null
+          },
+          {
+            "name": "Mohammed Afifi",
+            "char": "Mohammed",
+            "photo": null
+          },
+          {
+            "name": "Brahim Oubana",
+            "char": "Young Arab",
+            "photo": null
+          },
+          {
+            "name": "Carolyn De Fonseca",
+            "char": "Miss Ferry",
+            "photo": null
+          },
+          {
+            "name": "Veronica Lazăr",
+            "char": "Nun",
+            "photo": "https://image.tmdb.org/t/p/w500/dnKrX2ICWB4Pe4EsbCpA8O6Nard.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Bernardo Bertolucci",
+            "job": "Director"
+          },
+          {
+            "name": "Mark Peploe",
+            "job": "Screenplay"
+          },
+          {
+            "name": "Bernardo Bertolucci",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 25000000,
+        "revenue": 2075084,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "The Sheltering Sky",
+        "platforms": [
+          {
+            "name": "Catchplay",
+            "logo": "/bonc3GQiIbZVG9WyNYEYAI9mqFy.png"
+          },
+          {
+            "name": "Apple TV Store",
+            "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          }
+        ],
+        "popularity": 1.9561,
+        "imdbId": "tt0100594",
+        "countries": [
+          "Italy",
+          "United Kingdom"
+        ],
+        "detail": {
+          "duration": 138,
+          "genres": [
+            "劇情",
+            "冒險"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/mcaypmWykltQMLjjSuD2vxylZHV.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/27nvfP0Y7cBP2Bd7ewqv90HZltq.jpg",
+          "voteAverage": "6.5",
+          "trailerKey": "wd42P8vasdw",
+          "imdbId": "tt0100594",
+          "countries": [
+            "Italy",
+            "United Kingdom"
+          ],
+          "cast": [
+            {
+              "name": "黛博拉·溫姬",
+              "char": "Kit",
+              "photo": "https://image.tmdb.org/t/p/w500/iHZ2mZHEaNYFhEpnSguk043SKVE.jpg"
+            },
+            {
+              "name": "約翰·馬克維奇",
+              "char": "Port",
+              "photo": "https://image.tmdb.org/t/p/w500/7GoOdGNc4ra1L0F5nJTkmIB37iu.jpg"
+            },
+            {
+              "name": "Campbell Scott",
+              "char": "Tunner",
+              "photo": "https://image.tmdb.org/t/p/w500/1kj769jco2U73xasSEu0TyX9I5w.jpg"
+            },
+            {
+              "name": "Jill Bennett",
+              "char": "Mrs. Lyle",
+              "photo": "https://image.tmdb.org/t/p/w500/tu3VAoft4YFcC6U9qOJhKjAEeww.jpg"
+            },
+            {
+              "name": "提摩西·司伯",
+              "char": "Eric Lyle",
+              "photo": "https://image.tmdb.org/t/p/w500/pcR6t8kpAgGwIUo4UjlP5gyKkNA.jpg"
+            },
+            {
+              "name": "Eric Vu-An",
+              "char": "Belqassim",
+              "photo": "https://image.tmdb.org/t/p/w500/sQEr9F1ujsYpboRx3vBjESxmDGd.jpg"
+            },
+            {
+              "name": "Amina Annabi",
+              "char": "Mahrnia",
+              "photo": "https://image.tmdb.org/t/p/w500/9jc703d5CeB0mBUqpXd1SHh1RIP.jpg"
+            },
+            {
+              "name": "Philippe Morier-Genoud",
+              "char": "Captain Broussard",
+              "photo": "https://image.tmdb.org/t/p/w500/vMGXntjEzXx7n1gyWi11I2urB9k.jpg"
+            },
+            {
+              "name": "Sotigui Kouyaté",
+              "char": "Abdelkader",
+              "photo": "https://image.tmdb.org/t/p/w500/vfS7ToOCyUIgzvtN6e7rO0TZJpB.jpg"
+            },
+            {
+              "name": "Tom Novembre",
+              "char": "French Immigration Officer",
+              "photo": "https://image.tmdb.org/t/p/w500/YHLQQ5Z4PSsj1PoXWb7Jr6xmiO.jpg"
+            },
+            {
+              "name": "Mohamed Ben Smail",
+              "char": "Smail",
+              "photo": null
+            },
+            {
+              "name": "Kamel Cherif",
+              "char": "Ticket Seller",
+              "photo": null
+            },
+            {
+              "name": "Mohammed Afifi",
+              "char": "Mohammed",
+              "photo": null
+            },
+            {
+              "name": "Brahim Oubana",
+              "char": "Young Arab",
+              "photo": null
+            },
+            {
+              "name": "Carolyn De Fonseca",
+              "char": "Miss Ferry",
+              "photo": null
+            },
+            {
+              "name": "Veronica Lazăr",
+              "char": "Nun",
+              "photo": "https://image.tmdb.org/t/p/w500/dnKrX2ICWB4Pe4EsbCpA8O6Nard.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Bernardo Bertolucci",
+              "job": "Director"
+            },
+            {
+              "name": "Mark Peploe",
+              "job": "Screenplay"
+            },
+            {
+              "name": "Bernardo Bertolucci",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 25000000,
+          "revenue": 2075084,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "The Sheltering Sky",
+          "platforms": [
+            {
+              "name": "Catchplay",
+              "logo": "/bonc3GQiIbZVG9WyNYEYAI9mqFy.png"
+            },
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/24016?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
       {
         "id": 11948,
         "titleZh": "俘虜",
@@ -698,11 +1261,11 @@
         ],
         "crew": [
           {
-            "name": "Eleanor Wilson",
+            "name": "Alex Huston Fischer",
             "job": "Director"
           },
           {
-            "name": "Alex Huston Fischer",
+            "name": "Eleanor Wilson",
             "job": "Director"
           },
           {
@@ -823,11 +1386,11 @@
           ],
           "crew": [
             {
-              "name": "Eleanor Wilson",
+              "name": "Alex Huston Fischer",
               "job": "Director"
             },
             {
-              "name": "Alex Huston Fischer",
+              "name": "Eleanor Wilson",
               "job": "Director"
             },
             {
@@ -965,7 +1528,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/p8HdhVbRzwcHliSfuJ6LrFcDdid.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/7ip5KR4eGFojBlEWKlw4cGxQCim.jpg",
-        "voteAverage": "5.9",
+        "voteAverage": "5.8",
         "genre": [
           "動作",
           "驚悚",
@@ -1083,7 +1646,7 @@
           "synopsis": "萊特上尉的軍醫在婚禮上慘遭犯罪集團首腦貝克殺害，他率領特種步兵小隊號召整個城鎮反擊，誓為戰友復仇。",
           "poster": "https://image.tmdb.org/t/p/w500/p8HdhVbRzwcHliSfuJ6LrFcDdid.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/7ip5KR4eGFojBlEWKlw4cGxQCim.jpg",
-          "voteAverage": "5.9",
+          "voteAverage": "5.8",
           "trailerKey": "wFltqt_9fXg",
           "imdbId": "tt32394984",
           "countries": [
@@ -1345,7 +1908,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/msr4CU48VrpuKwG3WvbhLf8tRZW.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-        "voteAverage": "6.6",
+        "voteAverage": "6.7",
         "genre": [
           "科幻",
           "動作",
@@ -1448,7 +2011,7 @@
           {
             "name": "詹姆斯·馬斯登",
             "char": "Scott Summers / Cyclops",
-            "photo": "https://image.tmdb.org/t/p/w500/lf7OnfKZnMgNh9b98764tqSocGK.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/gmM9kCBzMeSGmkVXJGAkm25i9pe.jpg"
           },
           {
             "name": "喬瑟夫·昆恩",
@@ -1491,7 +2054,7 @@
           "synopsis": "多重宇宙傳奇即將在漫威影業《復仇者聯盟：末日崛起》迎來最終章。三個不同宇宙的英雄們將面臨前所未見致命威脅。這部年度壓軸史詩鉅作，將為漫威 電影宇宙打開全新篇章。",
           "poster": "https://image.tmdb.org/t/p/w500/msr4CU48VrpuKwG3WvbhLf8tRZW.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-          "voteAverage": "6.6",
+          "voteAverage": "6.7",
           "trailerKey": "9kLJIKNamHg",
           "imdbId": "tt21357150",
           "countries": [
@@ -1571,7 +2134,7 @@
             {
               "name": "詹姆斯·馬斯登",
               "char": "Scott Summers / Cyclops",
-              "photo": "https://image.tmdb.org/t/p/w500/lf7OnfKZnMgNh9b98764tqSocGK.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/gmM9kCBzMeSGmkVXJGAkm25i9pe.jpg"
             },
             {
               "name": "喬瑟夫·昆恩",
@@ -1735,11 +2298,11 @@
         "crew": [
           {
             "name": "丹尼·維勒納夫",
-            "job": "Screenplay"
+            "job": "Director"
           },
           {
             "name": "丹尼·維勒納夫",
-            "job": "Director"
+            "job": "Screenplay"
           },
           {
             "name": "Brian K. Vaughan",
@@ -1859,11 +2422,11 @@
           "crew": [
             {
               "name": "丹尼·維勒納夫",
-              "job": "Screenplay"
+              "job": "Director"
             },
             {
               "name": "丹尼·維勒納夫",
-              "job": "Director"
+              "job": "Screenplay"
             },
             {
               "name": "Brian K. Vaughan",
@@ -4476,7 +5039,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/Y1wom3j2NMVufXNWsgpfN0kvpi.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
-        "voteAverage": "7.2",
+        "voteAverage": "7.3",
         "genre": [
           "動畫",
           "奇幻",
@@ -4486,14 +5049,14 @@
         ],
         "duration": 108,
         "synopsis": "延續蘇斯博士奇妙又異想天開的傳統，兒童名著《戴帽子的貓》首次以動畫長片的形式躍上大銀幕，這是一場史詩般的瘋狂冒險旅程，充滿創意點子、惡作劇與奇幻魔法。戴帽子的貓接下了迄今最艱鉅的任務：為蓋比和賽巴斯汀這對姊弟加油打氣。對這位闖禍精來說，這可能是他證明自己的最後機會……否則他就會失去他的魔法帽！",
-        "imdb": "6.7",
+        "imdb": "6.5",
         "rt": "50%",
         "mc": "45",
         "ratingMeta": {
           "imdb": {
             "source": "omdb",
-            "votes": 49,
-            "lastChanged": "2026-11-06T19:28:46.924765+08:00"
+            "votes": 3165,
+            "lastChanged": "2026-12-20T03:17:23.822329+08:00"
           },
           "rt": {
             "source": "mdblist",
@@ -4627,7 +5190,7 @@
           "synopsis": "延續蘇斯博士奇妙又異想天開的傳統，兒童名著《戴帽子的貓》首次以動畫長片的形式躍上大銀幕，這是一場史詩般的瘋狂冒險旅程，充滿創意點子、惡作劇與奇幻魔法。戴帽子的貓接下了迄今最艱鉅的任務：為蓋比和賽巴斯汀這對姊弟加油打氣。對這位闖禍精來說，這可能是他證明自己的最後機會……否則他就會失去他的魔法帽！",
           "poster": "https://image.tmdb.org/t/p/w500/Y1wom3j2NMVufXNWsgpfN0kvpi.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
-          "voteAverage": "7.2",
+          "voteAverage": "7.3",
           "trailerKey": "L8j4Xmx7Nvs",
           "imdbId": "tt2321555",
           "countries": [
@@ -4811,16 +5374,16 @@
         ],
         "crew": [
           {
-            "name": "Elizabeth Morris",
-            "job": "Writer"
-          },
-          {
-            "name": "Matt Mitchell",
-            "job": "Writer"
-          },
-          {
             "name": "Martin Owen",
             "job": "Director"
+          },
+          {
+            "name": "伊卓瑞斯·艾巴",
+            "job": "Director"
+          },
+          {
+            "name": "Vicki Sargent",
+            "job": "Writer"
           }
         ],
         "budget": 0,
@@ -4880,16 +5443,16 @@
           ],
           "crew": [
             {
-              "name": "Elizabeth Morris",
-              "job": "Writer"
-            },
-            {
-              "name": "Matt Mitchell",
-              "job": "Writer"
-            },
-            {
               "name": "Martin Owen",
               "job": "Director"
+            },
+            {
+              "name": "伊卓瑞斯·艾巴",
+              "job": "Director"
+            },
+            {
+              "name": "Vicki Sargent",
+              "job": "Writer"
             }
           ],
           "budget": 0,
@@ -6804,11 +7367,11 @@
         "crew": [
           {
             "name": "満仲勧",
-            "job": "Screenplay"
+            "job": "Director"
           },
           {
             "name": "満仲勧",
-            "job": "Director"
+            "job": "Screenplay"
           }
         ],
         "budget": 5000000,
@@ -6935,11 +7498,11 @@
           "crew": [
             {
               "name": "満仲勧",
-              "job": "Screenplay"
+              "job": "Director"
             },
             {
               "name": "満仲勧",
-              "job": "Director"
+              "job": "Screenplay"
             }
           ],
           "budget": 5000000,
@@ -9171,7 +9734,7 @@
         "twReleaseDateVerified": true,
         "poster": "https://image.tmdb.org/t/p/w500/bRNvk4ed1OBGXLYwIslyujjvhQy.jpg",
         "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
         "voteAverage": "7.6",
         "genre": [
           "科幻",
@@ -9318,7 +9881,7 @@
           ],
           "synopsis": "故事發生在首集《飢餓遊戲》的24年前，年輕的黑密契被選中參加第50屆飢餓遊戲，同時也是第2屆「大旬祭」。大旬祭每25年舉行一次，規則會與往年有所不同。這一屆大旬祭，每一個行政區都必須派出兩倍數量的貢品，他們將在飢餓遊戲之中展開生死搏鬥。",
           "poster": "https://image.tmdb.org/t/p/w500/bRNvk4ed1OBGXLYwIslyujjvhQy.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
           "voteAverage": "7.6",
           "trailerKey": "OzAbE61Yk6g",
           "imdbId": "tt32558705",
@@ -11400,8 +11963,8 @@
         ],
         "crew": [
           {
-            "name": "Barbara Miller",
-            "job": "Director"
+            "name": "Philip Delaquis",
+            "job": "Writer"
           },
           {
             "name": "Barbara Miller",
@@ -11448,8 +12011,8 @@
           ],
           "crew": [
             {
-              "name": "Barbara Miller",
-              "job": "Director"
+              "name": "Philip Delaquis",
+              "job": "Writer"
             },
             {
               "name": "Barbara Miller",
@@ -12132,11 +12695,11 @@
             "job": "Director"
           },
           {
-            "name": "姜文",
+            "name": "Zhu Sujin",
             "job": "Screenplay"
           },
           {
-            "name": "Li Bukong",
+            "name": "姜文",
             "job": "Screenplay"
           }
         ],
@@ -12269,11 +12832,11 @@
               "job": "Director"
             },
             {
-              "name": "姜文",
+              "name": "Zhu Sujin",
               "job": "Screenplay"
             },
             {
-              "name": "Li Bukong",
+              "name": "姜文",
               "job": "Screenplay"
             }
           ],
@@ -13594,16 +14157,16 @@
         ],
         "crew": [
           {
+            "name": "Robert Luketic",
+            "job": "Director"
+          },
+          {
             "name": "Kirsten Smith",
             "job": "Screenplay"
           },
           {
             "name": "Karen McCullah",
             "job": "Screenplay"
-          },
-          {
-            "name": "Robert Luketic",
-            "job": "Director"
           }
         ],
         "budget": 18000000,
@@ -13720,16 +14283,16 @@
           ],
           "crew": [
             {
+              "name": "Robert Luketic",
+              "job": "Director"
+            },
+            {
               "name": "Kirsten Smith",
               "job": "Screenplay"
             },
             {
               "name": "Karen McCullah",
               "job": "Screenplay"
-            },
-            {
-              "name": "Robert Luketic",
-              "job": "Director"
             }
           ],
           "budget": 18000000,
@@ -14497,569 +15060,6 @@
       }
     ],
     "soon": [
-      {
-        "id": 2742,
-        "titleZh": "裸體午餐",
-        "titleEn": "Naked Lunch",
-        "releaseDate": "2026-12-20",
-        "releaseYear": "1991",
-        "isRerelease": true,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-20",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/gJRMBxHJV3AQ9zo2gxJfWLqy8Ur.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/mBteXONDhdVyXRNxj54eMNGNqyT.jpg",
-        "voteAverage": "7.0",
-        "genre": [
-          "犯罪",
-          "劇情"
-        ],
-        "duration": 115,
-        "synopsis": "前癮君子比爾，表面上是個生活無趣的滅蟲員，私底下的他會在每天驅蟲工作之餘，孤獨地進行寫作。某天，比爾發現妻子沉迷於注射殺蟲粉，於是請求戒毒醫生協助。他們的生活開始出現異象，平凡的日子逐漸失控……",
-        "imdb": "6.9",
-        "rt": "71%",
-        "mc": "67",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 61564,
-            "lastChanged": "2026-12-18T21:17:48.842783+08:00"
-          },
-          "rt": {
-            "source": "mdblist",
-            "votes": 38,
-            "lastChanged": "2026-12-18T21:17:48.842783+08:00"
-          },
-          "mc": {
-            "source": "mdblist",
-            "votes": 16,
-            "lastChanged": "2026-12-18T21:17:48.842783+08:00"
-          }
-        },
-        "trailerKey": "4y7hQK8PG0A",
-        "cast": [
-          {
-            "name": "Peter Weller",
-            "char": "Bill Lee",
-            "photo": "https://image.tmdb.org/t/p/w500/mVRJX38zabRadVPJe0XOTObVzhp.jpg"
-          },
-          {
-            "name": "Judy Davis",
-            "char": "Joan Frost",
-            "photo": "https://image.tmdb.org/t/p/w500/yAwsKkca91QJdsf1suUm637mwUx.jpg"
-          },
-          {
-            "name": "伊恩·霍姆",
-            "char": "Tom Frost",
-            "photo": "https://image.tmdb.org/t/p/w500/cOJDgvgj4nMec6Inzj1H5nugTO5.jpg"
-          },
-          {
-            "name": "Roy Scheider",
-            "char": "Dr. Benway",
-            "photo": "https://image.tmdb.org/t/p/w500/yyZ0DwUz3qAelJIUGVoOktGgMIh.jpg"
-          },
-          {
-            "name": "朱麗安·桑德斯",
-            "char": "Yves Cloquet",
-            "photo": "https://image.tmdb.org/t/p/w500/8TYtEyKZle2B3cUYT7FBM9HJRtZ.jpg"
-          },
-          {
-            "name": "Monique Mercure",
-            "char": "Fadela",
-            "photo": "https://image.tmdb.org/t/p/w500/1LSyXZgGoiWEel5XyJoyZ0wBwn.jpg"
-          },
-          {
-            "name": "Nicholas Campbell",
-            "char": "Hank",
-            "photo": "https://image.tmdb.org/t/p/w500/gjagM8gc9taZpvRxtalCLi5ncef.jpg"
-          },
-          {
-            "name": "Michael Zelniker",
-            "char": "Martin",
-            "photo": "https://image.tmdb.org/t/p/w500/7iYCoX0uxAS3ROguA3pXoqiiaNA.jpg"
-          },
-          {
-            "name": "Robert A. Silverman",
-            "char": "Hans",
-            "photo": "https://image.tmdb.org/t/p/w500/adI4xTnDp01vxWnzXo3fcAl6YRS.jpg"
-          },
-          {
-            "name": "Joseph Scoren",
-            "char": "Kiki",
-            "photo": "https://image.tmdb.org/t/p/w500/wQy3PVWzOEn9oiAtaEPlia56lJP.jpg"
-          },
-          {
-            "name": "Peter Boretski",
-            "char": "Creature Voices / Exterminator #2",
-            "photo": null
-          },
-          {
-            "name": "Yuval Daniel",
-            "char": "Hafid",
-            "photo": null
-          },
-          {
-            "name": "John Friesen",
-            "char": "Hauser",
-            "photo": "https://image.tmdb.org/t/p/w500/3MdA9AmdyotX0MYjF7MSN0r8nqA.jpg"
-          },
-          {
-            "name": "Sean McCann",
-            "char": "O'Brien",
-            "photo": "https://image.tmdb.org/t/p/w500/sVT3HB2rIkfgZ87mCiGmYS2OrzF.jpg"
-          },
-          {
-            "name": "Howard Jerome",
-            "char": "A.J. Cohen",
-            "photo": "https://image.tmdb.org/t/p/w500/5q2wyYLuw92zOovk22zIyJi8PQo.jpg"
-          },
-          {
-            "name": "Michael Caruana",
-            "char": "Pawnbroker",
-            "photo": "https://image.tmdb.org/t/p/w500/vKaHsHYqPTL8AFnPHgfRdqphIlk.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "David Cronenberg",
-            "job": "Director"
-          },
-          {
-            "name": "David Cronenberg",
-            "job": "Writer"
-          }
-        ],
-        "budget": 16000000,
-        "revenue": 2641357,
-        "status": "Released",
-        "origLang": "en",
-        "origTitle": "Naked Lunch",
-        "platforms": [],
-        "popularity": 3.2056,
-        "imdbId": "tt0102511",
-        "countries": [
-          "Canada",
-          "United Kingdom",
-          "Japan",
-          "Netherlands"
-        ],
-        "detail": {
-          "duration": 115,
-          "genres": [
-            "犯罪",
-            "劇情"
-          ],
-          "synopsis": "前癮君子比爾，表面上是個生活無趣的滅蟲員，私底下的他會在每天驅蟲工作之餘，孤獨地進行寫作。某天，比爾發現妻子沉迷於注射殺蟲粉，於是請求戒毒醫生協助。他們的生活開始出現異象，平凡的日子逐漸失控……",
-          "poster": "https://image.tmdb.org/t/p/w500/gJRMBxHJV3AQ9zo2gxJfWLqy8Ur.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/mBteXONDhdVyXRNxj54eMNGNqyT.jpg",
-          "voteAverage": "7.0",
-          "trailerKey": "4y7hQK8PG0A",
-          "imdbId": "tt0102511",
-          "countries": [
-            "Canada",
-            "United Kingdom",
-            "Japan",
-            "Netherlands"
-          ],
-          "cast": [
-            {
-              "name": "Peter Weller",
-              "char": "Bill Lee",
-              "photo": "https://image.tmdb.org/t/p/w500/mVRJX38zabRadVPJe0XOTObVzhp.jpg"
-            },
-            {
-              "name": "Judy Davis",
-              "char": "Joan Frost",
-              "photo": "https://image.tmdb.org/t/p/w500/yAwsKkca91QJdsf1suUm637mwUx.jpg"
-            },
-            {
-              "name": "伊恩·霍姆",
-              "char": "Tom Frost",
-              "photo": "https://image.tmdb.org/t/p/w500/cOJDgvgj4nMec6Inzj1H5nugTO5.jpg"
-            },
-            {
-              "name": "Roy Scheider",
-              "char": "Dr. Benway",
-              "photo": "https://image.tmdb.org/t/p/w500/yyZ0DwUz3qAelJIUGVoOktGgMIh.jpg"
-            },
-            {
-              "name": "朱麗安·桑德斯",
-              "char": "Yves Cloquet",
-              "photo": "https://image.tmdb.org/t/p/w500/8TYtEyKZle2B3cUYT7FBM9HJRtZ.jpg"
-            },
-            {
-              "name": "Monique Mercure",
-              "char": "Fadela",
-              "photo": "https://image.tmdb.org/t/p/w500/1LSyXZgGoiWEel5XyJoyZ0wBwn.jpg"
-            },
-            {
-              "name": "Nicholas Campbell",
-              "char": "Hank",
-              "photo": "https://image.tmdb.org/t/p/w500/gjagM8gc9taZpvRxtalCLi5ncef.jpg"
-            },
-            {
-              "name": "Michael Zelniker",
-              "char": "Martin",
-              "photo": "https://image.tmdb.org/t/p/w500/7iYCoX0uxAS3ROguA3pXoqiiaNA.jpg"
-            },
-            {
-              "name": "Robert A. Silverman",
-              "char": "Hans",
-              "photo": "https://image.tmdb.org/t/p/w500/adI4xTnDp01vxWnzXo3fcAl6YRS.jpg"
-            },
-            {
-              "name": "Joseph Scoren",
-              "char": "Kiki",
-              "photo": "https://image.tmdb.org/t/p/w500/wQy3PVWzOEn9oiAtaEPlia56lJP.jpg"
-            },
-            {
-              "name": "Peter Boretski",
-              "char": "Creature Voices / Exterminator #2",
-              "photo": null
-            },
-            {
-              "name": "Yuval Daniel",
-              "char": "Hafid",
-              "photo": null
-            },
-            {
-              "name": "John Friesen",
-              "char": "Hauser",
-              "photo": "https://image.tmdb.org/t/p/w500/3MdA9AmdyotX0MYjF7MSN0r8nqA.jpg"
-            },
-            {
-              "name": "Sean McCann",
-              "char": "O'Brien",
-              "photo": "https://image.tmdb.org/t/p/w500/sVT3HB2rIkfgZ87mCiGmYS2OrzF.jpg"
-            },
-            {
-              "name": "Howard Jerome",
-              "char": "A.J. Cohen",
-              "photo": "https://image.tmdb.org/t/p/w500/5q2wyYLuw92zOovk22zIyJi8PQo.jpg"
-            },
-            {
-              "name": "Michael Caruana",
-              "char": "Pawnbroker",
-              "photo": "https://image.tmdb.org/t/p/w500/vKaHsHYqPTL8AFnPHgfRdqphIlk.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "David Cronenberg",
-              "job": "Director"
-            },
-            {
-              "name": "David Cronenberg",
-              "job": "Writer"
-            }
-          ],
-          "budget": 16000000,
-          "revenue": 2641357,
-          "status": "Released",
-          "origLang": "en",
-          "origTitle": "Naked Lunch",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/2742?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 24016,
-        "titleZh": "遮蔽的天空",
-        "titleEn": "The Sheltering Sky",
-        "releaseDate": "2026-12-20",
-        "releaseYear": "1990",
-        "isRerelease": true,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-20",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/mcaypmWykltQMLjjSuD2vxylZHV.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/27nvfP0Y7cBP2Bd7ewqv90HZltq.jpg",
-        "voteAverage": "6.5",
-        "genre": [
-          "劇情",
-          "冒險"
-        ],
-        "duration": 138,
-        "synopsis": "",
-        "imdb": "6.7",
-        "rt": "44%",
-        "mc": "",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 14981,
-            "lastChanged": "2026-12-18T21:17:48.842783+08:00"
-          },
-          "rt": {
-            "source": "mdblist",
-            "votes": 25,
-            "lastChanged": "2026-12-18T21:17:48.842783+08:00"
-          }
-        },
-        "trailerKey": "wd42P8vasdw",
-        "cast": [
-          {
-            "name": "黛博拉·溫姬",
-            "char": "Kit",
-            "photo": "https://image.tmdb.org/t/p/w500/iHZ2mZHEaNYFhEpnSguk043SKVE.jpg"
-          },
-          {
-            "name": "約翰·馬克維奇",
-            "char": "Port",
-            "photo": "https://image.tmdb.org/t/p/w500/7GoOdGNc4ra1L0F5nJTkmIB37iu.jpg"
-          },
-          {
-            "name": "Campbell Scott",
-            "char": "Tunner",
-            "photo": "https://image.tmdb.org/t/p/w500/1kj769jco2U73xasSEu0TyX9I5w.jpg"
-          },
-          {
-            "name": "Jill Bennett",
-            "char": "Mrs. Lyle",
-            "photo": "https://image.tmdb.org/t/p/w500/tu3VAoft4YFcC6U9qOJhKjAEeww.jpg"
-          },
-          {
-            "name": "提摩西·司伯",
-            "char": "Eric Lyle",
-            "photo": "https://image.tmdb.org/t/p/w500/pcR6t8kpAgGwIUo4UjlP5gyKkNA.jpg"
-          },
-          {
-            "name": "Eric Vu-An",
-            "char": "Belqassim",
-            "photo": "https://image.tmdb.org/t/p/w500/sQEr9F1ujsYpboRx3vBjESxmDGd.jpg"
-          },
-          {
-            "name": "Amina Annabi",
-            "char": "Mahrnia",
-            "photo": "https://image.tmdb.org/t/p/w500/9jc703d5CeB0mBUqpXd1SHh1RIP.jpg"
-          },
-          {
-            "name": "Philippe Morier-Genoud",
-            "char": "Captain Broussard",
-            "photo": "https://image.tmdb.org/t/p/w500/vMGXntjEzXx7n1gyWi11I2urB9k.jpg"
-          },
-          {
-            "name": "Sotigui Kouyaté",
-            "char": "Abdelkader",
-            "photo": "https://image.tmdb.org/t/p/w500/vfS7ToOCyUIgzvtN6e7rO0TZJpB.jpg"
-          },
-          {
-            "name": "Tom Novembre",
-            "char": "French Immigration Officer",
-            "photo": "https://image.tmdb.org/t/p/w500/YHLQQ5Z4PSsj1PoXWb7Jr6xmiO.jpg"
-          },
-          {
-            "name": "Mohamed Ben Smail",
-            "char": "Smail",
-            "photo": null
-          },
-          {
-            "name": "Kamel Cherif",
-            "char": "Ticket Seller",
-            "photo": null
-          },
-          {
-            "name": "Mohammed Afifi",
-            "char": "Mohammed",
-            "photo": null
-          },
-          {
-            "name": "Brahim Oubana",
-            "char": "Young Arab",
-            "photo": null
-          },
-          {
-            "name": "Carolyn De Fonseca",
-            "char": "Miss Ferry",
-            "photo": null
-          },
-          {
-            "name": "Veronica Lazăr",
-            "char": "Nun",
-            "photo": "https://image.tmdb.org/t/p/w500/dnKrX2ICWB4Pe4EsbCpA8O6Nard.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "Bernardo Bertolucci",
-            "job": "Screenplay"
-          },
-          {
-            "name": "Mark Peploe",
-            "job": "Screenplay"
-          },
-          {
-            "name": "Bernardo Bertolucci",
-            "job": "Director"
-          }
-        ],
-        "budget": 25000000,
-        "revenue": 2075084,
-        "status": "Released",
-        "origLang": "en",
-        "origTitle": "The Sheltering Sky",
-        "platforms": [
-          {
-            "name": "Catchplay",
-            "logo": "/bonc3GQiIbZVG9WyNYEYAI9mqFy.png"
-          },
-          {
-            "name": "Apple TV Store",
-            "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-          }
-        ],
-        "popularity": 1.9561,
-        "imdbId": "tt0100594",
-        "countries": [
-          "Italy",
-          "United Kingdom"
-        ],
-        "detail": {
-          "duration": 138,
-          "genres": [
-            "劇情",
-            "冒險"
-          ],
-          "synopsis": "",
-          "poster": "https://image.tmdb.org/t/p/w500/mcaypmWykltQMLjjSuD2vxylZHV.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/27nvfP0Y7cBP2Bd7ewqv90HZltq.jpg",
-          "voteAverage": "6.5",
-          "trailerKey": "wd42P8vasdw",
-          "imdbId": "tt0100594",
-          "countries": [
-            "Italy",
-            "United Kingdom"
-          ],
-          "cast": [
-            {
-              "name": "黛博拉·溫姬",
-              "char": "Kit",
-              "photo": "https://image.tmdb.org/t/p/w500/iHZ2mZHEaNYFhEpnSguk043SKVE.jpg"
-            },
-            {
-              "name": "約翰·馬克維奇",
-              "char": "Port",
-              "photo": "https://image.tmdb.org/t/p/w500/7GoOdGNc4ra1L0F5nJTkmIB37iu.jpg"
-            },
-            {
-              "name": "Campbell Scott",
-              "char": "Tunner",
-              "photo": "https://image.tmdb.org/t/p/w500/1kj769jco2U73xasSEu0TyX9I5w.jpg"
-            },
-            {
-              "name": "Jill Bennett",
-              "char": "Mrs. Lyle",
-              "photo": "https://image.tmdb.org/t/p/w500/tu3VAoft4YFcC6U9qOJhKjAEeww.jpg"
-            },
-            {
-              "name": "提摩西·司伯",
-              "char": "Eric Lyle",
-              "photo": "https://image.tmdb.org/t/p/w500/pcR6t8kpAgGwIUo4UjlP5gyKkNA.jpg"
-            },
-            {
-              "name": "Eric Vu-An",
-              "char": "Belqassim",
-              "photo": "https://image.tmdb.org/t/p/w500/sQEr9F1ujsYpboRx3vBjESxmDGd.jpg"
-            },
-            {
-              "name": "Amina Annabi",
-              "char": "Mahrnia",
-              "photo": "https://image.tmdb.org/t/p/w500/9jc703d5CeB0mBUqpXd1SHh1RIP.jpg"
-            },
-            {
-              "name": "Philippe Morier-Genoud",
-              "char": "Captain Broussard",
-              "photo": "https://image.tmdb.org/t/p/w500/vMGXntjEzXx7n1gyWi11I2urB9k.jpg"
-            },
-            {
-              "name": "Sotigui Kouyaté",
-              "char": "Abdelkader",
-              "photo": "https://image.tmdb.org/t/p/w500/vfS7ToOCyUIgzvtN6e7rO0TZJpB.jpg"
-            },
-            {
-              "name": "Tom Novembre",
-              "char": "French Immigration Officer",
-              "photo": "https://image.tmdb.org/t/p/w500/YHLQQ5Z4PSsj1PoXWb7Jr6xmiO.jpg"
-            },
-            {
-              "name": "Mohamed Ben Smail",
-              "char": "Smail",
-              "photo": null
-            },
-            {
-              "name": "Kamel Cherif",
-              "char": "Ticket Seller",
-              "photo": null
-            },
-            {
-              "name": "Mohammed Afifi",
-              "char": "Mohammed",
-              "photo": null
-            },
-            {
-              "name": "Brahim Oubana",
-              "char": "Young Arab",
-              "photo": null
-            },
-            {
-              "name": "Carolyn De Fonseca",
-              "char": "Miss Ferry",
-              "photo": null
-            },
-            {
-              "name": "Veronica Lazăr",
-              "char": "Nun",
-              "photo": "https://image.tmdb.org/t/p/w500/dnKrX2ICWB4Pe4EsbCpA8O6Nard.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "Bernardo Bertolucci",
-              "job": "Screenplay"
-            },
-            {
-              "name": "Mark Peploe",
-              "job": "Screenplay"
-            },
-            {
-              "name": "Bernardo Bertolucci",
-              "job": "Director"
-            }
-          ],
-          "budget": 25000000,
-          "revenue": 2075084,
-          "status": "Released",
-          "origLang": "en",
-          "origTitle": "The Sheltering Sky",
-          "platforms": [
-            {
-              "name": "Catchplay",
-              "logo": "/bonc3GQiIbZVG9WyNYEYAI9mqFy.png"
-            },
-            {
-              "name": "Apple TV Store",
-              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
-            }
-          ]
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/24016?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
       {
         "id": 1242372,
         "titleZh": "從二十一世紀安全撤離",
@@ -19051,7 +19051,7 @@
           }
         ],
         "budget": 225000000,
-        "revenue": 2540639362,
+        "revenue": 2533083000,
         "status": "Released",
         "origLang": "en",
         "origTitle": "Spider-Man: Brand New Day",
@@ -19187,7 +19187,7 @@
             }
           ],
           "budget": 225000000,
-          "revenue": 2540639362,
+          "revenue": 2533083000,
           "status": "Released",
           "origLang": "en",
           "origTitle": "Spider-Man: Brand New Day",
@@ -19694,7 +19694,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/kfX6p3wOg7P9bXQvPiiCATvlfwI.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-        "voteAverage": "7.4",
+        "voteAverage": "7.3",
         "genre": [
           "動作",
           "冒險",
@@ -19836,7 +19836,7 @@
           "synopsis": "羅摩王子為拯救遭魔王羅波那擄走的妻子悉多，踏上一場橫跨命運、愛與正邪的史詩征途。",
           "poster": "https://image.tmdb.org/t/p/w500/kfX6p3wOg7P9bXQvPiiCATvlfwI.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-          "voteAverage": "7.4",
+          "voteAverage": "7.3",
           "trailerKey": "ji350yBUNLU",
           "imdbId": "tt27988879",
           "countries": [
@@ -22283,7 +22283,7 @@
           }
         ],
         "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/UtCWUse8Q6df4BBMtuhfw1hus2.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
         "voteAverage": "7.3",
@@ -22428,7 +22428,7 @@
             "劇情"
           ],
           "synopsis": "羅馬尼亞一家七口搬來挪威，恪守基督教保守教義的他們深信這裡能過上更好的生活。一日，老師注意到大女兒身上的瘀青，旋即通報兒保機構，警方很快找上門，孩子們全數被帶走安置。錯愕的父母誠實配合調查，對日常管教的陳述卻成為「呈堂證供」。當虔誠信仰被置於強調開放、包容與兒童自主的主流社會中放大檢視，一場爭回孩子的攻防，也逐漸演變為保守宗教信念與世俗進步價值的正面交鋒。",
-          "poster": "https://image.tmdb.org/t/p/w500/wPehV9BD0hnhoXSTyV7uslaqUEu.jpg",
+          "poster": "https://image.tmdb.org/t/p/w500/UtCWUse8Q6df4BBMtuhfw1hus2.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
           "voteAverage": "7.3",
           "trailerKey": null,
@@ -24103,7 +24103,7 @@
         "crew": [
           {
             "name": "王逸鈴",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "Leong Siew-hong",
@@ -24111,7 +24111,7 @@
           },
           {
             "name": "王逸鈴",
-            "job": "Writer"
+            "job": "Director"
           }
         ],
         "budget": 0,
@@ -24167,7 +24167,7 @@
           "crew": [
             {
               "name": "王逸鈴",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "Leong Siew-hong",
@@ -24175,7 +24175,7 @@
             },
             {
               "name": "王逸鈴",
-              "job": "Writer"
+              "job": "Director"
             }
           ],
           "budget": 0,
@@ -27484,7 +27484,7 @@
           {
             "name": "安德魯·史考特",
             "char": "Ian Charleson",
-            "photo": "https://image.tmdb.org/t/p/w500/4F8XpjyQCvtuu21WFm5d8RF5Rl.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/akbGBP3RI4siNLPr8Pa6YcD2NJt.jpg"
           },
           {
             "name": "奧莉薇雅柯爾曼",
@@ -27605,7 +27605,7 @@
             {
               "name": "安德魯·史考特",
               "char": "Ian Charleson",
-              "photo": "https://image.tmdb.org/t/p/w500/4F8XpjyQCvtuu21WFm5d8RF5Rl.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/akbGBP3RI4siNLPr8Pa6YcD2NJt.jpg"
             },
             {
               "name": "奧莉薇雅柯爾曼",
