@@ -1,12 +1,271 @@
 {
-  "generated_at": "2026-12-20T20:48:56.374079+08:00",
+  "generated_at": "2026-12-21T03:35:03.959706+08:00",
   "source": "api.themoviedb.org",
   "summary": {
-    "now_count": 68,
-    "soon_count": 76
+    "now_count": 69,
+    "soon_count": 75
   },
   "movies": {
     "now": [
+      {
+        "id": 1242372,
+        "titleZh": "從二十一世紀安全撤離",
+        "titleEn": "从21世纪安全撤离",
+        "releaseDate": "2026-12-21",
+        "releaseYear": "2024",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-21",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/sSbFBO81M97U4wNcrdddKc3tBQS.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/d7seFwkDmc6xQxMzu1vG2ZSOJGK.jpg",
+        "voteAverage": "6.8",
+        "genre": [
+          "科幻",
+          "喜劇",
+          "動作"
+        ],
+        "duration": 98,
+        "synopsis": "三名18歲的少年王炸、誠勇和泡泡,正在享受他們青春的校園生活,卻意外掉進一座色彩繽紛的湖裡。當他們爬出湖面後,發現自己竟然只要打個噴嚏，就能將意識穿越到 20 年後長大的自己裡！然而，未來的世界卻與他們想像的截然不同。一名犯罪組織的首領企圖征服世界。20 年後成為記者的王炸與同事劉連枝想揭發這起陰謀，卻意外發現長大的誠勇竟然也是犯罪組織的一員；與此同時，誠勇更震驚地發現，自己的女朋友如今已經和泡泡在一起。三人將如何阻止邪惡勢力？",
+        "imdb": "6.4",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 1784,
+            "lastChanged": "2026-12-19T15:45:38.316319+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "張若昀",
+            "char": "Wang Zha",
+            "photo": "https://image.tmdb.org/t/p/w500/dnNTcRc58ikoJ0JihisgXYTwr75.jpg"
+          },
+          {
+            "name": "鍾楚曦",
+            "char": "Liu Lianzhi",
+            "photo": "https://image.tmdb.org/t/p/w500/kdu1YCIasTJT4AiWUNu7SnJvk7q.jpg"
+          },
+          {
+            "name": "宋洋",
+            "char": "Wang Chengyong",
+            "photo": "https://image.tmdb.org/t/p/w500/eVSUyv9a2ZiPUTrCV88aqADNmT0.jpg"
+          },
+          {
+            "name": "吴晓亮",
+            "char": "Han Guang",
+            "photo": "https://image.tmdb.org/t/p/w500/5p8OrMUsXN8d9svs2EJMSm5Mweb.jpg"
+          },
+          {
+            "name": "朱顏曼滋",
+            "char": "Yang Yi",
+            "photo": "https://image.tmdb.org/t/p/w500/dObU6l2DnIB9ZToSP2r08CDsQEq.jpg"
+          },
+          {
+            "name": "李晨浩",
+            "char": "Bubble / Paopao",
+            "photo": "https://image.tmdb.org/t/p/w500/mppExpFo272vUpw2OlbCWuKaPCu.jpg"
+          },
+          {
+            "name": "溫嵥嶸",
+            "char": "San",
+            "photo": "https://image.tmdb.org/t/p/w500/sh95UU2HLa4LlWu9zSikXFmEUrs.jpg"
+          },
+          {
+            "name": "石涼",
+            "char": "Wang Chengyong's Father",
+            "photo": "https://image.tmdb.org/t/p/w500/5ovYsFxAV4Uw5lw2Bx4KJo2DdDZ.jpg"
+          },
+          {
+            "name": "Yichen Chen",
+            "char": "Young Wang Zha",
+            "photo": "https://image.tmdb.org/t/p/w500/noYQ9uze354JwvtWXDmLrV3F2wA.jpg"
+          },
+          {
+            "name": "李卓釗",
+            "char": "Young Wang Chengyong",
+            "photo": "https://image.tmdb.org/t/p/w500/jOBzktvMtRJliLjTPWXFPXhmIKy.jpg"
+          },
+          {
+            "name": "Qixuan Kang",
+            "char": "Young Bubble / Paopao",
+            "photo": null
+          },
+          {
+            "name": "Ma Fanding",
+            "char": "Yang Yi",
+            "photo": "https://image.tmdb.org/t/p/w500/d7OtbHDZvnkSe3E9857fq7TC2v8.jpg"
+          },
+          {
+            "name": "Liu Yongqi",
+            "char": "Zhao Changjang",
+            "photo": null
+          },
+          {
+            "name": "Mukhtar Tleugazyuly",
+            "char": "Elder Uncle",
+            "photo": null
+          },
+          {
+            "name": "Li Wenzhong",
+            "char": "Patient",
+            "photo": null
+          },
+          {
+            "name": "Suli Zhang",
+            "char": "Mrs. Busy",
+            "photo": null
+          }
+        ],
+        "crew": [
+          {
+            "name": "Li Yang",
+            "job": "Director"
+          },
+          {
+            "name": "Li Yang",
+            "job": "Writer"
+          }
+        ],
+        "budget": 2000000,
+        "revenue": 15848000,
+        "status": "Released",
+        "origLang": "zh",
+        "origTitle": "从21世纪安全撤离",
+        "platforms": [],
+        "popularity": 2.0235,
+        "imdbId": "tt7171442",
+        "countries": [
+          "China"
+        ],
+        "detail": {
+          "duration": 98,
+          "genres": [
+            "科幻",
+            "喜劇",
+            "動作"
+          ],
+          "synopsis": "三名18歲的少年王炸、誠勇和泡泡,正在享受他們青春的校園生活,卻意外掉進一座色彩繽紛的湖裡。當他們爬出湖面後,發現自己竟然只要打個噴嚏，就能將意識穿越到 20 年後長大的自己裡！然而，未來的世界卻與他們想像的截然不同。一名犯罪組織的首領企圖征服世界。20 年後成為記者的王炸與同事劉連枝想揭發這起陰謀，卻意外發現長大的誠勇竟然也是犯罪組織的一員；與此同時，誠勇更震驚地發現，自己的女朋友如今已經和泡泡在一起。三人將如何阻止邪惡勢力？",
+          "poster": "https://image.tmdb.org/t/p/w500/sSbFBO81M97U4wNcrdddKc3tBQS.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/d7seFwkDmc6xQxMzu1vG2ZSOJGK.jpg",
+          "voteAverage": "6.8",
+          "trailerKey": null,
+          "imdbId": "tt7171442",
+          "countries": [
+            "China"
+          ],
+          "cast": [
+            {
+              "name": "張若昀",
+              "char": "Wang Zha",
+              "photo": "https://image.tmdb.org/t/p/w500/dnNTcRc58ikoJ0JihisgXYTwr75.jpg"
+            },
+            {
+              "name": "鍾楚曦",
+              "char": "Liu Lianzhi",
+              "photo": "https://image.tmdb.org/t/p/w500/kdu1YCIasTJT4AiWUNu7SnJvk7q.jpg"
+            },
+            {
+              "name": "宋洋",
+              "char": "Wang Chengyong",
+              "photo": "https://image.tmdb.org/t/p/w500/eVSUyv9a2ZiPUTrCV88aqADNmT0.jpg"
+            },
+            {
+              "name": "吴晓亮",
+              "char": "Han Guang",
+              "photo": "https://image.tmdb.org/t/p/w500/5p8OrMUsXN8d9svs2EJMSm5Mweb.jpg"
+            },
+            {
+              "name": "朱顏曼滋",
+              "char": "Yang Yi",
+              "photo": "https://image.tmdb.org/t/p/w500/dObU6l2DnIB9ZToSP2r08CDsQEq.jpg"
+            },
+            {
+              "name": "李晨浩",
+              "char": "Bubble / Paopao",
+              "photo": "https://image.tmdb.org/t/p/w500/mppExpFo272vUpw2OlbCWuKaPCu.jpg"
+            },
+            {
+              "name": "溫嵥嶸",
+              "char": "San",
+              "photo": "https://image.tmdb.org/t/p/w500/sh95UU2HLa4LlWu9zSikXFmEUrs.jpg"
+            },
+            {
+              "name": "石涼",
+              "char": "Wang Chengyong's Father",
+              "photo": "https://image.tmdb.org/t/p/w500/5ovYsFxAV4Uw5lw2Bx4KJo2DdDZ.jpg"
+            },
+            {
+              "name": "Yichen Chen",
+              "char": "Young Wang Zha",
+              "photo": "https://image.tmdb.org/t/p/w500/noYQ9uze354JwvtWXDmLrV3F2wA.jpg"
+            },
+            {
+              "name": "李卓釗",
+              "char": "Young Wang Chengyong",
+              "photo": "https://image.tmdb.org/t/p/w500/jOBzktvMtRJliLjTPWXFPXhmIKy.jpg"
+            },
+            {
+              "name": "Qixuan Kang",
+              "char": "Young Bubble / Paopao",
+              "photo": null
+            },
+            {
+              "name": "Ma Fanding",
+              "char": "Yang Yi",
+              "photo": "https://image.tmdb.org/t/p/w500/d7OtbHDZvnkSe3E9857fq7TC2v8.jpg"
+            },
+            {
+              "name": "Liu Yongqi",
+              "char": "Zhao Changjang",
+              "photo": null
+            },
+            {
+              "name": "Mukhtar Tleugazyuly",
+              "char": "Elder Uncle",
+              "photo": null
+            },
+            {
+              "name": "Li Wenzhong",
+              "char": "Patient",
+              "photo": null
+            },
+            {
+              "name": "Suli Zhang",
+              "char": "Mrs. Busy",
+              "photo": null
+            }
+          ],
+          "crew": [
+            {
+              "name": "Li Yang",
+              "job": "Director"
+            },
+            {
+              "name": "Li Yang",
+              "job": "Writer"
+            }
+          ],
+          "budget": 2000000,
+          "revenue": 15848000,
+          "status": "Released",
+          "origLang": "zh",
+          "origTitle": "从21世纪安全撤离",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1242372?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
       {
         "id": 2742,
         "titleZh": "裸體午餐",
@@ -154,9 +413,7 @@
         "imdbId": "tt0102511",
         "countries": [
           "Canada",
-          "United Kingdom",
-          "Japan",
-          "Netherlands"
+          "United Kingdom"
         ],
         "detail": {
           "duration": 115,
@@ -172,9 +429,7 @@
           "imdbId": "tt0102511",
           "countries": [
             "Canada",
-            "United Kingdom",
-            "Japan",
-            "Netherlands"
+            "United Kingdom"
           ],
           "cast": [
             {
@@ -405,7 +660,7 @@
         "crew": [
           {
             "name": "Bernardo Bertolucci",
-            "job": "Director"
+            "job": "Screenplay"
           },
           {
             "name": "Mark Peploe",
@@ -413,7 +668,7 @@
           },
           {
             "name": "Bernardo Bertolucci",
-            "job": "Screenplay"
+            "job": "Director"
           }
         ],
         "budget": 25000000,
@@ -538,7 +793,7 @@
           "crew": [
             {
               "name": "Bernardo Bertolucci",
-              "job": "Director"
+              "job": "Screenplay"
             },
             {
               "name": "Mark Peploe",
@@ -546,7 +801,7 @@
             },
             {
               "name": "Bernardo Bertolucci",
-              "job": "Screenplay"
+              "job": "Director"
             }
           ],
           "budget": 25000000,
@@ -2188,7 +2443,7 @@
         "voteAverage": "7.4",
         "genre": [
           "科幻",
-          "冒險"
+          "劇情"
         ],
         "duration": 150,
         "synopsis": "故事背景發生在保羅亞崔迪奪取帝國統治權的近二十年之後。如今已成為冷酷皇帝的保羅，在昔日盟友重現、可怕的新威脅接踵而至，而背叛的陰影更潛伏在每個角落之際，保羅必須面對他極權統治所帶來的後果。帝國崩塌的幻象與不幸身亡的愛人重現的交織景象不斷地困擾著保羅，將他捲入一場縝密又宏大的陰謀之中，而荃妮正是這重重謎團中的核心人物。隨著叛亂暗流湧動、強敵步步緊逼，保羅必須面對終極權力的真正代價，以及他摯愛之人的命運。",
@@ -2203,7 +2458,7 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 274,
+            "votes": 308,
             "lastChanged": "2026-12-18T21:17:48.842783+08:00"
           },
           "mc": {
@@ -2222,7 +2477,7 @@
           {
             "name": "千黛亞",
             "char": "Chani",
-            "photo": "https://image.tmdb.org/t/p/w500/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
           },
           {
             "name": "傑森·摩莫亞",
@@ -2325,7 +2580,7 @@
           "duration": 150,
           "genres": [
             "科幻",
-            "冒險"
+            "劇情"
           ],
           "synopsis": "故事背景發生在保羅亞崔迪奪取帝國統治權的近二十年之後。如今已成為冷酷皇帝的保羅，在昔日盟友重現、可怕的新威脅接踵而至，而背叛的陰影更潛伏在每個角落之際，保羅必須面對他極權統治所帶來的後果。帝國崩塌的幻象與不幸身亡的愛人重現的交織景象不斷地困擾著保羅，將他捲入一場縝密又宏大的陰謀之中，而荃妮正是這重重謎團中的核心人物。隨著叛亂暗流湧動、強敵步步緊逼，保羅必須面對終極權力的真正代價，以及他摯愛之人的命運。",
           "poster": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg",
@@ -2346,7 +2601,7 @@
             {
               "name": "千黛亞",
               "char": "Chani",
-              "photo": "https://image.tmdb.org/t/p/w500/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg"
             },
             {
               "name": "傑森·摩莫亞",
@@ -5039,7 +5294,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/Y1wom3j2NMVufXNWsgpfN0kvpi.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
-        "voteAverage": "7.3",
+        "voteAverage": "7.1",
         "genre": [
           "動畫",
           "奇幻",
@@ -5190,7 +5445,7 @@
           "synopsis": "延續蘇斯博士奇妙又異想天開的傳統，兒童名著《戴帽子的貓》首次以動畫長片的形式躍上大銀幕，這是一場史詩般的瘋狂冒險旅程，充滿創意點子、惡作劇與奇幻魔法。戴帽子的貓接下了迄今最艱鉅的任務：為蓋比和賽巴斯汀這對姊弟加油打氣。對這位闖禍精來說，這可能是他證明自己的最後機會……否則他就會失去他的魔法帽！",
           "poster": "https://image.tmdb.org/t/p/w500/Y1wom3j2NMVufXNWsgpfN0kvpi.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
-          "voteAverage": "7.3",
+          "voteAverage": "7.1",
           "trailerKey": "L8j4Xmx7Nvs",
           "imdbId": "tt2321555",
           "countries": [
@@ -5378,11 +5633,11 @@
             "job": "Writer"
           },
           {
-            "name": "Matt Mitchell",
-            "job": "Writer"
+            "name": "Martin Owen",
+            "job": "Director"
           },
           {
-            "name": "Martin Owen",
+            "name": "伊卓瑞斯·艾巴",
             "job": "Director"
           }
         ],
@@ -5447,11 +5702,11 @@
               "job": "Writer"
             },
             {
-              "name": "Matt Mitchell",
-              "job": "Writer"
+              "name": "Martin Owen",
+              "job": "Director"
             },
             {
-              "name": "Martin Owen",
+              "name": "伊卓瑞斯·艾巴",
               "job": "Director"
             }
           ],
@@ -5748,7 +6003,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/vlpt6qLyBHNBKxiGYTE3RiPxNmo.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/19zqLF8PKpVuhCs1CZmvzLfyZqQ.jpg",
-        "voteAverage": "4.8",
+        "voteAverage": "5.4",
         "genre": [
           "動作",
           "驚悚",
@@ -5829,7 +6084,7 @@
           "synopsis": "一群遭受遺棄的孩子，被培養成冷酷無情的殺手，組成名為「悲傷熱帶」的殺手組織。成員們自幼接受殘酷訓練，而將他們一手養大、掌控整個組織的領袖「師父」（金明民飾演），更是所有人敬畏的存在。然而，師父竟在某天遭人殺害，徹底打破組織長年以來維持的秩序。失去了唯一的掌權者，原本情同手足的成員，也瞬間陷入猜忌與對立。另一方面，覬覦師父地位已久的合作勢力也開始蠢蠢欲動，所有人都想趁組織群龍無首之際，搶下至高無上的權力。究竟誰才能成為下一位掌權者？誰又能在這場沒有退路的生存之戰中全身而退？一場血染「悲傷熱帶」的殺戮風暴，正準備揭開序幕！",
           "poster": "https://image.tmdb.org/t/p/w500/vlpt6qLyBHNBKxiGYTE3RiPxNmo.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/19zqLF8PKpVuhCs1CZmvzLfyZqQ.jpg",
-          "voteAverage": "4.8",
+          "voteAverage": "5.4",
           "trailerKey": "8AhOSZcpo9o",
           "imdbId": "tt33317763",
           "countries": [
@@ -7367,11 +7622,11 @@
         "crew": [
           {
             "name": "満仲勧",
-            "job": "Screenplay"
+            "job": "Director"
           },
           {
             "name": "満仲勧",
-            "job": "Director"
+            "job": "Screenplay"
           }
         ],
         "budget": 5000000,
@@ -7498,11 +7753,11 @@
           "crew": [
             {
               "name": "満仲勧",
-              "job": "Screenplay"
+              "job": "Director"
             },
             {
               "name": "満仲勧",
-              "job": "Director"
+              "job": "Screenplay"
             }
           ],
           "budget": 5000000,
@@ -10013,7 +10268,7 @@
         "twReleaseDateVerified": true,
         "poster": "https://image.tmdb.org/t/p/w500/3GL5W81tNOv3hhYHhvqRLgaymrr.jpg",
         "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
         "voteAverage": "7.1",
         "genre": [
           "犯罪",
@@ -10033,7 +10288,7 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 191,
+            "votes": 192,
             "lastChanged": "2026-12-06T08:31:47.625811+08:00"
           },
           "mc": {
@@ -10161,7 +10416,7 @@
           ],
           "synopsis": "一對兄弟捲入一樁看似千載難逢的致富計畫，卻發現一切遠非想像中美好。當兩人試圖在危機四伏的俄羅斯黑幫世界中尋求出路，原本緊密的家族情誼也逐漸瓦解，最終引發足以改變彼此一生的嚴重後果……",
           "poster": "https://image.tmdb.org/t/p/w500/3GL5W81tNOv3hhYHhvqRLgaymrr.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
           "voteAverage": "7.1",
           "trailerKey": null,
           "imdbId": "tt34385689",
@@ -10523,7 +10778,7 @@
           {
             "name": "Milo Quifes",
             "char": "Carlos",
-            "photo": "https://image.tmdb.org/t/p/w500/vniYP6wozDkntBQImES2kJrBSOW.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/cdRaJG0WZklQSPmTMkUnKMkJGqj.jpg"
           },
           {
             "name": "Lola Dueñas",
@@ -10647,7 +10902,7 @@
             {
               "name": "Milo Quifes",
               "char": "Carlos",
-              "photo": "https://image.tmdb.org/t/p/w500/vniYP6wozDkntBQImES2kJrBSOW.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/cdRaJG0WZklQSPmTMkUnKMkJGqj.jpg"
             },
             {
               "name": "Lola Dueñas",
@@ -11963,8 +12218,8 @@
         ],
         "crew": [
           {
-            "name": "Philip Delaquis",
-            "job": "Writer"
+            "name": "Barbara Miller",
+            "job": "Director"
           },
           {
             "name": "Barbara Miller",
@@ -12011,8 +12266,8 @@
           ],
           "crew": [
             {
-              "name": "Philip Delaquis",
-              "job": "Writer"
+              "name": "Barbara Miller",
+              "job": "Director"
             },
             {
               "name": "Barbara Miller",
@@ -12267,7 +12522,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/9tKmCvDkuutJvUfbzYY5vl2n7DC.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/lv9A4JuBWQWTAWc1Pdd3O1PMlWh.jpg",
-        "voteAverage": "7.0",
+        "voteAverage": "6.2",
         "genre": [
           "恐怖",
           "喜劇"
@@ -12336,7 +12591,7 @@
           "synopsis": "冷冽白光籠罩陳列整齊的商品，店員在上班前齊聲精神喊話，如同冷藏櫃裡的真空包雞肉，依照口味一字排開，卻毫無生氣。不管是熱情的餐館老闆還是找麻煩的奧客，副店長酒井永遠板著一張臉漠然應對；反正只要遵循店內的規矩，飯碗就能穩穩地捧著。然而，隨著新員工加入，店內開始怪事頻傳，單調乏味的世界逐漸瓦解，讓酒井不禁開始動搖。這是他想要的生活嗎？",
           "poster": "https://image.tmdb.org/t/p/w500/9tKmCvDkuutJvUfbzYY5vl2n7DC.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/lv9A4JuBWQWTAWc1Pdd3O1PMlWh.jpg",
-          "voteAverage": "7.0",
+          "voteAverage": "6.2",
           "trailerKey": "FtdUtvoBK4o",
           "imdbId": "tt39382917",
           "countries": [
@@ -12695,11 +12950,11 @@
             "job": "Director"
           },
           {
-            "name": "述平",
+            "name": "姜文",
             "job": "Screenplay"
           },
           {
-            "name": "姜文",
+            "name": "Li Bukong",
             "job": "Screenplay"
           }
         ],
@@ -12832,11 +13087,11 @@
               "job": "Director"
             },
             {
-              "name": "述平",
+              "name": "姜文",
               "job": "Screenplay"
             },
             {
-              "name": "姜文",
+              "name": "Li Bukong",
               "job": "Screenplay"
             }
           ],
@@ -13637,11 +13892,11 @@
         ],
         "crew": [
           {
-            "name": "Marco Nguyen",
+            "name": "Nicolas Athané",
             "job": "Director"
           },
           {
-            "name": "Nicolas Athané",
+            "name": "Marco Nguyen",
             "job": "Director"
           },
           {
@@ -13746,11 +14001,11 @@
           ],
           "crew": [
             {
-              "name": "Marco Nguyen",
+              "name": "Nicolas Athané",
               "job": "Director"
             },
             {
-              "name": "Nicolas Athané",
+              "name": "Marco Nguyen",
               "job": "Director"
             },
             {
@@ -15061,265 +15316,6 @@
     ],
     "soon": [
       {
-        "id": 1242372,
-        "titleZh": "從二十一世紀安全撤離",
-        "titleEn": "从21世纪安全撤离",
-        "releaseDate": "2026-12-21",
-        "releaseYear": "2024",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-21",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/sSbFBO81M97U4wNcrdddKc3tBQS.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/d7seFwkDmc6xQxMzu1vG2ZSOJGK.jpg",
-        "voteAverage": "6.8",
-        "genre": [
-          "科幻",
-          "喜劇",
-          "動作"
-        ],
-        "duration": 98,
-        "synopsis": "三名18歲的少年王炸、誠勇和泡泡,正在享受他們青春的校園生活,卻意外掉進一座色彩繽紛的湖裡。當他們爬出湖面後,發現自己竟然只要打個噴嚏，就能將意識穿越到 20 年後長大的自己裡！然而，未來的世界卻與他們想像的截然不同。一名犯罪組織的首領企圖征服世界。20 年後成為記者的王炸與同事劉連枝想揭發這起陰謀，卻意外發現長大的誠勇竟然也是犯罪組織的一員；與此同時，誠勇更震驚地發現，自己的女朋友如今已經和泡泡在一起。三人將如何阻止邪惡勢力？",
-        "imdb": "6.4",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 1784,
-            "lastChanged": "2026-12-19T15:45:38.316319+08:00"
-          }
-        },
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "張若昀",
-            "char": "Wang Zha",
-            "photo": "https://image.tmdb.org/t/p/w500/dnNTcRc58ikoJ0JihisgXYTwr75.jpg"
-          },
-          {
-            "name": "鍾楚曦",
-            "char": "Liu Lianzhi",
-            "photo": "https://image.tmdb.org/t/p/w500/kdu1YCIasTJT4AiWUNu7SnJvk7q.jpg"
-          },
-          {
-            "name": "宋洋",
-            "char": "Wang Chengyong",
-            "photo": "https://image.tmdb.org/t/p/w500/eVSUyv9a2ZiPUTrCV88aqADNmT0.jpg"
-          },
-          {
-            "name": "吴晓亮",
-            "char": "Han Guang",
-            "photo": "https://image.tmdb.org/t/p/w500/5p8OrMUsXN8d9svs2EJMSm5Mweb.jpg"
-          },
-          {
-            "name": "朱顏曼滋",
-            "char": "Yang Yi",
-            "photo": "https://image.tmdb.org/t/p/w500/dObU6l2DnIB9ZToSP2r08CDsQEq.jpg"
-          },
-          {
-            "name": "李晨浩",
-            "char": "Bubble / Paopao",
-            "photo": "https://image.tmdb.org/t/p/w500/mppExpFo272vUpw2OlbCWuKaPCu.jpg"
-          },
-          {
-            "name": "溫嵥嶸",
-            "char": "San",
-            "photo": "https://image.tmdb.org/t/p/w500/sh95UU2HLa4LlWu9zSikXFmEUrs.jpg"
-          },
-          {
-            "name": "石涼",
-            "char": "Wang Chengyong's Father",
-            "photo": "https://image.tmdb.org/t/p/w500/5ovYsFxAV4Uw5lw2Bx4KJo2DdDZ.jpg"
-          },
-          {
-            "name": "Yichen Chen",
-            "char": "Young Wang Zha",
-            "photo": "https://image.tmdb.org/t/p/w500/noYQ9uze354JwvtWXDmLrV3F2wA.jpg"
-          },
-          {
-            "name": "李卓釗",
-            "char": "Young Wang Chengyong",
-            "photo": "https://image.tmdb.org/t/p/w500/jOBzktvMtRJliLjTPWXFPXhmIKy.jpg"
-          },
-          {
-            "name": "Qixuan Kang",
-            "char": "Young Bubble / Paopao",
-            "photo": null
-          },
-          {
-            "name": "Ma Fanding",
-            "char": "Yang Yi",
-            "photo": "https://image.tmdb.org/t/p/w500/d7OtbHDZvnkSe3E9857fq7TC2v8.jpg"
-          },
-          {
-            "name": "Liu Yongqi",
-            "char": "Zhao Changjang",
-            "photo": null
-          },
-          {
-            "name": "Mukhtar Tleugazyuly",
-            "char": "Elder Uncle",
-            "photo": null
-          },
-          {
-            "name": "Li Wenzhong",
-            "char": "Patient",
-            "photo": null
-          },
-          {
-            "name": "Suli Zhang",
-            "char": "Mrs. Busy",
-            "photo": null
-          }
-        ],
-        "crew": [
-          {
-            "name": "Li Yang",
-            "job": "Director"
-          },
-          {
-            "name": "Li Yang",
-            "job": "Writer"
-          }
-        ],
-        "budget": 2000000,
-        "revenue": 15848000,
-        "status": "Released",
-        "origLang": "zh",
-        "origTitle": "从21世纪安全撤离",
-        "platforms": [],
-        "popularity": 2.0235,
-        "imdbId": "tt7171442",
-        "countries": [
-          "China"
-        ],
-        "detail": {
-          "duration": 98,
-          "genres": [
-            "科幻",
-            "喜劇",
-            "動作"
-          ],
-          "synopsis": "三名18歲的少年王炸、誠勇和泡泡,正在享受他們青春的校園生活,卻意外掉進一座色彩繽紛的湖裡。當他們爬出湖面後,發現自己竟然只要打個噴嚏，就能將意識穿越到 20 年後長大的自己裡！然而，未來的世界卻與他們想像的截然不同。一名犯罪組織的首領企圖征服世界。20 年後成為記者的王炸與同事劉連枝想揭發這起陰謀，卻意外發現長大的誠勇竟然也是犯罪組織的一員；與此同時，誠勇更震驚地發現，自己的女朋友如今已經和泡泡在一起。三人將如何阻止邪惡勢力？",
-          "poster": "https://image.tmdb.org/t/p/w500/sSbFBO81M97U4wNcrdddKc3tBQS.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/d7seFwkDmc6xQxMzu1vG2ZSOJGK.jpg",
-          "voteAverage": "6.8",
-          "trailerKey": null,
-          "imdbId": "tt7171442",
-          "countries": [
-            "China"
-          ],
-          "cast": [
-            {
-              "name": "張若昀",
-              "char": "Wang Zha",
-              "photo": "https://image.tmdb.org/t/p/w500/dnNTcRc58ikoJ0JihisgXYTwr75.jpg"
-            },
-            {
-              "name": "鍾楚曦",
-              "char": "Liu Lianzhi",
-              "photo": "https://image.tmdb.org/t/p/w500/kdu1YCIasTJT4AiWUNu7SnJvk7q.jpg"
-            },
-            {
-              "name": "宋洋",
-              "char": "Wang Chengyong",
-              "photo": "https://image.tmdb.org/t/p/w500/eVSUyv9a2ZiPUTrCV88aqADNmT0.jpg"
-            },
-            {
-              "name": "吴晓亮",
-              "char": "Han Guang",
-              "photo": "https://image.tmdb.org/t/p/w500/5p8OrMUsXN8d9svs2EJMSm5Mweb.jpg"
-            },
-            {
-              "name": "朱顏曼滋",
-              "char": "Yang Yi",
-              "photo": "https://image.tmdb.org/t/p/w500/dObU6l2DnIB9ZToSP2r08CDsQEq.jpg"
-            },
-            {
-              "name": "李晨浩",
-              "char": "Bubble / Paopao",
-              "photo": "https://image.tmdb.org/t/p/w500/mppExpFo272vUpw2OlbCWuKaPCu.jpg"
-            },
-            {
-              "name": "溫嵥嶸",
-              "char": "San",
-              "photo": "https://image.tmdb.org/t/p/w500/sh95UU2HLa4LlWu9zSikXFmEUrs.jpg"
-            },
-            {
-              "name": "石涼",
-              "char": "Wang Chengyong's Father",
-              "photo": "https://image.tmdb.org/t/p/w500/5ovYsFxAV4Uw5lw2Bx4KJo2DdDZ.jpg"
-            },
-            {
-              "name": "Yichen Chen",
-              "char": "Young Wang Zha",
-              "photo": "https://image.tmdb.org/t/p/w500/noYQ9uze354JwvtWXDmLrV3F2wA.jpg"
-            },
-            {
-              "name": "李卓釗",
-              "char": "Young Wang Chengyong",
-              "photo": "https://image.tmdb.org/t/p/w500/jOBzktvMtRJliLjTPWXFPXhmIKy.jpg"
-            },
-            {
-              "name": "Qixuan Kang",
-              "char": "Young Bubble / Paopao",
-              "photo": null
-            },
-            {
-              "name": "Ma Fanding",
-              "char": "Yang Yi",
-              "photo": "https://image.tmdb.org/t/p/w500/d7OtbHDZvnkSe3E9857fq7TC2v8.jpg"
-            },
-            {
-              "name": "Liu Yongqi",
-              "char": "Zhao Changjang",
-              "photo": null
-            },
-            {
-              "name": "Mukhtar Tleugazyuly",
-              "char": "Elder Uncle",
-              "photo": null
-            },
-            {
-              "name": "Li Wenzhong",
-              "char": "Patient",
-              "photo": null
-            },
-            {
-              "name": "Suli Zhang",
-              "char": "Mrs. Busy",
-              "photo": null
-            }
-          ],
-          "crew": [
-            {
-              "name": "Li Yang",
-              "job": "Director"
-            },
-            {
-              "name": "Li Yang",
-              "job": "Writer"
-            }
-          ],
-          "budget": 2000000,
-          "revenue": 15848000,
-          "status": "Released",
-          "origLang": "zh",
-          "origTitle": "从21世纪安全撤离",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1242372?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
         "id": 72592,
         "titleZh": "蜂蜜幸運草",
         "titleEn": "ハチミツとクローバー",
@@ -15899,11 +15895,11 @@
         "crew": [
           {
             "name": "Alberto Vázquez",
-            "job": "Writer"
+            "job": "Director"
           },
           {
             "name": "Alberto Vázquez",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "F. Xavier Manuel",
@@ -16022,11 +16018,11 @@
           "crew": [
             {
               "name": "Alberto Vázquez",
-              "job": "Writer"
+              "job": "Director"
             },
             {
               "name": "Alberto Vázquez",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "F. Xavier Manuel",
@@ -18973,7 +18969,7 @@
           {
             "name": "千黛亞",
             "char": "MJ",
-            "photo": "https://image.tmdb.org/t/p/w500/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
           },
           {
             "name": "雅各布·貝塔隆",
@@ -19109,7 +19105,7 @@
             {
               "name": "千黛亞",
               "char": "MJ",
-              "photo": "https://image.tmdb.org/t/p/w500/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg"
             },
             {
               "name": "雅各布·貝塔隆",
@@ -20077,11 +20073,11 @@
         "crew": [
           {
             "name": "馬丁·麥克唐納",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "馬丁·麥克唐納",
-            "job": "Writer"
+            "job": "Director"
           }
         ],
         "budget": 15000000,
@@ -20198,11 +20194,11 @@
           "crew": [
             {
               "name": "馬丁·麥克唐納",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "馬丁·麥克唐納",
-              "job": "Writer"
+              "job": "Director"
             }
           ],
           "budget": 15000000,
@@ -20337,12 +20333,12 @@
         ],
         "crew": [
           {
-            "name": "Pål Øie",
-            "job": "Director"
-          },
-          {
             "name": "Vilde Eide",
             "job": "Writer"
+          },
+          {
+            "name": "Pål Øie",
+            "job": "Director"
           },
           {
             "name": "Kjersti Helen Rasmussen",
@@ -20455,12 +20451,12 @@
           ],
           "crew": [
             {
-              "name": "Pål Øie",
-              "job": "Director"
-            },
-            {
               "name": "Vilde Eide",
               "job": "Writer"
+            },
+            {
+              "name": "Pål Øie",
+              "job": "Director"
             },
             {
               "name": "Kjersti Helen Rasmussen",
@@ -20593,11 +20589,11 @@
         ],
         "crew": [
           {
-            "name": "Chalit Krileadmongkon",
+            "name": "ภาคภูมิ วงษ์จินดา",
             "job": "Director"
           },
           {
-            "name": "ภาคภูมิ วงษ์จินดา",
+            "name": "Chalit Krileadmongkon",
             "job": "Director"
           },
           {
@@ -20716,11 +20712,11 @@
           ],
           "crew": [
             {
-              "name": "Chalit Krileadmongkon",
+              "name": "ภาคภูมิ วงษ์จินดา",
               "job": "Director"
             },
             {
-              "name": "ภาคภูมิ วงษ์จินดา",
+              "name": "Chalit Krileadmongkon",
               "job": "Director"
             },
             {
@@ -27484,7 +27480,7 @@
           {
             "name": "安德魯·史考特",
             "char": "Ian Charleson",
-            "photo": "https://image.tmdb.org/t/p/w500/akbGBP3RI4siNLPr8Pa6YcD2NJt.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/8qyt6HheUQvLwargYvs5EcsceGz.jpg"
           },
           {
             "name": "奧莉薇雅柯爾曼",
@@ -27605,7 +27601,7 @@
             {
               "name": "安德魯·史考特",
               "char": "Ian Charleson",
-              "photo": "https://image.tmdb.org/t/p/w500/akbGBP3RI4siNLPr8Pa6YcD2NJt.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/8qyt6HheUQvLwargYvs5EcsceGz.jpg"
             },
             {
               "name": "奧莉薇雅柯爾曼",
