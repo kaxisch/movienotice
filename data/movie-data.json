@@ -1,12 +1,1943 @@
 {
-  "generated_at": "2026-12-23T18:49:43.714543+08:00",
+  "generated_at": "2026-12-24T03:18:17.270206+08:00",
   "source": "api.themoviedb.org",
   "summary": {
-    "now_count": 69,
-    "soon_count": 76
+    "now_count": 77,
+    "soon_count": 69
   },
   "movies": {
     "now": [
+      {
+        "id": 72592,
+        "titleZh": "蜂蜜幸運草",
+        "titleEn": "ハチミツとクローバー",
+        "releaseDate": "2026-12-24",
+        "releaseYear": "2006",
+        "isRerelease": true,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-24",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/k6kpTzNzDPAMzWXO8RAGE0yPjE0.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/kgPifmAKtvh16YFJ6RIOjYfwkya.jpg",
+        "voteAverage": "6.4",
+        "genre": [
+          "劇情",
+          "愛情"
+        ],
+        "duration": 117,
+        "synopsis": "單純善良的美術大學生的竹本佑太（櫻井翔 飾），對藝術天才的美少女花本育（蒼井優 飾）一見鍾情，墜入情網卻不自知。同時，竹本的室友森田忍（伊勢谷友介 飾）也愛上了小育陷入情網，但三人卻未察覺彼此的心意。  另一方面，室友真山巧（加藤亮 飾）對打工的上司，建築設計師理花（西田尚美 飾）念念不忘，但理花卻難以外懷亡夫身影，而真山又逐漸意識到義無反顧愛著自己的女孩山田亞弓（關惠美 飾）。二段三角戀情，在作者清新畫風下，深深描繪出青春苦澀的愛戀，淡淡詩意動人表現出主角們獨白、對人生的迷惘與抉澤。",
+        "imdb": "6.4",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 947,
+            "lastChanged": "2026-12-10T11:33:13.223467+08:00"
+          }
+        },
+        "trailerKey": "JS64kDfCeAs",
+        "cast": [
+          {
+            "name": "櫻井翔",
+            "char": "Takemoto",
+            "photo": "https://image.tmdb.org/t/p/w500/iHvsa03lXtdqObTAagb9sYUH8bi.jpg"
+          },
+          {
+            "name": "蒼井優",
+            "char": "Hagu",
+            "photo": "https://image.tmdb.org/t/p/w500/69ArHCc1hZTclb7igWIxLd1EpFr.jpg"
+          },
+          {
+            "name": "伊勢谷友介",
+            "char": "Morita",
+            "photo": "https://image.tmdb.org/t/p/w500/Api6CNgxMxoR4BBmvwptZeDfoeQ.jpg"
+          },
+          {
+            "name": "加瀬亮",
+            "char": "Mayama",
+            "photo": "https://image.tmdb.org/t/p/w500/9Iq3R0mnMUDMyG6LyfTZfKr3nS5.jpg"
+          },
+          {
+            "name": "関めぐみ",
+            "char": "Ayumi",
+            "photo": "https://image.tmdb.org/t/p/w500/d7tUmgv7yu33HwYVFzmGfiBCC9f.jpg"
+          },
+          {
+            "name": "堺雅人",
+            "char": "Shuji Hanamoto",
+            "photo": "https://image.tmdb.org/t/p/w500/qWylwebPgcOOM3pWHBesGU1MLGZ.jpg"
+          },
+          {
+            "name": "西田尚美",
+            "char": "Rika Harada",
+            "photo": "https://image.tmdb.org/t/p/w500/oO9MWTZfBOKpFPuwWMiHFH9ksDJ.jpg"
+          },
+          {
+            "name": "銀粉蝶",
+            "char": "Koda",
+            "photo": "https://image.tmdb.org/t/p/w500/4aLCMCO6ZIkz3imrXPI61xPXc1M.jpg"
+          },
+          {
+            "name": "浜野謙太",
+            "char": "Student",
+            "photo": "https://image.tmdb.org/t/p/w500/8wR9WGtXeGUXH72LZCCawfEpD8X.jpg"
+          },
+          {
+            "name": "春田純一",
+            "char": "Policeman",
+            "photo": "https://image.tmdb.org/t/p/w500/smHSIUXvYA0AUZJdjp3kguiXu2O.jpg"
+          },
+          {
+            "name": "堀部圭亮",
+            "char": "Ruiji Fujiwara",
+            "photo": "https://image.tmdb.org/t/p/w500/hhAuwFb6AoAGsDufXljk6oZV6Hf.jpg"
+          },
+          {
+            "name": "池田鉄洋",
+            "char": "Designer",
+            "photo": "https://image.tmdb.org/t/p/w500/yoXLDLGJFgnJP4HlvXbEJbMJSSK.jpg"
+          },
+          {
+            "name": "Kei Majima",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "宮崎吐夢",
+            "char": "Mario Fujiwara",
+            "photo": "https://image.tmdb.org/t/p/w500/8znS047dcraqqWOl4i2FvZze15r.jpg"
+          },
+          {
+            "name": "中村獅童",
+            "char": "Repairer",
+            "photo": "https://image.tmdb.org/t/p/w500/dMyf8ZoHD5xkld66h8bEw9QgQZI.jpg"
+          },
+          {
+            "name": "清水ゆみ",
+            "char": "Reporter",
+            "photo": "https://image.tmdb.org/t/p/w500/wnzwEntjFfP3tkYLJLCR2DirLP1.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "河原雅彦",
+            "job": "Screenplay"
+          },
+          {
+            "name": "高田雅博",
+            "job": "Director"
+          },
+          {
+            "name": "高田雅博",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "ハチミツとクローバー",
+        "platforms": [],
+        "popularity": 1.418,
+        "imdbId": "tt0810400",
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 117,
+          "genres": [
+            "劇情",
+            "愛情"
+          ],
+          "synopsis": "單純善良的美術大學生的竹本佑太（櫻井翔 飾），對藝術天才的美少女花本育（蒼井優 飾）一見鍾情，墜入情網卻不自知。同時，竹本的室友森田忍（伊勢谷友介 飾）也愛上了小育陷入情網，但三人卻未察覺彼此的心意。  另一方面，室友真山巧（加藤亮 飾）對打工的上司，建築設計師理花（西田尚美 飾）念念不忘，但理花卻難以外懷亡夫身影，而真山又逐漸意識到義無反顧愛著自己的女孩山田亞弓（關惠美 飾）。二段三角戀情，在作者清新畫風下，深深描繪出青春苦澀的愛戀，淡淡詩意動人表現出主角們獨白、對人生的迷惘與抉澤。",
+          "poster": "https://image.tmdb.org/t/p/w500/k6kpTzNzDPAMzWXO8RAGE0yPjE0.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/kgPifmAKtvh16YFJ6RIOjYfwkya.jpg",
+          "voteAverage": "6.4",
+          "trailerKey": "JS64kDfCeAs",
+          "imdbId": "tt0810400",
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "櫻井翔",
+              "char": "Takemoto",
+              "photo": "https://image.tmdb.org/t/p/w500/iHvsa03lXtdqObTAagb9sYUH8bi.jpg"
+            },
+            {
+              "name": "蒼井優",
+              "char": "Hagu",
+              "photo": "https://image.tmdb.org/t/p/w500/69ArHCc1hZTclb7igWIxLd1EpFr.jpg"
+            },
+            {
+              "name": "伊勢谷友介",
+              "char": "Morita",
+              "photo": "https://image.tmdb.org/t/p/w500/Api6CNgxMxoR4BBmvwptZeDfoeQ.jpg"
+            },
+            {
+              "name": "加瀬亮",
+              "char": "Mayama",
+              "photo": "https://image.tmdb.org/t/p/w500/9Iq3R0mnMUDMyG6LyfTZfKr3nS5.jpg"
+            },
+            {
+              "name": "関めぐみ",
+              "char": "Ayumi",
+              "photo": "https://image.tmdb.org/t/p/w500/d7tUmgv7yu33HwYVFzmGfiBCC9f.jpg"
+            },
+            {
+              "name": "堺雅人",
+              "char": "Shuji Hanamoto",
+              "photo": "https://image.tmdb.org/t/p/w500/qWylwebPgcOOM3pWHBesGU1MLGZ.jpg"
+            },
+            {
+              "name": "西田尚美",
+              "char": "Rika Harada",
+              "photo": "https://image.tmdb.org/t/p/w500/oO9MWTZfBOKpFPuwWMiHFH9ksDJ.jpg"
+            },
+            {
+              "name": "銀粉蝶",
+              "char": "Koda",
+              "photo": "https://image.tmdb.org/t/p/w500/4aLCMCO6ZIkz3imrXPI61xPXc1M.jpg"
+            },
+            {
+              "name": "浜野謙太",
+              "char": "Student",
+              "photo": "https://image.tmdb.org/t/p/w500/8wR9WGtXeGUXH72LZCCawfEpD8X.jpg"
+            },
+            {
+              "name": "春田純一",
+              "char": "Policeman",
+              "photo": "https://image.tmdb.org/t/p/w500/smHSIUXvYA0AUZJdjp3kguiXu2O.jpg"
+            },
+            {
+              "name": "堀部圭亮",
+              "char": "Ruiji Fujiwara",
+              "photo": "https://image.tmdb.org/t/p/w500/hhAuwFb6AoAGsDufXljk6oZV6Hf.jpg"
+            },
+            {
+              "name": "池田鉄洋",
+              "char": "Designer",
+              "photo": "https://image.tmdb.org/t/p/w500/yoXLDLGJFgnJP4HlvXbEJbMJSSK.jpg"
+            },
+            {
+              "name": "Kei Majima",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "宮崎吐夢",
+              "char": "Mario Fujiwara",
+              "photo": "https://image.tmdb.org/t/p/w500/8znS047dcraqqWOl4i2FvZze15r.jpg"
+            },
+            {
+              "name": "中村獅童",
+              "char": "Repairer",
+              "photo": "https://image.tmdb.org/t/p/w500/dMyf8ZoHD5xkld66h8bEw9QgQZI.jpg"
+            },
+            {
+              "name": "清水ゆみ",
+              "char": "Reporter",
+              "photo": "https://image.tmdb.org/t/p/w500/wnzwEntjFfP3tkYLJLCR2DirLP1.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "河原雅彦",
+              "job": "Screenplay"
+            },
+            {
+              "name": "高田雅博",
+              "job": "Director"
+            },
+            {
+              "name": "高田雅博",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "ハチミツとクローバー",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/72592?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 748681,
+        "titleZh": "滄海琴聲",
+        "titleEn": "The Violinist",
+        "releaseDate": "2026-12-24",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-24",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/dG51FRqb7aPtkfXrcPlPhRP7E3a.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/cM880xhKvr8vp7nfacFi8g6wWkG.jpg",
+        "voteAverage": "7.0",
+        "genre": [
+          "動畫",
+          "歷史",
+          "音樂",
+          "劇情"
+        ],
+        "duration": 114,
+        "synopsis": "一張泛黃的舊照片，掀開塵封80年的南洋記憶。1930年代英殖時期的新加坡，生於優渥世家的少女李菲終日與琴為伴，流瀉的樂音敲開了僕役養子阿凱的心扉。兩個年輕人因小提琴相知相惜，並共同譜寫出專屬於彼此的一首祕密樂章。無奈戰火驟至、鐵蹄踏碎南洋，無情的硝煙硬生生拆散了這對音樂知音……",
+        "imdb": "",
+        "rt": "88%",
+        "mc": "",
+        "ratingMeta": {
+          "rt": {
+            "source": "omdb",
+            "votes": 0,
+            "lastChanged": "2026-12-16T19:55:46.103513+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "Tan Kheng Hua",
+            "char": "Fei (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/nxPhGMhjlHt9J1Iu33z2YTsSWxj.jpg"
+          },
+          {
+            "name": "田邊和也",
+            "char": "Takeshi Inoue (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/HaSwo4Yp8x1VtYU54UoeDvUfG4.jpg"
+          },
+          {
+            "name": "Adrian Pang",
+            "char": "Lim Bo Seng (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/vxM7U4FhzcZqAW6Sx5Lg1iehXYS.jpg"
+          },
+          {
+            "name": "Ayden Sng",
+            "char": "Kai (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/53YYrofxpMInmYhUXjRuw0umQGq.jpg"
+          },
+          {
+            "name": "安立奎·艾塞",
+            "char": "Hugo (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/1lACQepfukuZ0l6FnUpMO03WxcJ.jpg"
+          },
+          {
+            "name": "Fang Rong Foo",
+            "char": "Young Fei (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/vCjTRlssuf9FqbaSQ6TUkM0uct.jpg"
+          },
+          {
+            "name": "Inma Sancho",
+            "char": "Young Kai (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/cc8FCIQwzcFWyEkRQH1kZUFaYKF.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Ervin Han",
+            "job": "Director"
+          },
+          {
+            "name": "Raúl García",
+            "job": "Director"
+          },
+          {
+            "name": "Ervin Han",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 23499,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "The Violinist",
+        "platforms": [],
+        "popularity": 2.1285,
+        "imdbId": "tt30388264",
+        "countries": [
+          "Singapore",
+          "Spain",
+          "Italy",
+          "Colombia",
+          "Malaysia",
+          "Canada"
+        ],
+        "detail": {
+          "duration": 114,
+          "genres": [
+            "動畫",
+            "歷史",
+            "音樂",
+            "劇情"
+          ],
+          "synopsis": "一張泛黃的舊照片，掀開塵封80年的南洋記憶。1930年代英殖時期的新加坡，生於優渥世家的少女李菲終日與琴為伴，流瀉的樂音敲開了僕役養子阿凱的心扉。兩個年輕人因小提琴相知相惜，並共同譜寫出專屬於彼此的一首祕密樂章。無奈戰火驟至、鐵蹄踏碎南洋，無情的硝煙硬生生拆散了這對音樂知音……",
+          "poster": "https://image.tmdb.org/t/p/w500/dG51FRqb7aPtkfXrcPlPhRP7E3a.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/cM880xhKvr8vp7nfacFi8g6wWkG.jpg",
+          "voteAverage": "7.0",
+          "trailerKey": null,
+          "imdbId": "tt30388264",
+          "countries": [
+            "Singapore",
+            "Spain",
+            "Italy",
+            "Colombia",
+            "Malaysia",
+            "Canada"
+          ],
+          "cast": [
+            {
+              "name": "Tan Kheng Hua",
+              "char": "Fei (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/nxPhGMhjlHt9J1Iu33z2YTsSWxj.jpg"
+            },
+            {
+              "name": "田邊和也",
+              "char": "Takeshi Inoue (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/HaSwo4Yp8x1VtYU54UoeDvUfG4.jpg"
+            },
+            {
+              "name": "Adrian Pang",
+              "char": "Lim Bo Seng (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/vxM7U4FhzcZqAW6Sx5Lg1iehXYS.jpg"
+            },
+            {
+              "name": "Ayden Sng",
+              "char": "Kai (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/53YYrofxpMInmYhUXjRuw0umQGq.jpg"
+            },
+            {
+              "name": "安立奎·艾塞",
+              "char": "Hugo (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/1lACQepfukuZ0l6FnUpMO03WxcJ.jpg"
+            },
+            {
+              "name": "Fang Rong Foo",
+              "char": "Young Fei (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/vCjTRlssuf9FqbaSQ6TUkM0uct.jpg"
+            },
+            {
+              "name": "Inma Sancho",
+              "char": "Young Kai (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/cc8FCIQwzcFWyEkRQH1kZUFaYKF.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Ervin Han",
+              "job": "Director"
+            },
+            {
+              "name": "Raúl García",
+              "job": "Director"
+            },
+            {
+              "name": "Ervin Han",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 23499,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "The Violinist",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/748681?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1061771,
+        "titleZh": "鼠門秀",
+        "titleEn": "Decorado",
+        "releaseDate": "2026-12-24",
+        "releaseYear": "2025",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-24",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/zycRusha7tRe4s3N9ZTAr53Tfn2.jpg",
+        "voteAverage": "6.8",
+        "genre": [
+          "動畫",
+          "喜劇",
+          "奇幻"
+        ],
+        "duration": 95,
+        "synopsis": "長期失業的阿諾頹廢終日，覺得這世界越看越不對勁。他懷疑周遭一切其實全是精心編排的假象，自己的人生也只是被操弄的爛戲一場，而幕後黑手鐵定是那勢力無孔不入的巨無霸財團！他不禁揣想，醫生叮囑他日日服用的精神藥物，是否根本是迷魂維穩用的藍藥丸？在嚴禁擅闖的死亡森林外頭，會不會存在著自由和真相？橫豎已被社會鐵拳砸到血肉模糊，阿諾決心展開逃亡，看看發瘋的究竟是他，還是這該死的鬼地方。",
+        "imdb": "",
+        "rt": "89%",
+        "mc": "70",
+        "ratingMeta": {
+          "rt": {
+            "source": "mdblist",
+            "votes": 28,
+            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 5,
+            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "Asier Hormaza",
+            "char": "Arnold (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/lPrRAuFRZpiHlXuYhxYF26BiDAE.jpg"
+          },
+          {
+            "name": "Aintzane Gamiz",
+            "char": "María (voice)",
+            "photo": null
+          },
+          {
+            "name": "Kandido Uranga",
+            "char": "Búho Gigante / Ermitaño (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/wbI5XwwzaqxcxctuqNMHG3Qecmr.jpg"
+          },
+          {
+            "name": "Mikel Garmendia",
+            "char": "Capataz/Gato Carcelero 1/Setita 1/Voz Off (voice)",
+            "photo": null
+          },
+          {
+            "name": "José Felipe Auzmendi",
+            "char": "Carlos/Demonio/Médico/Policía 4 (voice)",
+            "photo": null
+          },
+          {
+            "name": "Ander Vildosola",
+            "char": "Fantasma Ramiro/Paloma Mensajera/Ramiro (voice)",
+            "photo": null
+          },
+          {
+            "name": "Nagore Irizar",
+            "char": "Gatita/Hurona/Jenny/Sara/Setita 2 (voice)",
+            "photo": null
+          },
+          {
+            "name": "Arkaitz Gartziandia",
+            "char": "Gato Carcelero 2/Policía 2/Señor Hurón (voice)",
+            "photo": null
+          },
+          {
+            "name": "Marga Altolaguirre",
+            "char": "Gertrudis/Madre de María/Paloma/Pippo/Señora Cerdo/Señora Gato/Señora Osezno/Sirena (voice)",
+            "photo": null
+          },
+          {
+            "name": "Iñaki Beraetxe",
+            "char": "Gregorio (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/6gpmLxIUOm3IGqdc7Me3abza5j0.jpg"
+          },
+          {
+            "name": "Aintzane Crujeiras",
+            "char": "Hada Depresión/Setita 3 (voice)",
+            "photo": null
+          },
+          {
+            "name": "Ramón Zalakain",
+            "char": "Jefe Seta (voice)",
+            "photo": null
+          },
+          {
+            "name": "Ana Lemos",
+            "char": "Micaela (voice) (as Ana Lemos Correa)",
+            "photo": null
+          },
+          {
+            "name": "Joseba Sacristán",
+            "char": "Narrador/Policía 3/Preso Cerdo/Señor Cerdo/Señor Osezno (voice) (as Joseba Sakistrán)",
+            "photo": null
+          },
+          {
+            "name": "Alberto Vázquez",
+            "char": "Pato Roni (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/juyy2VQPF7dPIbLlg29xLyzTFRg.jpg"
+          },
+          {
+            "name": "Xabier Yabar",
+            "char": "Policía 1 (voice)",
+            "photo": null
+          }
+        ],
+        "crew": [
+          {
+            "name": "Alberto Vázquez",
+            "job": "Director"
+          },
+          {
+            "name": "Alberto Vázquez",
+            "job": "Writer"
+          },
+          {
+            "name": "F. Xavier Manuel",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "es",
+        "origTitle": "Decorado",
+        "platforms": [],
+        "popularity": 1.3179,
+        "imdbId": "tt26923383",
+        "countries": [
+          "Spain"
+        ],
+        "detail": {
+          "duration": 95,
+          "genres": [
+            "動畫",
+            "喜劇",
+            "奇幻"
+          ],
+          "synopsis": "長期失業的阿諾頹廢終日，覺得這世界越看越不對勁。他懷疑周遭一切其實全是精心編排的假象，自己的人生也只是被操弄的爛戲一場，而幕後黑手鐵定是那勢力無孔不入的巨無霸財團！他不禁揣想，醫生叮囑他日日服用的精神藥物，是否根本是迷魂維穩用的藍藥丸？在嚴禁擅闖的死亡森林外頭，會不會存在著自由和真相？橫豎已被社會鐵拳砸到血肉模糊，阿諾決心展開逃亡，看看發瘋的究竟是他，還是這該死的鬼地方。",
+          "poster": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/zycRusha7tRe4s3N9ZTAr53Tfn2.jpg",
+          "voteAverage": "6.8",
+          "trailerKey": null,
+          "imdbId": "tt26923383",
+          "countries": [
+            "Spain"
+          ],
+          "cast": [
+            {
+              "name": "Asier Hormaza",
+              "char": "Arnold (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/lPrRAuFRZpiHlXuYhxYF26BiDAE.jpg"
+            },
+            {
+              "name": "Aintzane Gamiz",
+              "char": "María (voice)",
+              "photo": null
+            },
+            {
+              "name": "Kandido Uranga",
+              "char": "Búho Gigante / Ermitaño (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/wbI5XwwzaqxcxctuqNMHG3Qecmr.jpg"
+            },
+            {
+              "name": "Mikel Garmendia",
+              "char": "Capataz/Gato Carcelero 1/Setita 1/Voz Off (voice)",
+              "photo": null
+            },
+            {
+              "name": "José Felipe Auzmendi",
+              "char": "Carlos/Demonio/Médico/Policía 4 (voice)",
+              "photo": null
+            },
+            {
+              "name": "Ander Vildosola",
+              "char": "Fantasma Ramiro/Paloma Mensajera/Ramiro (voice)",
+              "photo": null
+            },
+            {
+              "name": "Nagore Irizar",
+              "char": "Gatita/Hurona/Jenny/Sara/Setita 2 (voice)",
+              "photo": null
+            },
+            {
+              "name": "Arkaitz Gartziandia",
+              "char": "Gato Carcelero 2/Policía 2/Señor Hurón (voice)",
+              "photo": null
+            },
+            {
+              "name": "Marga Altolaguirre",
+              "char": "Gertrudis/Madre de María/Paloma/Pippo/Señora Cerdo/Señora Gato/Señora Osezno/Sirena (voice)",
+              "photo": null
+            },
+            {
+              "name": "Iñaki Beraetxe",
+              "char": "Gregorio (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/6gpmLxIUOm3IGqdc7Me3abza5j0.jpg"
+            },
+            {
+              "name": "Aintzane Crujeiras",
+              "char": "Hada Depresión/Setita 3 (voice)",
+              "photo": null
+            },
+            {
+              "name": "Ramón Zalakain",
+              "char": "Jefe Seta (voice)",
+              "photo": null
+            },
+            {
+              "name": "Ana Lemos",
+              "char": "Micaela (voice) (as Ana Lemos Correa)",
+              "photo": null
+            },
+            {
+              "name": "Joseba Sacristán",
+              "char": "Narrador/Policía 3/Preso Cerdo/Señor Cerdo/Señor Osezno (voice) (as Joseba Sakistrán)",
+              "photo": null
+            },
+            {
+              "name": "Alberto Vázquez",
+              "char": "Pato Roni (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/juyy2VQPF7dPIbLlg29xLyzTFRg.jpg"
+            },
+            {
+              "name": "Xabier Yabar",
+              "char": "Policía 1 (voice)",
+              "photo": null
+            }
+          ],
+          "crew": [
+            {
+              "name": "Alberto Vázquez",
+              "job": "Director"
+            },
+            {
+              "name": "Alberto Vázquez",
+              "job": "Writer"
+            },
+            {
+              "name": "F. Xavier Manuel",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "es",
+          "origTitle": "Decorado",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1061771?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1263904,
+        "titleZh": "鬼夜班",
+        "titleEn": "Monster Pabrik Rambut",
+        "releaseDate": "2026-12-24",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-24",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/ha0niWkYQp7G3PhLxy5eiYijGlL.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/m7pUxa1AaXjuvpFJsb4hvB25Lv.jpg",
+        "voteAverage": "7.0",
+        "genre": [
+          "恐怖",
+          "奇幻"
+        ],
+        "duration": 96,
+        "synopsis": "普特里的母親因為日夜操勞、數日未眠而過世，但工廠老闆馬里亞帝宣稱她是自殺身亡。剛開始普特里信以為真，但她的妹妹伊達卻認為母親的死因是遭到鬼魂附身。為了找出母親死亡的真相，普特里決定效法母親，連續好幾天不眠不休的加班，希望可以親眼見到那個佔據母親身體的黑影……",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": "TNsotrRXxJ0",
+        "cast": [
+          {
+            "name": "Rachel Amanda",
+            "char": "Putri",
+            "photo": "https://image.tmdb.org/t/p/w500/c2Ts2WgLSUUZV6xTmptKruPhQNW.jpg"
+          },
+          {
+            "name": "Lutesha",
+            "char": "Ida",
+            "photo": "https://image.tmdb.org/t/p/w500/aSfXpXNbYlYh0tELg3kSK6BJPyl.jpg"
+          },
+          {
+            "name": "Iqbaal Ramadhan",
+            "char": "Bona",
+            "photo": "https://image.tmdb.org/t/p/w500/AoETtoy7K04cRCtPrGBKTQjJ6BV.jpg"
+          },
+          {
+            "name": "Didik Nini Thowok",
+            "char": "Maryati",
+            "photo": "https://image.tmdb.org/t/p/w500/yG7hzSctHgVFge6t9t3fFT2Uv2V.jpg"
+          },
+          {
+            "name": "Sal Priadi",
+            "char": "Rudi",
+            "photo": "https://image.tmdb.org/t/p/w500/uusnkaPJFsmLNhlCP3THvv8fp4G.jpg"
+          },
+          {
+            "name": "Kev",
+            "char": "Tohar",
+            "photo": "https://image.tmdb.org/t/p/w500/51PEKhcwYkM5GyXUsjgHOAYnfve.jpg"
+          },
+          {
+            "name": "Alit Aryani Willems",
+            "char": "Mrs. Sri",
+            "photo": "https://image.tmdb.org/t/p/w500/rlsS6qehWDVl1ahXPmFJ46SR165.jpg"
+          },
+          {
+            "name": "Ricky Cemor",
+            "char": "Soni",
+            "photo": null
+          },
+          {
+            "name": "Kaluna",
+            "char": "Mimi",
+            "photo": null
+          },
+          {
+            "name": "Yeri Mulyono",
+            "char": "Abbas",
+            "photo": null
+          },
+          {
+            "name": "Moh. Hariyanto",
+            "char": "Mrs. Ajeng",
+            "photo": null
+          },
+          {
+            "name": "Azrina Shafana",
+            "char": "Little Maryati",
+            "photo": null
+          },
+          {
+            "name": "Adinda Vega",
+            "char": "Little Maryati's Mother",
+            "photo": null
+          },
+          {
+            "name": "Hari Haryadi",
+            "char": "Cleaning Service",
+            "photo": null
+          },
+          {
+            "name": "Lisa",
+            "char": "Cleaning Service",
+            "photo": null
+          },
+          {
+            "name": "Albert",
+            "char": "Medic",
+            "photo": null
+          }
+        ],
+        "crew": [
+          {
+            "name": "Edwin",
+            "job": "Director"
+          },
+          {
+            "name": "Eka Kurniawan",
+            "job": "Writer"
+          },
+          {
+            "name": "Edwin",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "id",
+        "origTitle": "Monster Pabrik Rambut",
+        "platforms": [],
+        "popularity": 0.8676,
+        "imdbId": "tt34663597",
+        "countries": [
+          "Indonesia",
+          "Japan",
+          "Singapore",
+          "Germany",
+          "France"
+        ],
+        "detail": {
+          "duration": 96,
+          "genres": [
+            "恐怖",
+            "奇幻"
+          ],
+          "synopsis": "普特里的母親因為日夜操勞、數日未眠而過世，但工廠老闆馬里亞帝宣稱她是自殺身亡。剛開始普特里信以為真，但她的妹妹伊達卻認為母親的死因是遭到鬼魂附身。為了找出母親死亡的真相，普特里決定效法母親，連續好幾天不眠不休的加班，希望可以親眼見到那個佔據母親身體的黑影……",
+          "poster": "https://image.tmdb.org/t/p/w500/ha0niWkYQp7G3PhLxy5eiYijGlL.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/m7pUxa1AaXjuvpFJsb4hvB25Lv.jpg",
+          "voteAverage": "7.0",
+          "trailerKey": "TNsotrRXxJ0",
+          "imdbId": "tt34663597",
+          "countries": [
+            "Indonesia",
+            "Japan",
+            "Singapore",
+            "Germany",
+            "France"
+          ],
+          "cast": [
+            {
+              "name": "Rachel Amanda",
+              "char": "Putri",
+              "photo": "https://image.tmdb.org/t/p/w500/c2Ts2WgLSUUZV6xTmptKruPhQNW.jpg"
+            },
+            {
+              "name": "Lutesha",
+              "char": "Ida",
+              "photo": "https://image.tmdb.org/t/p/w500/aSfXpXNbYlYh0tELg3kSK6BJPyl.jpg"
+            },
+            {
+              "name": "Iqbaal Ramadhan",
+              "char": "Bona",
+              "photo": "https://image.tmdb.org/t/p/w500/AoETtoy7K04cRCtPrGBKTQjJ6BV.jpg"
+            },
+            {
+              "name": "Didik Nini Thowok",
+              "char": "Maryati",
+              "photo": "https://image.tmdb.org/t/p/w500/yG7hzSctHgVFge6t9t3fFT2Uv2V.jpg"
+            },
+            {
+              "name": "Sal Priadi",
+              "char": "Rudi",
+              "photo": "https://image.tmdb.org/t/p/w500/uusnkaPJFsmLNhlCP3THvv8fp4G.jpg"
+            },
+            {
+              "name": "Kev",
+              "char": "Tohar",
+              "photo": "https://image.tmdb.org/t/p/w500/51PEKhcwYkM5GyXUsjgHOAYnfve.jpg"
+            },
+            {
+              "name": "Alit Aryani Willems",
+              "char": "Mrs. Sri",
+              "photo": "https://image.tmdb.org/t/p/w500/rlsS6qehWDVl1ahXPmFJ46SR165.jpg"
+            },
+            {
+              "name": "Ricky Cemor",
+              "char": "Soni",
+              "photo": null
+            },
+            {
+              "name": "Kaluna",
+              "char": "Mimi",
+              "photo": null
+            },
+            {
+              "name": "Yeri Mulyono",
+              "char": "Abbas",
+              "photo": null
+            },
+            {
+              "name": "Moh. Hariyanto",
+              "char": "Mrs. Ajeng",
+              "photo": null
+            },
+            {
+              "name": "Azrina Shafana",
+              "char": "Little Maryati",
+              "photo": null
+            },
+            {
+              "name": "Adinda Vega",
+              "char": "Little Maryati's Mother",
+              "photo": null
+            },
+            {
+              "name": "Hari Haryadi",
+              "char": "Cleaning Service",
+              "photo": null
+            },
+            {
+              "name": "Lisa",
+              "char": "Cleaning Service",
+              "photo": null
+            },
+            {
+              "name": "Albert",
+              "char": "Medic",
+              "photo": null
+            }
+          ],
+          "crew": [
+            {
+              "name": "Edwin",
+              "job": "Director"
+            },
+            {
+              "name": "Eka Kurniawan",
+              "job": "Writer"
+            },
+            {
+              "name": "Edwin",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "id",
+          "origTitle": "Monster Pabrik Rambut",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1263904?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1442211,
+        "titleZh": "狂風呼嘯之地",
+        "titleEn": "Balandrau, vent salvatge",
+        "releaseDate": "2026-12-24",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-24",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/6lTDLujFmncoKG3tQUtvGoj9TnG.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/jU3R3buyT08P7jTnLy8RYYdQqoh.jpg",
+        "voteAverage": "7.0",
+        "genre": [
+          "劇情"
+        ],
+        "duration": 106,
+        "synopsis": "改編自2000年震驚西班牙的庇里牛斯山脈真實山難事件。2000年12月30日，一群好友為迎接新年的到來，相約攀登西班牙加泰隆尼亞庇里牛斯山脈、海拔約2,500公尺的巴蘭德勞山。原本陽光普照、風景如畫的冬日旅程，卻在短短幾分鐘內化為一場無法逃離的噩夢。毫無預警的猛烈暴風雪席捲山區，狂風夾帶冰雪，能見度幾乎降至零，登山者失去方向，陷入極度嚴寒與死亡威脅之中。",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": "eu8Xul5KP_0",
+        "cast": [
+          {
+            "name": "Álvaro Cervantes",
+            "char": "Josep Maria Vilà",
+            "photo": "https://image.tmdb.org/t/p/w500/6RAiI4SXIMxLRM1RejLJzMPK7wa.jpg"
+          },
+          {
+            "name": "Marc Martínez",
+            "char": "Siscu",
+            "photo": "https://image.tmdb.org/t/p/w500/wuGwWALihR0B5qozhXdHVFJHiXC.jpg"
+          },
+          {
+            "name": "Bruna Cusí",
+            "char": "Mònica",
+            "photo": "https://image.tmdb.org/t/p/w500/gxPL7q1Ooi2LljSrZsnm6YnsEIT.jpg"
+          },
+          {
+            "name": "Anna Moliner",
+            "char": "Elena",
+            "photo": "https://image.tmdb.org/t/p/w500/w9dp2fN5lxahSec6XT2TAkWQz1z.jpg"
+          },
+          {
+            "name": "Pep Ambròs",
+            "char": "Peo",
+            "photo": "https://image.tmdb.org/t/p/w500/8UxnLUFclF4wF3B97fZlhqQ5uki.jpg"
+          },
+          {
+            "name": "Eduardo Lloveras",
+            "char": "Oriol",
+            "photo": "https://image.tmdb.org/t/p/w500/4yD3Gsw8AmiuqocfAlu2s171mdv.jpg"
+          },
+          {
+            "name": "法蘭塞西科·葛瑞多",
+            "char": "Artur",
+            "photo": "https://image.tmdb.org/t/p/w500/npt3TYgw3Suvucq3o0n5Tdt59C.jpg"
+          },
+          {
+            "name": "Àgata Roca",
+            "char": "Matilde",
+            "photo": "https://image.tmdb.org/t/p/w500/2Mc7AyIrr8hhhxLhTYRsJF7jM4S.jpg"
+          },
+          {
+            "name": "Jan Buxaderas",
+            "char": "Bernat",
+            "photo": "https://image.tmdb.org/t/p/w500/a5B8dLSg2cIMsz5ryhGsXW394I1.jpg"
+          },
+          {
+            "name": "Carles Gilabert",
+            "char": "Santi",
+            "photo": "https://image.tmdb.org/t/p/w500/8xJljEDJv5BymAfluIIer6A2iwc.jpg"
+          },
+          {
+            "name": "Rai Borrell",
+            "char": "Rai",
+            "photo": null
+          },
+          {
+            "name": "Marta Millà",
+            "char": "Mare Fernández",
+            "photo": "https://image.tmdb.org/t/p/w500/hinO37klOky64Os87bXtlV1fGwB.jpg"
+          },
+          {
+            "name": "Ramon Vila",
+            "char": "Pare Oriol",
+            "photo": null
+          },
+          {
+            "name": "Júlia Genís",
+            "char": "Teresa",
+            "photo": null
+          },
+          {
+            "name": "Nia Tosas",
+            "char": "Filla petita Elena",
+            "photo": null
+          },
+          {
+            "name": "Josep Julien",
+            "char": "Jaume",
+            "photo": "https://image.tmdb.org/t/p/w500/kWzVrFvgBqMep5s2dNdyOhmOWFX.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Fernando Trullols",
+            "job": "Director"
+          },
+          {
+            "name": "Danielle Schleif",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ca",
+        "origTitle": "Balandrau, vent salvatge",
+        "platforms": [],
+        "popularity": 1.9669,
+        "imdbId": "tt35933404",
+        "countries": [
+          "Spain"
+        ],
+        "detail": {
+          "duration": 106,
+          "genres": [
+            "劇情"
+          ],
+          "synopsis": "改編自2000年震驚西班牙的庇里牛斯山脈真實山難事件。2000年12月30日，一群好友為迎接新年的到來，相約攀登西班牙加泰隆尼亞庇里牛斯山脈、海拔約2,500公尺的巴蘭德勞山。原本陽光普照、風景如畫的冬日旅程，卻在短短幾分鐘內化為一場無法逃離的噩夢。毫無預警的猛烈暴風雪席捲山區，狂風夾帶冰雪，能見度幾乎降至零，登山者失去方向，陷入極度嚴寒與死亡威脅之中。",
+          "poster": "https://image.tmdb.org/t/p/w500/6lTDLujFmncoKG3tQUtvGoj9TnG.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/jU3R3buyT08P7jTnLy8RYYdQqoh.jpg",
+          "voteAverage": "7.0",
+          "trailerKey": "eu8Xul5KP_0",
+          "imdbId": "tt35933404",
+          "countries": [
+            "Spain"
+          ],
+          "cast": [
+            {
+              "name": "Álvaro Cervantes",
+              "char": "Josep Maria Vilà",
+              "photo": "https://image.tmdb.org/t/p/w500/6RAiI4SXIMxLRM1RejLJzMPK7wa.jpg"
+            },
+            {
+              "name": "Marc Martínez",
+              "char": "Siscu",
+              "photo": "https://image.tmdb.org/t/p/w500/wuGwWALihR0B5qozhXdHVFJHiXC.jpg"
+            },
+            {
+              "name": "Bruna Cusí",
+              "char": "Mònica",
+              "photo": "https://image.tmdb.org/t/p/w500/gxPL7q1Ooi2LljSrZsnm6YnsEIT.jpg"
+            },
+            {
+              "name": "Anna Moliner",
+              "char": "Elena",
+              "photo": "https://image.tmdb.org/t/p/w500/w9dp2fN5lxahSec6XT2TAkWQz1z.jpg"
+            },
+            {
+              "name": "Pep Ambròs",
+              "char": "Peo",
+              "photo": "https://image.tmdb.org/t/p/w500/8UxnLUFclF4wF3B97fZlhqQ5uki.jpg"
+            },
+            {
+              "name": "Eduardo Lloveras",
+              "char": "Oriol",
+              "photo": "https://image.tmdb.org/t/p/w500/4yD3Gsw8AmiuqocfAlu2s171mdv.jpg"
+            },
+            {
+              "name": "法蘭塞西科·葛瑞多",
+              "char": "Artur",
+              "photo": "https://image.tmdb.org/t/p/w500/npt3TYgw3Suvucq3o0n5Tdt59C.jpg"
+            },
+            {
+              "name": "Àgata Roca",
+              "char": "Matilde",
+              "photo": "https://image.tmdb.org/t/p/w500/2Mc7AyIrr8hhhxLhTYRsJF7jM4S.jpg"
+            },
+            {
+              "name": "Jan Buxaderas",
+              "char": "Bernat",
+              "photo": "https://image.tmdb.org/t/p/w500/a5B8dLSg2cIMsz5ryhGsXW394I1.jpg"
+            },
+            {
+              "name": "Carles Gilabert",
+              "char": "Santi",
+              "photo": "https://image.tmdb.org/t/p/w500/8xJljEDJv5BymAfluIIer6A2iwc.jpg"
+            },
+            {
+              "name": "Rai Borrell",
+              "char": "Rai",
+              "photo": null
+            },
+            {
+              "name": "Marta Millà",
+              "char": "Mare Fernández",
+              "photo": "https://image.tmdb.org/t/p/w500/hinO37klOky64Os87bXtlV1fGwB.jpg"
+            },
+            {
+              "name": "Ramon Vila",
+              "char": "Pare Oriol",
+              "photo": null
+            },
+            {
+              "name": "Júlia Genís",
+              "char": "Teresa",
+              "photo": null
+            },
+            {
+              "name": "Nia Tosas",
+              "char": "Filla petita Elena",
+              "photo": null
+            },
+            {
+              "name": "Josep Julien",
+              "char": "Jaume",
+              "photo": "https://image.tmdb.org/t/p/w500/kWzVrFvgBqMep5s2dNdyOhmOWFX.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Fernando Trullols",
+              "job": "Director"
+            },
+            {
+              "name": "Danielle Schleif",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ca",
+          "origTitle": "Balandrau, vent salvatge",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1442211?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1591609,
+        "titleZh": "情慾下的自尊：終戀",
+        "titleEn": "セフレの品格 終恋",
+        "releaseDate": "2026-12-24",
+        "releaseYear": "2025",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-24",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/zkVSvorBqGic4g8axzliP5GDCmQ.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": null,
+        "voteAverage": "",
+        "genre": [
+          "愛情",
+          "劇情"
+        ],
+        "duration": 87,
+        "synopsis": "",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "行平あい佳",
+            "char": "Choko Morimura",
+            "photo": "https://image.tmdb.org/t/p/w500/4E1WGs2AFslZZUM3XCkPCdezBwP.jpg"
+          },
+          {
+            "name": "青柳翔",
+            "char": "Kazuki Kitada",
+            "photo": "https://image.tmdb.org/t/p/w500/pN2JQVg5OyNSdxSLAHE8ncSAnpT.jpg"
+          },
+          {
+            "name": "片山萌美",
+            "char": "Hanae Shindo",
+            "photo": "https://image.tmdb.org/t/p/w500/syqW0ezfH4mGs0fdp8ynKYccb3a.jpg"
+          },
+          {
+            "name": "山谷花純",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/p1Sz0xWqoiStAjaZc5kIOqX7TcV.jpg"
+          },
+          {
+            "name": "高石明里",
+            "char": "Saki Yamada",
+            "photo": "https://image.tmdb.org/t/p/w500/kZDRv1i5sGOvarjgraU195LqWjL.jpg"
+          },
+          {
+            "name": "石橋侑大",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "吉岡睦雄",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/8yUiaPP8EwUAQDav6U5oQqiphmD.jpg"
+          },
+          {
+            "name": "松本利夫",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/8iBNR31fZR2v2e6Gurh3T5UUrnJ.jpg"
+          },
+          {
+            "name": "新納慎也",
+            "char": "Kuriyama",
+            "photo": "https://image.tmdb.org/t/p/w500/nUwBn1RhvpRtT83NSowtSJOnv00.jpg"
+          },
+          {
+            "name": "前野健太",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "宮地真緒",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/yhVImgBPiN5eJxKl5bRwrfyYmJB.jpg"
+          },
+          {
+            "name": "寺島まゆみ",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/65vfTfwT4bhzAHZQeU2NHqQ5MlA.jpg"
+          },
+          {
+            "name": "竹財輝之助",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/jzYrnlwZ5eMSB9KF9UJsre32y1l.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "城定秀夫",
+            "job": "Director"
+          },
+          {
+            "name": "城定秀夫",
+            "job": "Screenplay"
+          },
+          {
+            "name": "谷口恒平",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "セフレの品格 終恋",
+        "platforms": [],
+        "popularity": 1.182,
+        "imdbId": null,
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 87,
+          "genres": [
+            "愛情",
+            "劇情"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/zkVSvorBqGic4g8axzliP5GDCmQ.jpg",
+          "backdrop": null,
+          "voteAverage": "",
+          "trailerKey": null,
+          "imdbId": null,
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "行平あい佳",
+              "char": "Choko Morimura",
+              "photo": "https://image.tmdb.org/t/p/w500/4E1WGs2AFslZZUM3XCkPCdezBwP.jpg"
+            },
+            {
+              "name": "青柳翔",
+              "char": "Kazuki Kitada",
+              "photo": "https://image.tmdb.org/t/p/w500/pN2JQVg5OyNSdxSLAHE8ncSAnpT.jpg"
+            },
+            {
+              "name": "片山萌美",
+              "char": "Hanae Shindo",
+              "photo": "https://image.tmdb.org/t/p/w500/syqW0ezfH4mGs0fdp8ynKYccb3a.jpg"
+            },
+            {
+              "name": "山谷花純",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/p1Sz0xWqoiStAjaZc5kIOqX7TcV.jpg"
+            },
+            {
+              "name": "高石明里",
+              "char": "Saki Yamada",
+              "photo": "https://image.tmdb.org/t/p/w500/kZDRv1i5sGOvarjgraU195LqWjL.jpg"
+            },
+            {
+              "name": "石橋侑大",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "吉岡睦雄",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/8yUiaPP8EwUAQDav6U5oQqiphmD.jpg"
+            },
+            {
+              "name": "松本利夫",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/8iBNR31fZR2v2e6Gurh3T5UUrnJ.jpg"
+            },
+            {
+              "name": "新納慎也",
+              "char": "Kuriyama",
+              "photo": "https://image.tmdb.org/t/p/w500/nUwBn1RhvpRtT83NSowtSJOnv00.jpg"
+            },
+            {
+              "name": "前野健太",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "宮地真緒",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/yhVImgBPiN5eJxKl5bRwrfyYmJB.jpg"
+            },
+            {
+              "name": "寺島まゆみ",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/65vfTfwT4bhzAHZQeU2NHqQ5MlA.jpg"
+            },
+            {
+              "name": "竹財輝之助",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/jzYrnlwZ5eMSB9KF9UJsre32y1l.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "城定秀夫",
+              "job": "Director"
+            },
+            {
+              "name": "城定秀夫",
+              "job": "Screenplay"
+            },
+            {
+              "name": "谷口恒平",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "セフレの品格 終恋",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1591609?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1688934,
+        "titleZh": "時薪三百圓的死神",
+        "titleEn": "時給三〇〇円の死神",
+        "releaseDate": "2026-12-24",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-24",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/90hu4UT6h2NY7dQ7ZfUQCb9jm7I.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/rZLtXLhvq7V6706vdCS7DU0c3sY.jpg",
+        "voteAverage": "",
+        "genre": [
+          "奇幻",
+          "劇情"
+        ],
+        "duration": 119,
+        "synopsis": "接連遭逢打擊的大學生佐倉真司，對人生徹底失去希望。某天，他接受了同學花森雪希邀請，加入一份時薪僅三百日圓的「死神」打工，工作內容是陪伴獲得生命延長時間的死者，傾聽他們生前未能實現的心願。",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "西畑大吾",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/twLGNAX0Y0By50PUKqCpVK4xKah.jpg"
+          },
+          {
+            "name": "福本莉子",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/kn57QYPmigWihRaSOtsRmjglbN4.jpg"
+          },
+          {
+            "name": "渋谷凪咲",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/pj7OoX34s52uIUNMZk0xOGBf99N.jpg"
+          },
+          {
+            "name": "齋藤潤",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/tYbBtEvzm3dqwdxS0h61TVwqAfN.jpg"
+          },
+          {
+            "name": "泉谷星奈",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/p0N3Ju6klHyXNgRnekslgADH6Mk.jpg"
+          },
+          {
+            "name": "佐津川愛美",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/3AFPVBclZGnr1pC4lvQDSKrxBau.jpg"
+          },
+          {
+            "name": "竹島由夏",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/utRnWzlrag16hOUxUkc8r35qsoy.jpg"
+          },
+          {
+            "name": "川瀬陽太",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/aPjf57B380k929h2OZ6FT0RLS4w.jpg"
+          },
+          {
+            "name": "山口馬木也",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/cIaFLd1jUFgRUhkauwr6eQiKbwE.jpg"
+          },
+          {
+            "name": "小澤征悦",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/j1W4aiBUCbv6zbm3ERz8wq7sjdv.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "酒井麻衣",
+            "job": "Director"
+          },
+          {
+            "name": "福田果歩",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "時給三〇〇円の死神",
+        "platforms": [],
+        "popularity": 1.677,
+        "imdbId": "tt48311169",
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 119,
+          "genres": [
+            "奇幻",
+            "劇情"
+          ],
+          "synopsis": "接連遭逢打擊的大學生佐倉真司，對人生徹底失去希望。某天，他接受了同學花森雪希邀請，加入一份時薪僅三百日圓的「死神」打工，工作內容是陪伴獲得生命延長時間的死者，傾聽他們生前未能實現的心願。",
+          "poster": "https://image.tmdb.org/t/p/w500/90hu4UT6h2NY7dQ7ZfUQCb9jm7I.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/rZLtXLhvq7V6706vdCS7DU0c3sY.jpg",
+          "voteAverage": "",
+          "trailerKey": null,
+          "imdbId": "tt48311169",
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "西畑大吾",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/twLGNAX0Y0By50PUKqCpVK4xKah.jpg"
+            },
+            {
+              "name": "福本莉子",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/kn57QYPmigWihRaSOtsRmjglbN4.jpg"
+            },
+            {
+              "name": "渋谷凪咲",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/pj7OoX34s52uIUNMZk0xOGBf99N.jpg"
+            },
+            {
+              "name": "齋藤潤",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/tYbBtEvzm3dqwdxS0h61TVwqAfN.jpg"
+            },
+            {
+              "name": "泉谷星奈",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/p0N3Ju6klHyXNgRnekslgADH6Mk.jpg"
+            },
+            {
+              "name": "佐津川愛美",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/3AFPVBclZGnr1pC4lvQDSKrxBau.jpg"
+            },
+            {
+              "name": "竹島由夏",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/utRnWzlrag16hOUxUkc8r35qsoy.jpg"
+            },
+            {
+              "name": "川瀬陽太",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/aPjf57B380k929h2OZ6FT0RLS4w.jpg"
+            },
+            {
+              "name": "山口馬木也",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/cIaFLd1jUFgRUhkauwr6eQiKbwE.jpg"
+            },
+            {
+              "name": "小澤征悦",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/j1W4aiBUCbv6zbm3ERz8wq7sjdv.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "酒井麻衣",
+              "job": "Director"
+            },
+            {
+              "name": "福田果歩",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "時給三〇〇円の死神",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1688934?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 327528,
+        "titleZh": "生為藍調",
+        "titleEn": "Born to Be Blue",
+        "releaseDate": "2026-12-23",
+        "releaseYear": "2015",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-23",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/iEdh2CkSyDXBTAPlNS6uLF9yTTH.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ywLZ2SMqyE6pLWLfA2LI5pV4Fdx.jpg",
+        "voteAverage": "6.5",
+        "genre": [
+          "劇情",
+          "音樂"
+        ],
+        "duration": 97,
+        "synopsis": "時間是1966 年，曾經風靡一時的爵士小喇叭手查特貝克，因為毒癮纏身、深陷牢獄，成為潦倒落魄的過氣樂手，甚至惹上藥頭而慘遭毒打，就此失去了吹奏樂器的能力。在女友不離不棄的悉心照料之下，傷勢終於慢慢好轉的他，力圖從人生谷底中重新振作，但依舊得面對親友的質疑，以及如附骨之蛆般深存的毒癮。被啃蝕的靈魂，只能用音樂吶喊出最孤獨慟心的生命絕響。",
+        "imdb": "6.8",
+        "rt": "88%",
+        "mc": "64",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 9881,
+            "lastChanged": "2026-12-24T03:18:17.270206+08:00"
+          },
+          "rt": {
+            "source": "mdblist",
+            "votes": 118,
+            "lastChanged": "2026-12-24T03:18:17.270206+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 32,
+            "lastChanged": "2026-12-24T03:18:17.270206+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "伊森·霍克",
+            "char": "Chet Baker",
+            "photo": "https://image.tmdb.org/t/p/w500/oojD9jSshvUT4t6AUySsBxoekHk.jpg"
+          },
+          {
+            "name": "卡門·愛喬格",
+            "char": "Jane/Elaine",
+            "photo": "https://image.tmdb.org/t/p/w500/b2qi5NxOwoxK67LPz0MjVwjRcFp.jpg"
+          },
+          {
+            "name": "卡倫·基斯·雷尼",
+            "char": "Dick",
+            "photo": "https://image.tmdb.org/t/p/w500/zOeA4IR4xYde2VlDsHZy2SoPZkc.jpg"
+          },
+          {
+            "name": "Stephen McHattie",
+            "char": "Dad",
+            "photo": "https://image.tmdb.org/t/p/w500/zqOwiEDXYM9AKQgHGJGeIp7QkPh.jpg"
+          },
+          {
+            "name": "Janet-Laine Green",
+            "char": "Mom",
+            "photo": "https://image.tmdb.org/t/p/w500/t3K2Wgb2eRhU88uMUL1pA5oQeiM.jpg"
+          },
+          {
+            "name": "Tony Nappo",
+            "char": "Officer Reid",
+            "photo": "https://image.tmdb.org/t/p/w500/eRcYYtMvLmypURncfQqVA43BZYD.jpg"
+          },
+          {
+            "name": "Janine Theriault",
+            "char": "Florence",
+            "photo": "https://image.tmdb.org/t/p/w500/8KfmGx4Ea1unuEum6cHXgowHBTy.jpg"
+          },
+          {
+            "name": "Tony Nardi",
+            "char": "Nicholas",
+            "photo": "https://image.tmdb.org/t/p/w500/s66hNNnM3eJ1KWsfxHXrVKN9WTg.jpg"
+          },
+          {
+            "name": "Katie Boland",
+            "char": "Sarah",
+            "photo": "https://image.tmdb.org/t/p/w500/9sT9105hOd8D0Oqn2Wo9EvRmXgj.jpg"
+          },
+          {
+            "name": "Dan Lett",
+            "char": "Danny Friedman",
+            "photo": "https://image.tmdb.org/t/p/w500/johOG5hLcJTIn47TzYYW9FN6TNp.jpg"
+          },
+          {
+            "name": "Sophia Walker",
+            "char": "Real Sophia",
+            "photo": "https://image.tmdb.org/t/p/w500/7zty9GbUssZD8vhjJzNLFoT4HyM.jpg"
+          },
+          {
+            "name": "Kevin Hanchard",
+            "char": "Dizzy Gillespie",
+            "photo": "https://image.tmdb.org/t/p/w500/fI4ohUgcQFUNBunvv75YtrkMuJi.jpg"
+          },
+          {
+            "name": "Drew Davis",
+            "char": "Beau",
+            "photo": "https://image.tmdb.org/t/p/w500/dnGGLwChFNJaRDEygvfMIPLiTOZ.jpg"
+          },
+          {
+            "name": "Charles Officer",
+            "char": "Bowling Alley Dealer",
+            "photo": "https://image.tmdb.org/t/p/w500/jRXRuBRkhVaB0cvkIlDBX739oTT.jpg"
+          },
+          {
+            "name": "Joe Cobden",
+            "char": "Actor Dick",
+            "photo": "https://image.tmdb.org/t/p/w500/aI26eGubA3kFhJQNoWt4gtQyviM.jpg"
+          },
+          {
+            "name": "Kedar Brown",
+            "char": "Miles Davis",
+            "photo": "https://image.tmdb.org/t/p/w500/cXqNZMy1hVPtGuJ86SoL33ejGOY.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Robert Budreau",
+            "job": "Director"
+          },
+          {
+            "name": "Robert Budreau",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 830129,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "Born to Be Blue",
+        "platforms": [],
+        "popularity": 1.3858,
+        "imdbId": "tt2133196",
+        "countries": [
+          "Canada",
+          "United Kingdom"
+        ],
+        "detail": {
+          "duration": 97,
+          "genres": [
+            "劇情",
+            "音樂"
+          ],
+          "synopsis": "時間是1966 年，曾經風靡一時的爵士小喇叭手查特貝克，因為毒癮纏身、深陷牢獄，成為潦倒落魄的過氣樂手，甚至惹上藥頭而慘遭毒打，就此失去了吹奏樂器的能力。在女友不離不棄的悉心照料之下，傷勢終於慢慢好轉的他，力圖從人生谷底中重新振作，但依舊得面對親友的質疑，以及如附骨之蛆般深存的毒癮。被啃蝕的靈魂，只能用音樂吶喊出最孤獨慟心的生命絕響。",
+          "poster": "https://image.tmdb.org/t/p/w500/iEdh2CkSyDXBTAPlNS6uLF9yTTH.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/ywLZ2SMqyE6pLWLfA2LI5pV4Fdx.jpg",
+          "voteAverage": "6.5",
+          "trailerKey": null,
+          "imdbId": "tt2133196",
+          "countries": [
+            "Canada",
+            "United Kingdom"
+          ],
+          "cast": [
+            {
+              "name": "伊森·霍克",
+              "char": "Chet Baker",
+              "photo": "https://image.tmdb.org/t/p/w500/oojD9jSshvUT4t6AUySsBxoekHk.jpg"
+            },
+            {
+              "name": "卡門·愛喬格",
+              "char": "Jane/Elaine",
+              "photo": "https://image.tmdb.org/t/p/w500/b2qi5NxOwoxK67LPz0MjVwjRcFp.jpg"
+            },
+            {
+              "name": "卡倫·基斯·雷尼",
+              "char": "Dick",
+              "photo": "https://image.tmdb.org/t/p/w500/zOeA4IR4xYde2VlDsHZy2SoPZkc.jpg"
+            },
+            {
+              "name": "Stephen McHattie",
+              "char": "Dad",
+              "photo": "https://image.tmdb.org/t/p/w500/zqOwiEDXYM9AKQgHGJGeIp7QkPh.jpg"
+            },
+            {
+              "name": "Janet-Laine Green",
+              "char": "Mom",
+              "photo": "https://image.tmdb.org/t/p/w500/t3K2Wgb2eRhU88uMUL1pA5oQeiM.jpg"
+            },
+            {
+              "name": "Tony Nappo",
+              "char": "Officer Reid",
+              "photo": "https://image.tmdb.org/t/p/w500/eRcYYtMvLmypURncfQqVA43BZYD.jpg"
+            },
+            {
+              "name": "Janine Theriault",
+              "char": "Florence",
+              "photo": "https://image.tmdb.org/t/p/w500/8KfmGx4Ea1unuEum6cHXgowHBTy.jpg"
+            },
+            {
+              "name": "Tony Nardi",
+              "char": "Nicholas",
+              "photo": "https://image.tmdb.org/t/p/w500/s66hNNnM3eJ1KWsfxHXrVKN9WTg.jpg"
+            },
+            {
+              "name": "Katie Boland",
+              "char": "Sarah",
+              "photo": "https://image.tmdb.org/t/p/w500/9sT9105hOd8D0Oqn2Wo9EvRmXgj.jpg"
+            },
+            {
+              "name": "Dan Lett",
+              "char": "Danny Friedman",
+              "photo": "https://image.tmdb.org/t/p/w500/johOG5hLcJTIn47TzYYW9FN6TNp.jpg"
+            },
+            {
+              "name": "Sophia Walker",
+              "char": "Real Sophia",
+              "photo": "https://image.tmdb.org/t/p/w500/7zty9GbUssZD8vhjJzNLFoT4HyM.jpg"
+            },
+            {
+              "name": "Kevin Hanchard",
+              "char": "Dizzy Gillespie",
+              "photo": "https://image.tmdb.org/t/p/w500/fI4ohUgcQFUNBunvv75YtrkMuJi.jpg"
+            },
+            {
+              "name": "Drew Davis",
+              "char": "Beau",
+              "photo": "https://image.tmdb.org/t/p/w500/dnGGLwChFNJaRDEygvfMIPLiTOZ.jpg"
+            },
+            {
+              "name": "Charles Officer",
+              "char": "Bowling Alley Dealer",
+              "photo": "https://image.tmdb.org/t/p/w500/jRXRuBRkhVaB0cvkIlDBX739oTT.jpg"
+            },
+            {
+              "name": "Joe Cobden",
+              "char": "Actor Dick",
+              "photo": "https://image.tmdb.org/t/p/w500/aI26eGubA3kFhJQNoWt4gtQyviM.jpg"
+            },
+            {
+              "name": "Kedar Brown",
+              "char": "Miles Davis",
+              "photo": "https://image.tmdb.org/t/p/w500/cXqNZMy1hVPtGuJ86SoL33ejGOY.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Robert Budreau",
+              "job": "Director"
+            },
+            {
+              "name": "Robert Budreau",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 830129,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "Born to Be Blue",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/327528?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
       {
         "id": 1242372,
         "titleZh": "從二十一世紀安全撤離",
@@ -689,11 +2620,11 @@
         "crew": [
           {
             "name": "Ang Geck Geck",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "Ang Geck Geck",
-            "job": "Writer"
+            "job": "Director"
           }
         ],
         "budget": 0,
@@ -808,11 +2739,11 @@
           "crew": [
             {
               "name": "Ang Geck Geck",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "Ang Geck Geck",
-              "job": "Writer"
+              "job": "Director"
             }
           ],
           "budget": 0,
@@ -957,11 +2888,11 @@
         ],
         "crew": [
           {
-            "name": "Eleanor Wilson",
+            "name": "Alex Huston Fischer",
             "job": "Director"
           },
           {
-            "name": "Alex Huston Fischer",
+            "name": "Eleanor Wilson",
             "job": "Director"
           },
           {
@@ -1082,11 +3013,11 @@
           ],
           "crew": [
             {
-              "name": "Eleanor Wilson",
+              "name": "Alex Huston Fischer",
               "job": "Director"
             },
             {
-              "name": "Alex Huston Fischer",
+              "name": "Eleanor Wilson",
               "job": "Director"
             },
             {
@@ -1881,7 +3812,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-        "voteAverage": "7.4",
+        "voteAverage": "7.5",
         "genre": [
           "科幻",
           "劇情",
@@ -2028,7 +3959,7 @@
           "synopsis": "故事背景發生在保羅亞崔迪奪取帝國統治權的近二十年之後。如今已成為冷酷皇帝的保羅，在昔日盟友重現、可怕的新威脅接踵而至，而背叛的陰影更潛伏在每個角落之際，保羅必須面對他極權統治所帶來的後果。帝國崩塌的幻象與不幸身亡的愛人重現的交織景象不斷地困擾著保羅，將他捲入一場縝密又宏大的陰謀之中，而荃妮正是這重重謎團中的核心人物。隨著叛亂暗流湧動、強敵步步緊逼，保羅必須面對終極權力的真正代價，以及他摯愛之人的命運。",
           "poster": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "voteAverage": "7.4",
+          "voteAverage": "7.5",
           "trailerKey": "wY8n1ExAN-s",
           "imdbId": "tt31378509",
           "countries": [
@@ -4737,7 +6668,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/Y1wom3j2NMVufXNWsgpfN0kvpi.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-        "voteAverage": "6.9",
+        "voteAverage": "7.0",
         "genre": [
           "動畫",
           "奇幻",
@@ -4852,11 +6783,11 @@
         ],
         "crew": [
           {
-            "name": "Alessandro Carloni",
+            "name": "Erica Rivinoja",
             "job": "Screenplay"
           },
           {
-            "name": "Erica Rivinoja",
+            "name": "Alessandro Carloni",
             "job": "Screenplay"
           },
           {
@@ -4888,7 +6819,7 @@
           "synopsis": "延續蘇斯博士奇妙又異想天開的傳統，兒童名著《戴帽子的貓》首次以動畫長片的形式躍上大銀幕，這是一場史詩般的瘋狂冒險旅程，充滿創意點子、惡作劇與奇幻魔法。戴帽子的貓接下了迄今最艱鉅的任務：為蓋比和賽巴斯汀這對姊弟加油打氣。對這位闖禍精來說，這可能是他證明自己的最後機會……否則他就會失去他的魔法帽！",
           "poster": "https://image.tmdb.org/t/p/w500/Y1wom3j2NMVufXNWsgpfN0kvpi.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-          "voteAverage": "6.9",
+          "voteAverage": "7.0",
           "trailerKey": "L8j4Xmx7Nvs",
           "imdbId": "tt2321555",
           "countries": [
@@ -4979,11 +6910,11 @@
           ],
           "crew": [
             {
-              "name": "Alessandro Carloni",
+              "name": "Erica Rivinoja",
               "job": "Screenplay"
             },
             {
-              "name": "Erica Rivinoja",
+              "name": "Alessandro Carloni",
               "job": "Screenplay"
             },
             {
@@ -5072,16 +7003,16 @@
         ],
         "crew": [
           {
+            "name": "Elizabeth Morris",
+            "job": "Writer"
+          },
+          {
             "name": "Martin Owen",
             "job": "Director"
           },
           {
             "name": "伊卓瑞斯·艾巴",
             "job": "Director"
-          },
-          {
-            "name": "Vicki Sargent",
-            "job": "Writer"
           }
         ],
         "budget": 0,
@@ -5141,16 +7072,16 @@
           ],
           "crew": [
             {
+              "name": "Elizabeth Morris",
+              "job": "Writer"
+            },
+            {
               "name": "Martin Owen",
               "job": "Director"
             },
             {
               "name": "伊卓瑞斯·艾巴",
               "job": "Director"
-            },
-            {
-              "name": "Vicki Sargent",
-              "job": "Writer"
             }
           ],
           "budget": 0,
@@ -5190,13 +7121,13 @@
         "duration": 128,
         "synopsis": "1970年代，寄居紐約、屢屢碰壁的落魄演員席維斯史特龍，堅信自己不只是寫出拳擊手傳奇的人，更是註定要站上擂台的那個人——洛基。一無所有、女友莎夏即將臨盆，他卻把全部身家押上，面對製片公司砸下的天價酬勞，只要他交出劇本、讓出主角，史特龍一次次轉身說不。只為了「親自演出洛基」，這不只是他對命運下的戰帖，更是賭上人生的籌碼，只為一戰成名。",
         "imdb": "",
-        "rt": "86%",
+        "rt": "87%",
         "mc": "68",
         "ratingMeta": {
           "rt": {
             "source": "mdblist",
-            "votes": 237,
-            "lastChanged": "2026-12-18T13:52:43.254906+08:00"
+            "votes": 241,
+            "lastChanged": "2026-12-24T03:18:17.270206+08:00"
           },
           "mc": {
             "source": "mdblist",
@@ -6951,7 +8882,7 @@
         "twReleaseDateVerified": true,
         "poster": "https://image.tmdb.org/t/p/w500/7eOTFvo5gyXJIHVDURKorE6ERgU.jpg",
         "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/cZmOrIOkJ2SNfVdiO85dUbOAYnL.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/xMM0RE6WjfmZKtffj2JReMjNhDC.jpg",
         "voteAverage": "7.8",
         "genre": [
           "動畫",
@@ -7104,7 +9035,7 @@
           ],
           "synopsis": "故事接續動畫在第四季之後，自從烏野高中擊敗全國大賽第二輪的勁敵稻荷崎高中後，便將面對宿敵：「音駒高中」，儘管這兩支球隊經常在練習賽中對戰，卻從未在全國錦標賽中交手；烏野與音駒兩所高中的排球教練在年輕時便許下了在全國大賽一決雌雄的約定，卻始終未能如願，直至今日，終於迎來對戰的機會，這兩組最熟悉的對手，都將拼盡全力，打出一場精采且不能重來的宿命之戰。",
           "poster": "https://image.tmdb.org/t/p/w500/7eOTFvo5gyXJIHVDURKorE6ERgU.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/cZmOrIOkJ2SNfVdiO85dUbOAYnL.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/xMM0RE6WjfmZKtffj2JReMjNhDC.jpg",
           "voteAverage": "7.8",
           "trailerKey": "kLYbnRhjcQE",
           "imdbId": "tt30476486",
@@ -9166,13 +11097,13 @@
         "duration": 103,
         "synopsis": "個性衝動、行事不按牌理出牌的少女比莉，與謹慎小心的母親愛麗絲之間關係緊繃。當比莉意外釋放出隱藏的魔法能力後，被帶往一個神祕的魔法秘境，在那裡，她受到羽毛筆與魔法日誌的迎接。隨著這場充滿奇幻魔法的冒險展開，比莉逐漸揭開家族塵封已久的祕密，而這些祕密也可能徹底改變女巫魔法世界的未來。",
         "imdb": "",
-        "rt": "69%",
+        "rt": "68%",
         "mc": "57",
         "ratingMeta": {
           "rt": {
             "source": "mdblist",
-            "votes": 137,
-            "lastChanged": "2026-12-17T18:29:48.516607+08:00"
+            "votes": 138,
+            "lastChanged": "2026-12-24T03:18:17.270206+08:00"
           },
           "mc": {
             "source": "mdblist",
@@ -11661,16 +13592,16 @@
         ],
         "crew": [
           {
-            "name": "Manuel Bauer",
+            "name": "Barbara Miller",
+            "job": "Director"
+          },
+          {
+            "name": "Barbara Miller",
             "job": "Writer"
           },
           {
             "name": "Philip Delaquis",
             "job": "Director"
-          },
-          {
-            "name": "Philip Delaquis",
-            "job": "Writer"
           }
         ],
         "budget": 0,
@@ -11709,16 +13640,16 @@
           ],
           "crew": [
             {
-              "name": "Manuel Bauer",
+              "name": "Barbara Miller",
+              "job": "Director"
+            },
+            {
+              "name": "Barbara Miller",
               "job": "Writer"
             },
             {
               "name": "Philip Delaquis",
               "job": "Director"
-            },
-            {
-              "name": "Philip Delaquis",
-              "job": "Writer"
             }
           ],
           "budget": 0,
@@ -12393,11 +14324,11 @@
             "job": "Director"
           },
           {
-            "name": "Zhu Sujin",
+            "name": "姜文",
             "job": "Screenplay"
           },
           {
-            "name": "姜文",
+            "name": "Li Bukong",
             "job": "Screenplay"
           }
         ],
@@ -12530,11 +14461,11 @@
               "job": "Director"
             },
             {
-              "name": "Zhu Sujin",
+              "name": "姜文",
               "job": "Screenplay"
             },
             {
-              "name": "姜文",
+              "name": "Li Bukong",
               "job": "Screenplay"
             }
           ],
@@ -12643,7 +14574,7 @@
           {
             "name": "आलिया भट्ट",
             "char": "Sita",
-            "photo": "https://image.tmdb.org/t/p/w500/lAgBZgHKTo6amIO9CfNxUbm1usH.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/ifxfTcn81AD0z0Zaq0MqBG1f4QQ.jpg"
           },
           {
             "name": "Samuthirakani",
@@ -12694,11 +14625,11 @@
         "crew": [
           {
             "name": "ఎస్.ఎస్. రాజమౌళి",
-            "job": "Screenplay"
+            "job": "Director"
           },
           {
             "name": "ఎస్.ఎస్. రాజమౌళి",
-            "job": "Director"
+            "job": "Screenplay"
           }
         ],
         "budget": 69000000,
@@ -12771,7 +14702,7 @@
             {
               "name": "आलिया भट्ट",
               "char": "Sita",
-              "photo": "https://image.tmdb.org/t/p/w500/lAgBZgHKTo6amIO9CfNxUbm1usH.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/ifxfTcn81AD0z0Zaq0MqBG1f4QQ.jpg"
             },
             {
               "name": "Samuthirakani",
@@ -12822,11 +14753,11 @@
           "crew": [
             {
               "name": "ఎస్.ఎస్. రాజమౌళి",
-              "job": "Screenplay"
+              "job": "Director"
             },
             {
               "name": "ఎస్.ఎస్. రాజమౌళి",
-              "job": "Director"
+              "job": "Screenplay"
             }
           ],
           "budget": 69000000,
@@ -13485,7 +15416,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/n7hXlfOT1bJa3USzGFICRq9nTgb.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/wSM9pIhulPQpKZ26HYkwkYvy6OF.jpg",
-        "voteAverage": "6.6",
+        "voteAverage": "6.7",
         "genre": [
           "劇情",
           "歷史",
@@ -13617,7 +15548,7 @@
           "synopsis": "1835年的巴黎，25歲的蕭邦早已是風靡上流社會的超級巨星。貴族為他傾倒，法國國王邀他演奏，巴黎最時髦的派對少不了他的身影，堪稱夜生活之王。白天授課、創作，夜晚流連沙龍與宴會，在愛情、友情與名流生活間恣意穿梭。即使疾病逐漸侵蝕身體，他仍以幽默掩飾脆弱，拒絕停下腳步，在生命倒數中寫下一首首傳世之作，直到終於明白，音樂才是他無法割捨的愛。",
           "poster": "https://image.tmdb.org/t/p/w500/n7hXlfOT1bJa3USzGFICRq9nTgb.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/wSM9pIhulPQpKZ26HYkwkYvy6OF.jpg",
-          "voteAverage": "6.6",
+          "voteAverage": "6.7",
           "trailerKey": "R2flZg5WIxc",
           "imdbId": "tt33305572",
           "countries": [
@@ -14746,1668 +16677,6 @@
       }
     ],
     "soon": [
-      {
-        "id": 72592,
-        "titleZh": "蜂蜜幸運草",
-        "titleEn": "ハチミツとクローバー",
-        "releaseDate": "2026-12-24",
-        "releaseYear": "2006",
-        "isRerelease": true,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-24",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/k6kpTzNzDPAMzWXO8RAGE0yPjE0.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/kgPifmAKtvh16YFJ6RIOjYfwkya.jpg",
-        "voteAverage": "6.4",
-        "genre": [
-          "劇情",
-          "愛情"
-        ],
-        "duration": 117,
-        "synopsis": "單純善良的美術大學生的竹本佑太（櫻井翔 飾），對藝術天才的美少女花本育（蒼井優 飾）一見鍾情，墜入情網卻不自知。同時，竹本的室友森田忍（伊勢谷友介 飾）也愛上了小育陷入情網，但三人卻未察覺彼此的心意。  另一方面，室友真山巧（加藤亮 飾）對打工的上司，建築設計師理花（西田尚美 飾）念念不忘，但理花卻難以外懷亡夫身影，而真山又逐漸意識到義無反顧愛著自己的女孩山田亞弓（關惠美 飾）。二段三角戀情，在作者清新畫風下，深深描繪出青春苦澀的愛戀，淡淡詩意動人表現出主角們獨白、對人生的迷惘與抉澤。",
-        "imdb": "6.4",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 947,
-            "lastChanged": "2026-12-10T11:33:13.223467+08:00"
-          }
-        },
-        "trailerKey": "JS64kDfCeAs",
-        "cast": [
-          {
-            "name": "櫻井翔",
-            "char": "Takemoto",
-            "photo": "https://image.tmdb.org/t/p/w500/iHvsa03lXtdqObTAagb9sYUH8bi.jpg"
-          },
-          {
-            "name": "蒼井優",
-            "char": "Hagu",
-            "photo": "https://image.tmdb.org/t/p/w500/xxZuHK0Be3caq3iTe03rbfzC5xB.jpg"
-          },
-          {
-            "name": "伊勢谷友介",
-            "char": "Morita",
-            "photo": "https://image.tmdb.org/t/p/w500/Api6CNgxMxoR4BBmvwptZeDfoeQ.jpg"
-          },
-          {
-            "name": "加瀬亮",
-            "char": "Mayama",
-            "photo": "https://image.tmdb.org/t/p/w500/9Iq3R0mnMUDMyG6LyfTZfKr3nS5.jpg"
-          },
-          {
-            "name": "関めぐみ",
-            "char": "Ayumi",
-            "photo": "https://image.tmdb.org/t/p/w500/d7tUmgv7yu33HwYVFzmGfiBCC9f.jpg"
-          },
-          {
-            "name": "堺雅人",
-            "char": "Shuji Hanamoto",
-            "photo": "https://image.tmdb.org/t/p/w500/qWylwebPgcOOM3pWHBesGU1MLGZ.jpg"
-          },
-          {
-            "name": "西田尚美",
-            "char": "Rika Harada",
-            "photo": "https://image.tmdb.org/t/p/w500/oO9MWTZfBOKpFPuwWMiHFH9ksDJ.jpg"
-          },
-          {
-            "name": "銀粉蝶",
-            "char": "Koda",
-            "photo": "https://image.tmdb.org/t/p/w500/4aLCMCO6ZIkz3imrXPI61xPXc1M.jpg"
-          },
-          {
-            "name": "浜野謙太",
-            "char": "Student",
-            "photo": "https://image.tmdb.org/t/p/w500/8wR9WGtXeGUXH72LZCCawfEpD8X.jpg"
-          },
-          {
-            "name": "春田純一",
-            "char": "Policeman",
-            "photo": "https://image.tmdb.org/t/p/w500/smHSIUXvYA0AUZJdjp3kguiXu2O.jpg"
-          },
-          {
-            "name": "堀部圭亮",
-            "char": "Ruiji Fujiwara",
-            "photo": "https://image.tmdb.org/t/p/w500/hhAuwFb6AoAGsDufXljk6oZV6Hf.jpg"
-          },
-          {
-            "name": "池田鉄洋",
-            "char": "Designer",
-            "photo": "https://image.tmdb.org/t/p/w500/yoXLDLGJFgnJP4HlvXbEJbMJSSK.jpg"
-          },
-          {
-            "name": "Kei Majima",
-            "char": "",
-            "photo": null
-          },
-          {
-            "name": "宮崎吐夢",
-            "char": "Mario Fujiwara",
-            "photo": "https://image.tmdb.org/t/p/w500/8znS047dcraqqWOl4i2FvZze15r.jpg"
-          },
-          {
-            "name": "中村獅童",
-            "char": "Repairer",
-            "photo": "https://image.tmdb.org/t/p/w500/dMyf8ZoHD5xkld66h8bEw9QgQZI.jpg"
-          },
-          {
-            "name": "清水ゆみ",
-            "char": "Reporter",
-            "photo": "https://image.tmdb.org/t/p/w500/wnzwEntjFfP3tkYLJLCR2DirLP1.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "河原雅彦",
-            "job": "Screenplay"
-          },
-          {
-            "name": "高田雅博",
-            "job": "Director"
-          },
-          {
-            "name": "高田雅博",
-            "job": "Screenplay"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "ハチミツとクローバー",
-        "platforms": [],
-        "popularity": 1.418,
-        "imdbId": "tt0810400",
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 117,
-          "genres": [
-            "劇情",
-            "愛情"
-          ],
-          "synopsis": "單純善良的美術大學生的竹本佑太（櫻井翔 飾），對藝術天才的美少女花本育（蒼井優 飾）一見鍾情，墜入情網卻不自知。同時，竹本的室友森田忍（伊勢谷友介 飾）也愛上了小育陷入情網，但三人卻未察覺彼此的心意。  另一方面，室友真山巧（加藤亮 飾）對打工的上司，建築設計師理花（西田尚美 飾）念念不忘，但理花卻難以外懷亡夫身影，而真山又逐漸意識到義無反顧愛著自己的女孩山田亞弓（關惠美 飾）。二段三角戀情，在作者清新畫風下，深深描繪出青春苦澀的愛戀，淡淡詩意動人表現出主角們獨白、對人生的迷惘與抉澤。",
-          "poster": "https://image.tmdb.org/t/p/w500/k6kpTzNzDPAMzWXO8RAGE0yPjE0.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/kgPifmAKtvh16YFJ6RIOjYfwkya.jpg",
-          "voteAverage": "6.4",
-          "trailerKey": "JS64kDfCeAs",
-          "imdbId": "tt0810400",
-          "countries": [
-            "Japan"
-          ],
-          "cast": [
-            {
-              "name": "櫻井翔",
-              "char": "Takemoto",
-              "photo": "https://image.tmdb.org/t/p/w500/iHvsa03lXtdqObTAagb9sYUH8bi.jpg"
-            },
-            {
-              "name": "蒼井優",
-              "char": "Hagu",
-              "photo": "https://image.tmdb.org/t/p/w500/xxZuHK0Be3caq3iTe03rbfzC5xB.jpg"
-            },
-            {
-              "name": "伊勢谷友介",
-              "char": "Morita",
-              "photo": "https://image.tmdb.org/t/p/w500/Api6CNgxMxoR4BBmvwptZeDfoeQ.jpg"
-            },
-            {
-              "name": "加瀬亮",
-              "char": "Mayama",
-              "photo": "https://image.tmdb.org/t/p/w500/9Iq3R0mnMUDMyG6LyfTZfKr3nS5.jpg"
-            },
-            {
-              "name": "関めぐみ",
-              "char": "Ayumi",
-              "photo": "https://image.tmdb.org/t/p/w500/d7tUmgv7yu33HwYVFzmGfiBCC9f.jpg"
-            },
-            {
-              "name": "堺雅人",
-              "char": "Shuji Hanamoto",
-              "photo": "https://image.tmdb.org/t/p/w500/qWylwebPgcOOM3pWHBesGU1MLGZ.jpg"
-            },
-            {
-              "name": "西田尚美",
-              "char": "Rika Harada",
-              "photo": "https://image.tmdb.org/t/p/w500/oO9MWTZfBOKpFPuwWMiHFH9ksDJ.jpg"
-            },
-            {
-              "name": "銀粉蝶",
-              "char": "Koda",
-              "photo": "https://image.tmdb.org/t/p/w500/4aLCMCO6ZIkz3imrXPI61xPXc1M.jpg"
-            },
-            {
-              "name": "浜野謙太",
-              "char": "Student",
-              "photo": "https://image.tmdb.org/t/p/w500/8wR9WGtXeGUXH72LZCCawfEpD8X.jpg"
-            },
-            {
-              "name": "春田純一",
-              "char": "Policeman",
-              "photo": "https://image.tmdb.org/t/p/w500/smHSIUXvYA0AUZJdjp3kguiXu2O.jpg"
-            },
-            {
-              "name": "堀部圭亮",
-              "char": "Ruiji Fujiwara",
-              "photo": "https://image.tmdb.org/t/p/w500/hhAuwFb6AoAGsDufXljk6oZV6Hf.jpg"
-            },
-            {
-              "name": "池田鉄洋",
-              "char": "Designer",
-              "photo": "https://image.tmdb.org/t/p/w500/yoXLDLGJFgnJP4HlvXbEJbMJSSK.jpg"
-            },
-            {
-              "name": "Kei Majima",
-              "char": "",
-              "photo": null
-            },
-            {
-              "name": "宮崎吐夢",
-              "char": "Mario Fujiwara",
-              "photo": "https://image.tmdb.org/t/p/w500/8znS047dcraqqWOl4i2FvZze15r.jpg"
-            },
-            {
-              "name": "中村獅童",
-              "char": "Repairer",
-              "photo": "https://image.tmdb.org/t/p/w500/dMyf8ZoHD5xkld66h8bEw9QgQZI.jpg"
-            },
-            {
-              "name": "清水ゆみ",
-              "char": "Reporter",
-              "photo": "https://image.tmdb.org/t/p/w500/wnzwEntjFfP3tkYLJLCR2DirLP1.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "河原雅彦",
-              "job": "Screenplay"
-            },
-            {
-              "name": "高田雅博",
-              "job": "Director"
-            },
-            {
-              "name": "高田雅博",
-              "job": "Screenplay"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "ハチミツとクローバー",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/72592?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 748681,
-        "titleZh": "滄海琴聲",
-        "titleEn": "The Violinist",
-        "releaseDate": "2026-12-24",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-24",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/dG51FRqb7aPtkfXrcPlPhRP7E3a.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/cM880xhKvr8vp7nfacFi8g6wWkG.jpg",
-        "voteAverage": "7.0",
-        "genre": [
-          "動畫",
-          "歷史",
-          "音樂",
-          "劇情"
-        ],
-        "duration": 114,
-        "synopsis": "一張泛黃的舊照片，掀開塵封80年的南洋記憶。1930年代英殖時期的新加坡，生於優渥世家的少女李菲終日與琴為伴，流瀉的樂音敲開了僕役養子阿凱的心扉。兩個年輕人因小提琴相知相惜，並共同譜寫出專屬於彼此的一首祕密樂章。無奈戰火驟至、鐵蹄踏碎南洋，無情的硝煙硬生生拆散了這對音樂知音……",
-        "imdb": "",
-        "rt": "88%",
-        "mc": "",
-        "ratingMeta": {
-          "rt": {
-            "source": "omdb",
-            "votes": 0,
-            "lastChanged": "2026-12-16T19:55:46.103513+08:00"
-          }
-        },
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "Tan Kheng Hua",
-            "char": "Fei (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/nxPhGMhjlHt9J1Iu33z2YTsSWxj.jpg"
-          },
-          {
-            "name": "田邊和也",
-            "char": "Takeshi Inoue (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/HaSwo4Yp8x1VtYU54UoeDvUfG4.jpg"
-          },
-          {
-            "name": "Adrian Pang",
-            "char": "Lim Bo Seng (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/vxM7U4FhzcZqAW6Sx5Lg1iehXYS.jpg"
-          },
-          {
-            "name": "Ayden Sng",
-            "char": "Kai (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/53YYrofxpMInmYhUXjRuw0umQGq.jpg"
-          },
-          {
-            "name": "安立奎·艾塞",
-            "char": "Hugo (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/1lACQepfukuZ0l6FnUpMO03WxcJ.jpg"
-          },
-          {
-            "name": "Fang Rong Foo",
-            "char": "Young Fei (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/vCjTRlssuf9FqbaSQ6TUkM0uct.jpg"
-          },
-          {
-            "name": "Inma Sancho",
-            "char": "Young Kai (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/cc8FCIQwzcFWyEkRQH1kZUFaYKF.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "Ervin Han",
-            "job": "Director"
-          },
-          {
-            "name": "Raúl García",
-            "job": "Director"
-          },
-          {
-            "name": "Ervin Han",
-            "job": "Screenplay"
-          }
-        ],
-        "budget": 0,
-        "revenue": 23499,
-        "status": "Released",
-        "origLang": "en",
-        "origTitle": "The Violinist",
-        "platforms": [],
-        "popularity": 2.1285,
-        "imdbId": "tt30388264",
-        "countries": [
-          "Singapore",
-          "Spain",
-          "Italy",
-          "Colombia",
-          "Malaysia",
-          "Canada"
-        ],
-        "detail": {
-          "duration": 114,
-          "genres": [
-            "動畫",
-            "歷史",
-            "音樂",
-            "劇情"
-          ],
-          "synopsis": "一張泛黃的舊照片，掀開塵封80年的南洋記憶。1930年代英殖時期的新加坡，生於優渥世家的少女李菲終日與琴為伴，流瀉的樂音敲開了僕役養子阿凱的心扉。兩個年輕人因小提琴相知相惜，並共同譜寫出專屬於彼此的一首祕密樂章。無奈戰火驟至、鐵蹄踏碎南洋，無情的硝煙硬生生拆散了這對音樂知音……",
-          "poster": "https://image.tmdb.org/t/p/w500/dG51FRqb7aPtkfXrcPlPhRP7E3a.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/cM880xhKvr8vp7nfacFi8g6wWkG.jpg",
-          "voteAverage": "7.0",
-          "trailerKey": null,
-          "imdbId": "tt30388264",
-          "countries": [
-            "Singapore",
-            "Spain",
-            "Italy",
-            "Colombia",
-            "Malaysia",
-            "Canada"
-          ],
-          "cast": [
-            {
-              "name": "Tan Kheng Hua",
-              "char": "Fei (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/nxPhGMhjlHt9J1Iu33z2YTsSWxj.jpg"
-            },
-            {
-              "name": "田邊和也",
-              "char": "Takeshi Inoue (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/HaSwo4Yp8x1VtYU54UoeDvUfG4.jpg"
-            },
-            {
-              "name": "Adrian Pang",
-              "char": "Lim Bo Seng (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/vxM7U4FhzcZqAW6Sx5Lg1iehXYS.jpg"
-            },
-            {
-              "name": "Ayden Sng",
-              "char": "Kai (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/53YYrofxpMInmYhUXjRuw0umQGq.jpg"
-            },
-            {
-              "name": "安立奎·艾塞",
-              "char": "Hugo (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/1lACQepfukuZ0l6FnUpMO03WxcJ.jpg"
-            },
-            {
-              "name": "Fang Rong Foo",
-              "char": "Young Fei (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/vCjTRlssuf9FqbaSQ6TUkM0uct.jpg"
-            },
-            {
-              "name": "Inma Sancho",
-              "char": "Young Kai (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/cc8FCIQwzcFWyEkRQH1kZUFaYKF.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "Ervin Han",
-              "job": "Director"
-            },
-            {
-              "name": "Raúl García",
-              "job": "Director"
-            },
-            {
-              "name": "Ervin Han",
-              "job": "Screenplay"
-            }
-          ],
-          "budget": 0,
-          "revenue": 23499,
-          "status": "Released",
-          "origLang": "en",
-          "origTitle": "The Violinist",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/748681?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1061771,
-        "titleZh": "鼠門秀",
-        "titleEn": "Decorado",
-        "releaseDate": "2026-12-24",
-        "releaseYear": "2025",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-24",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/zycRusha7tRe4s3N9ZTAr53Tfn2.jpg",
-        "voteAverage": "6.8",
-        "genre": [
-          "動畫",
-          "喜劇",
-          "奇幻"
-        ],
-        "duration": 95,
-        "synopsis": "長期失業的阿諾頹廢終日，覺得這世界越看越不對勁。他懷疑周遭一切其實全是精心編排的假象，自己的人生也只是被操弄的爛戲一場，而幕後黑手鐵定是那勢力無孔不入的巨無霸財團！他不禁揣想，醫生叮囑他日日服用的精神藥物，是否根本是迷魂維穩用的藍藥丸？在嚴禁擅闖的死亡森林外頭，會不會存在著自由和真相？橫豎已被社會鐵拳砸到血肉模糊，阿諾決心展開逃亡，看看發瘋的究竟是他，還是這該死的鬼地方。",
-        "imdb": "",
-        "rt": "89%",
-        "mc": "70",
-        "ratingMeta": {
-          "rt": {
-            "source": "mdblist",
-            "votes": 28,
-            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
-          },
-          "mc": {
-            "source": "mdblist",
-            "votes": 5,
-            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
-          }
-        },
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "Asier Hormaza",
-            "char": "Arnold (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/lPrRAuFRZpiHlXuYhxYF26BiDAE.jpg"
-          },
-          {
-            "name": "Aintzane Gamiz",
-            "char": "María (voice)",
-            "photo": null
-          },
-          {
-            "name": "Kandido Uranga",
-            "char": "Búho Gigante / Ermitaño (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/wbI5XwwzaqxcxctuqNMHG3Qecmr.jpg"
-          },
-          {
-            "name": "Mikel Garmendia",
-            "char": "Capataz/Gato Carcelero 1/Setita 1/Voz Off (voice)",
-            "photo": null
-          },
-          {
-            "name": "José Felipe Auzmendi",
-            "char": "Carlos/Demonio/Médico/Policía 4 (voice)",
-            "photo": null
-          },
-          {
-            "name": "Ander Vildosola",
-            "char": "Fantasma Ramiro/Paloma Mensajera/Ramiro (voice)",
-            "photo": null
-          },
-          {
-            "name": "Nagore Irizar",
-            "char": "Gatita/Hurona/Jenny/Sara/Setita 2 (voice)",
-            "photo": null
-          },
-          {
-            "name": "Arkaitz Gartziandia",
-            "char": "Gato Carcelero 2/Policía 2/Señor Hurón (voice)",
-            "photo": null
-          },
-          {
-            "name": "Marga Altolaguirre",
-            "char": "Gertrudis/Madre de María/Paloma/Pippo/Señora Cerdo/Señora Gato/Señora Osezno/Sirena (voice)",
-            "photo": null
-          },
-          {
-            "name": "Iñaki Beraetxe",
-            "char": "Gregorio (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/6gpmLxIUOm3IGqdc7Me3abza5j0.jpg"
-          },
-          {
-            "name": "Aintzane Crujeiras",
-            "char": "Hada Depresión/Setita 3 (voice)",
-            "photo": null
-          },
-          {
-            "name": "Ramón Zalakain",
-            "char": "Jefe Seta (voice)",
-            "photo": null
-          },
-          {
-            "name": "Ana Lemos",
-            "char": "Micaela (voice) (as Ana Lemos Correa)",
-            "photo": null
-          },
-          {
-            "name": "Joseba Sacristán",
-            "char": "Narrador/Policía 3/Preso Cerdo/Señor Cerdo/Señor Osezno (voice) (as Joseba Sakistrán)",
-            "photo": null
-          },
-          {
-            "name": "Alberto Vázquez",
-            "char": "Pato Roni (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/juyy2VQPF7dPIbLlg29xLyzTFRg.jpg"
-          },
-          {
-            "name": "Xabier Yabar",
-            "char": "Policía 1 (voice)",
-            "photo": null
-          }
-        ],
-        "crew": [
-          {
-            "name": "Alberto Vázquez",
-            "job": "Director"
-          },
-          {
-            "name": "Alberto Vázquez",
-            "job": "Writer"
-          },
-          {
-            "name": "F. Xavier Manuel",
-            "job": "Writer"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "es",
-        "origTitle": "Decorado",
-        "platforms": [],
-        "popularity": 1.3179,
-        "imdbId": "tt26923383",
-        "countries": [
-          "Spain"
-        ],
-        "detail": {
-          "duration": 95,
-          "genres": [
-            "動畫",
-            "喜劇",
-            "奇幻"
-          ],
-          "synopsis": "長期失業的阿諾頹廢終日，覺得這世界越看越不對勁。他懷疑周遭一切其實全是精心編排的假象，自己的人生也只是被操弄的爛戲一場，而幕後黑手鐵定是那勢力無孔不入的巨無霸財團！他不禁揣想，醫生叮囑他日日服用的精神藥物，是否根本是迷魂維穩用的藍藥丸？在嚴禁擅闖的死亡森林外頭，會不會存在著自由和真相？橫豎已被社會鐵拳砸到血肉模糊，阿諾決心展開逃亡，看看發瘋的究竟是他，還是這該死的鬼地方。",
-          "poster": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/zycRusha7tRe4s3N9ZTAr53Tfn2.jpg",
-          "voteAverage": "6.8",
-          "trailerKey": null,
-          "imdbId": "tt26923383",
-          "countries": [
-            "Spain"
-          ],
-          "cast": [
-            {
-              "name": "Asier Hormaza",
-              "char": "Arnold (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/lPrRAuFRZpiHlXuYhxYF26BiDAE.jpg"
-            },
-            {
-              "name": "Aintzane Gamiz",
-              "char": "María (voice)",
-              "photo": null
-            },
-            {
-              "name": "Kandido Uranga",
-              "char": "Búho Gigante / Ermitaño (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/wbI5XwwzaqxcxctuqNMHG3Qecmr.jpg"
-            },
-            {
-              "name": "Mikel Garmendia",
-              "char": "Capataz/Gato Carcelero 1/Setita 1/Voz Off (voice)",
-              "photo": null
-            },
-            {
-              "name": "José Felipe Auzmendi",
-              "char": "Carlos/Demonio/Médico/Policía 4 (voice)",
-              "photo": null
-            },
-            {
-              "name": "Ander Vildosola",
-              "char": "Fantasma Ramiro/Paloma Mensajera/Ramiro (voice)",
-              "photo": null
-            },
-            {
-              "name": "Nagore Irizar",
-              "char": "Gatita/Hurona/Jenny/Sara/Setita 2 (voice)",
-              "photo": null
-            },
-            {
-              "name": "Arkaitz Gartziandia",
-              "char": "Gato Carcelero 2/Policía 2/Señor Hurón (voice)",
-              "photo": null
-            },
-            {
-              "name": "Marga Altolaguirre",
-              "char": "Gertrudis/Madre de María/Paloma/Pippo/Señora Cerdo/Señora Gato/Señora Osezno/Sirena (voice)",
-              "photo": null
-            },
-            {
-              "name": "Iñaki Beraetxe",
-              "char": "Gregorio (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/6gpmLxIUOm3IGqdc7Me3abza5j0.jpg"
-            },
-            {
-              "name": "Aintzane Crujeiras",
-              "char": "Hada Depresión/Setita 3 (voice)",
-              "photo": null
-            },
-            {
-              "name": "Ramón Zalakain",
-              "char": "Jefe Seta (voice)",
-              "photo": null
-            },
-            {
-              "name": "Ana Lemos",
-              "char": "Micaela (voice) (as Ana Lemos Correa)",
-              "photo": null
-            },
-            {
-              "name": "Joseba Sacristán",
-              "char": "Narrador/Policía 3/Preso Cerdo/Señor Cerdo/Señor Osezno (voice) (as Joseba Sakistrán)",
-              "photo": null
-            },
-            {
-              "name": "Alberto Vázquez",
-              "char": "Pato Roni (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/juyy2VQPF7dPIbLlg29xLyzTFRg.jpg"
-            },
-            {
-              "name": "Xabier Yabar",
-              "char": "Policía 1 (voice)",
-              "photo": null
-            }
-          ],
-          "crew": [
-            {
-              "name": "Alberto Vázquez",
-              "job": "Director"
-            },
-            {
-              "name": "Alberto Vázquez",
-              "job": "Writer"
-            },
-            {
-              "name": "F. Xavier Manuel",
-              "job": "Writer"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "es",
-          "origTitle": "Decorado",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1061771?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1263904,
-        "titleZh": "鬼夜班",
-        "titleEn": "Monster Pabrik Rambut",
-        "releaseDate": "2026-12-24",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-24",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/ha0niWkYQp7G3PhLxy5eiYijGlL.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/m7pUxa1AaXjuvpFJsb4hvB25Lv.jpg",
-        "voteAverage": "7.0",
-        "genre": [
-          "恐怖",
-          "奇幻"
-        ],
-        "duration": 96,
-        "synopsis": "普特里的母親因為日夜操勞、數日未眠而過世，但工廠老闆馬里亞帝宣稱她是自殺身亡。剛開始普特里信以為真，但她的妹妹伊達卻認為母親的死因是遭到鬼魂附身。為了找出母親死亡的真相，普特里決定效法母親，連續好幾天不眠不休的加班，希望可以親眼見到那個佔據母親身體的黑影……",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": "TNsotrRXxJ0",
-        "cast": [
-          {
-            "name": "Rachel Amanda",
-            "char": "Putri",
-            "photo": "https://image.tmdb.org/t/p/w500/c2Ts2WgLSUUZV6xTmptKruPhQNW.jpg"
-          },
-          {
-            "name": "Lutesha",
-            "char": "Ida",
-            "photo": "https://image.tmdb.org/t/p/w500/aSfXpXNbYlYh0tELg3kSK6BJPyl.jpg"
-          },
-          {
-            "name": "Iqbaal Ramadhan",
-            "char": "Bona",
-            "photo": "https://image.tmdb.org/t/p/w500/AoETtoy7K04cRCtPrGBKTQjJ6BV.jpg"
-          },
-          {
-            "name": "Didik Nini Thowok",
-            "char": "Maryati",
-            "photo": "https://image.tmdb.org/t/p/w500/yG7hzSctHgVFge6t9t3fFT2Uv2V.jpg"
-          },
-          {
-            "name": "Sal Priadi",
-            "char": "Rudi",
-            "photo": "https://image.tmdb.org/t/p/w500/uusnkaPJFsmLNhlCP3THvv8fp4G.jpg"
-          },
-          {
-            "name": "Kev",
-            "char": "Tohar",
-            "photo": "https://image.tmdb.org/t/p/w500/51PEKhcwYkM5GyXUsjgHOAYnfve.jpg"
-          },
-          {
-            "name": "Alit Aryani Willems",
-            "char": "Mrs. Sri",
-            "photo": "https://image.tmdb.org/t/p/w500/rlsS6qehWDVl1ahXPmFJ46SR165.jpg"
-          },
-          {
-            "name": "Ricky Cemor",
-            "char": "Soni",
-            "photo": null
-          },
-          {
-            "name": "Kaluna",
-            "char": "Mimi",
-            "photo": null
-          },
-          {
-            "name": "Yeri Mulyono",
-            "char": "Abbas",
-            "photo": null
-          },
-          {
-            "name": "Moh. Hariyanto",
-            "char": "Mrs. Ajeng",
-            "photo": null
-          },
-          {
-            "name": "Azrina Shafana",
-            "char": "Little Maryati",
-            "photo": null
-          },
-          {
-            "name": "Adinda Vega",
-            "char": "Little Maryati's Mother",
-            "photo": null
-          },
-          {
-            "name": "Hari Haryadi",
-            "char": "Cleaning Service",
-            "photo": null
-          },
-          {
-            "name": "Lisa",
-            "char": "Cleaning Service",
-            "photo": null
-          },
-          {
-            "name": "Albert",
-            "char": "Medic",
-            "photo": null
-          }
-        ],
-        "crew": [
-          {
-            "name": "Edwin",
-            "job": "Director"
-          },
-          {
-            "name": "Eka Kurniawan",
-            "job": "Writer"
-          },
-          {
-            "name": "Edwin",
-            "job": "Writer"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "id",
-        "origTitle": "Monster Pabrik Rambut",
-        "platforms": [],
-        "popularity": 0.8676,
-        "imdbId": "tt34663597",
-        "countries": [
-          "Indonesia",
-          "Japan",
-          "Singapore",
-          "Germany",
-          "France"
-        ],
-        "detail": {
-          "duration": 96,
-          "genres": [
-            "恐怖",
-            "奇幻"
-          ],
-          "synopsis": "普特里的母親因為日夜操勞、數日未眠而過世，但工廠老闆馬里亞帝宣稱她是自殺身亡。剛開始普特里信以為真，但她的妹妹伊達卻認為母親的死因是遭到鬼魂附身。為了找出母親死亡的真相，普特里決定效法母親，連續好幾天不眠不休的加班，希望可以親眼見到那個佔據母親身體的黑影……",
-          "poster": "https://image.tmdb.org/t/p/w500/ha0niWkYQp7G3PhLxy5eiYijGlL.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/m7pUxa1AaXjuvpFJsb4hvB25Lv.jpg",
-          "voteAverage": "7.0",
-          "trailerKey": "TNsotrRXxJ0",
-          "imdbId": "tt34663597",
-          "countries": [
-            "Indonesia",
-            "Japan",
-            "Singapore",
-            "Germany",
-            "France"
-          ],
-          "cast": [
-            {
-              "name": "Rachel Amanda",
-              "char": "Putri",
-              "photo": "https://image.tmdb.org/t/p/w500/c2Ts2WgLSUUZV6xTmptKruPhQNW.jpg"
-            },
-            {
-              "name": "Lutesha",
-              "char": "Ida",
-              "photo": "https://image.tmdb.org/t/p/w500/aSfXpXNbYlYh0tELg3kSK6BJPyl.jpg"
-            },
-            {
-              "name": "Iqbaal Ramadhan",
-              "char": "Bona",
-              "photo": "https://image.tmdb.org/t/p/w500/AoETtoy7K04cRCtPrGBKTQjJ6BV.jpg"
-            },
-            {
-              "name": "Didik Nini Thowok",
-              "char": "Maryati",
-              "photo": "https://image.tmdb.org/t/p/w500/yG7hzSctHgVFge6t9t3fFT2Uv2V.jpg"
-            },
-            {
-              "name": "Sal Priadi",
-              "char": "Rudi",
-              "photo": "https://image.tmdb.org/t/p/w500/uusnkaPJFsmLNhlCP3THvv8fp4G.jpg"
-            },
-            {
-              "name": "Kev",
-              "char": "Tohar",
-              "photo": "https://image.tmdb.org/t/p/w500/51PEKhcwYkM5GyXUsjgHOAYnfve.jpg"
-            },
-            {
-              "name": "Alit Aryani Willems",
-              "char": "Mrs. Sri",
-              "photo": "https://image.tmdb.org/t/p/w500/rlsS6qehWDVl1ahXPmFJ46SR165.jpg"
-            },
-            {
-              "name": "Ricky Cemor",
-              "char": "Soni",
-              "photo": null
-            },
-            {
-              "name": "Kaluna",
-              "char": "Mimi",
-              "photo": null
-            },
-            {
-              "name": "Yeri Mulyono",
-              "char": "Abbas",
-              "photo": null
-            },
-            {
-              "name": "Moh. Hariyanto",
-              "char": "Mrs. Ajeng",
-              "photo": null
-            },
-            {
-              "name": "Azrina Shafana",
-              "char": "Little Maryati",
-              "photo": null
-            },
-            {
-              "name": "Adinda Vega",
-              "char": "Little Maryati's Mother",
-              "photo": null
-            },
-            {
-              "name": "Hari Haryadi",
-              "char": "Cleaning Service",
-              "photo": null
-            },
-            {
-              "name": "Lisa",
-              "char": "Cleaning Service",
-              "photo": null
-            },
-            {
-              "name": "Albert",
-              "char": "Medic",
-              "photo": null
-            }
-          ],
-          "crew": [
-            {
-              "name": "Edwin",
-              "job": "Director"
-            },
-            {
-              "name": "Eka Kurniawan",
-              "job": "Writer"
-            },
-            {
-              "name": "Edwin",
-              "job": "Writer"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "id",
-          "origTitle": "Monster Pabrik Rambut",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1263904?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1442211,
-        "titleZh": "狂風呼嘯之地",
-        "titleEn": "Balandrau, vent salvatge",
-        "releaseDate": "2026-12-24",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-24",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/6lTDLujFmncoKG3tQUtvGoj9TnG.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/jU3R3buyT08P7jTnLy8RYYdQqoh.jpg",
-        "voteAverage": "7.0",
-        "genre": [
-          "劇情"
-        ],
-        "duration": 106,
-        "synopsis": "改編自2000年震驚西班牙的庇里牛斯山脈真實山難事件。2000年12月30日，一群好友為迎接新年的到來，相約攀登西班牙加泰隆尼亞庇里牛斯山脈、海拔約2,500公尺的巴蘭德勞山。原本陽光普照、風景如畫的冬日旅程，卻在短短幾分鐘內化為一場無法逃離的噩夢。毫無預警的猛烈暴風雪席捲山區，狂風夾帶冰雪，能見度幾乎降至零，登山者失去方向，陷入極度嚴寒與死亡威脅之中。",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": "eu8Xul5KP_0",
-        "cast": [
-          {
-            "name": "Álvaro Cervantes",
-            "char": "Josep Maria Vilà",
-            "photo": "https://image.tmdb.org/t/p/w500/6RAiI4SXIMxLRM1RejLJzMPK7wa.jpg"
-          },
-          {
-            "name": "Marc Martínez",
-            "char": "Siscu",
-            "photo": "https://image.tmdb.org/t/p/w500/wuGwWALihR0B5qozhXdHVFJHiXC.jpg"
-          },
-          {
-            "name": "Bruna Cusí",
-            "char": "Mònica",
-            "photo": "https://image.tmdb.org/t/p/w500/gxPL7q1Ooi2LljSrZsnm6YnsEIT.jpg"
-          },
-          {
-            "name": "Anna Moliner",
-            "char": "Elena",
-            "photo": "https://image.tmdb.org/t/p/w500/w9dp2fN5lxahSec6XT2TAkWQz1z.jpg"
-          },
-          {
-            "name": "Pep Ambròs",
-            "char": "Peo",
-            "photo": "https://image.tmdb.org/t/p/w500/8UxnLUFclF4wF3B97fZlhqQ5uki.jpg"
-          },
-          {
-            "name": "Eduardo Lloveras",
-            "char": "Oriol",
-            "photo": "https://image.tmdb.org/t/p/w500/4yD3Gsw8AmiuqocfAlu2s171mdv.jpg"
-          },
-          {
-            "name": "法蘭塞西科·葛瑞多",
-            "char": "Artur",
-            "photo": "https://image.tmdb.org/t/p/w500/npt3TYgw3Suvucq3o0n5Tdt59C.jpg"
-          },
-          {
-            "name": "Àgata Roca",
-            "char": "Matilde",
-            "photo": "https://image.tmdb.org/t/p/w500/2Mc7AyIrr8hhhxLhTYRsJF7jM4S.jpg"
-          },
-          {
-            "name": "Jan Buxaderas",
-            "char": "Bernat",
-            "photo": "https://image.tmdb.org/t/p/w500/a5B8dLSg2cIMsz5ryhGsXW394I1.jpg"
-          },
-          {
-            "name": "Carles Gilabert",
-            "char": "Santi",
-            "photo": "https://image.tmdb.org/t/p/w500/8xJljEDJv5BymAfluIIer6A2iwc.jpg"
-          },
-          {
-            "name": "Rai Borrell",
-            "char": "Rai",
-            "photo": null
-          },
-          {
-            "name": "Marta Millà",
-            "char": "Mare Fernández",
-            "photo": "https://image.tmdb.org/t/p/w500/hinO37klOky64Os87bXtlV1fGwB.jpg"
-          },
-          {
-            "name": "Ramon Vila",
-            "char": "Pare Oriol",
-            "photo": null
-          },
-          {
-            "name": "Júlia Genís",
-            "char": "Teresa",
-            "photo": null
-          },
-          {
-            "name": "Nia Tosas",
-            "char": "Filla petita Elena",
-            "photo": null
-          },
-          {
-            "name": "Josep Julien",
-            "char": "Jaume",
-            "photo": "https://image.tmdb.org/t/p/w500/kWzVrFvgBqMep5s2dNdyOhmOWFX.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "Fernando Trullols",
-            "job": "Director"
-          },
-          {
-            "name": "Danielle Schleif",
-            "job": "Screenplay"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ca",
-        "origTitle": "Balandrau, vent salvatge",
-        "platforms": [],
-        "popularity": 1.9669,
-        "imdbId": "tt35933404",
-        "countries": [
-          "Spain"
-        ],
-        "detail": {
-          "duration": 106,
-          "genres": [
-            "劇情"
-          ],
-          "synopsis": "改編自2000年震驚西班牙的庇里牛斯山脈真實山難事件。2000年12月30日，一群好友為迎接新年的到來，相約攀登西班牙加泰隆尼亞庇里牛斯山脈、海拔約2,500公尺的巴蘭德勞山。原本陽光普照、風景如畫的冬日旅程，卻在短短幾分鐘內化為一場無法逃離的噩夢。毫無預警的猛烈暴風雪席捲山區，狂風夾帶冰雪，能見度幾乎降至零，登山者失去方向，陷入極度嚴寒與死亡威脅之中。",
-          "poster": "https://image.tmdb.org/t/p/w500/6lTDLujFmncoKG3tQUtvGoj9TnG.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/jU3R3buyT08P7jTnLy8RYYdQqoh.jpg",
-          "voteAverage": "7.0",
-          "trailerKey": "eu8Xul5KP_0",
-          "imdbId": "tt35933404",
-          "countries": [
-            "Spain"
-          ],
-          "cast": [
-            {
-              "name": "Álvaro Cervantes",
-              "char": "Josep Maria Vilà",
-              "photo": "https://image.tmdb.org/t/p/w500/6RAiI4SXIMxLRM1RejLJzMPK7wa.jpg"
-            },
-            {
-              "name": "Marc Martínez",
-              "char": "Siscu",
-              "photo": "https://image.tmdb.org/t/p/w500/wuGwWALihR0B5qozhXdHVFJHiXC.jpg"
-            },
-            {
-              "name": "Bruna Cusí",
-              "char": "Mònica",
-              "photo": "https://image.tmdb.org/t/p/w500/gxPL7q1Ooi2LljSrZsnm6YnsEIT.jpg"
-            },
-            {
-              "name": "Anna Moliner",
-              "char": "Elena",
-              "photo": "https://image.tmdb.org/t/p/w500/w9dp2fN5lxahSec6XT2TAkWQz1z.jpg"
-            },
-            {
-              "name": "Pep Ambròs",
-              "char": "Peo",
-              "photo": "https://image.tmdb.org/t/p/w500/8UxnLUFclF4wF3B97fZlhqQ5uki.jpg"
-            },
-            {
-              "name": "Eduardo Lloveras",
-              "char": "Oriol",
-              "photo": "https://image.tmdb.org/t/p/w500/4yD3Gsw8AmiuqocfAlu2s171mdv.jpg"
-            },
-            {
-              "name": "法蘭塞西科·葛瑞多",
-              "char": "Artur",
-              "photo": "https://image.tmdb.org/t/p/w500/npt3TYgw3Suvucq3o0n5Tdt59C.jpg"
-            },
-            {
-              "name": "Àgata Roca",
-              "char": "Matilde",
-              "photo": "https://image.tmdb.org/t/p/w500/2Mc7AyIrr8hhhxLhTYRsJF7jM4S.jpg"
-            },
-            {
-              "name": "Jan Buxaderas",
-              "char": "Bernat",
-              "photo": "https://image.tmdb.org/t/p/w500/a5B8dLSg2cIMsz5ryhGsXW394I1.jpg"
-            },
-            {
-              "name": "Carles Gilabert",
-              "char": "Santi",
-              "photo": "https://image.tmdb.org/t/p/w500/8xJljEDJv5BymAfluIIer6A2iwc.jpg"
-            },
-            {
-              "name": "Rai Borrell",
-              "char": "Rai",
-              "photo": null
-            },
-            {
-              "name": "Marta Millà",
-              "char": "Mare Fernández",
-              "photo": "https://image.tmdb.org/t/p/w500/hinO37klOky64Os87bXtlV1fGwB.jpg"
-            },
-            {
-              "name": "Ramon Vila",
-              "char": "Pare Oriol",
-              "photo": null
-            },
-            {
-              "name": "Júlia Genís",
-              "char": "Teresa",
-              "photo": null
-            },
-            {
-              "name": "Nia Tosas",
-              "char": "Filla petita Elena",
-              "photo": null
-            },
-            {
-              "name": "Josep Julien",
-              "char": "Jaume",
-              "photo": "https://image.tmdb.org/t/p/w500/kWzVrFvgBqMep5s2dNdyOhmOWFX.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "Fernando Trullols",
-              "job": "Director"
-            },
-            {
-              "name": "Danielle Schleif",
-              "job": "Screenplay"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ca",
-          "origTitle": "Balandrau, vent salvatge",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1442211?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1591609,
-        "titleZh": "情慾下的自尊：終戀",
-        "titleEn": "セフレの品格 終恋",
-        "releaseDate": "2026-12-24",
-        "releaseYear": "2025",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-24",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/zkVSvorBqGic4g8axzliP5GDCmQ.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": null,
-        "voteAverage": "",
-        "genre": [
-          "愛情",
-          "劇情"
-        ],
-        "duration": 87,
-        "synopsis": "",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "行平あい佳",
-            "char": "Choko Morimura",
-            "photo": "https://image.tmdb.org/t/p/w500/4E1WGs2AFslZZUM3XCkPCdezBwP.jpg"
-          },
-          {
-            "name": "青柳翔",
-            "char": "Kazuki Kitada",
-            "photo": "https://image.tmdb.org/t/p/w500/pN2JQVg5OyNSdxSLAHE8ncSAnpT.jpg"
-          },
-          {
-            "name": "片山萌美",
-            "char": "Hanae Shindo",
-            "photo": "https://image.tmdb.org/t/p/w500/syqW0ezfH4mGs0fdp8ynKYccb3a.jpg"
-          },
-          {
-            "name": "山谷花純",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/p1Sz0xWqoiStAjaZc5kIOqX7TcV.jpg"
-          },
-          {
-            "name": "高石明里",
-            "char": "Saki Yamada",
-            "photo": "https://image.tmdb.org/t/p/w500/kZDRv1i5sGOvarjgraU195LqWjL.jpg"
-          },
-          {
-            "name": "石橋侑大",
-            "char": "",
-            "photo": null
-          },
-          {
-            "name": "吉岡睦雄",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/8yUiaPP8EwUAQDav6U5oQqiphmD.jpg"
-          },
-          {
-            "name": "松本利夫",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/8iBNR31fZR2v2e6Gurh3T5UUrnJ.jpg"
-          },
-          {
-            "name": "新納慎也",
-            "char": "Kuriyama",
-            "photo": "https://image.tmdb.org/t/p/w500/nUwBn1RhvpRtT83NSowtSJOnv00.jpg"
-          },
-          {
-            "name": "前野健太",
-            "char": "",
-            "photo": null
-          },
-          {
-            "name": "宮地真緒",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/yhVImgBPiN5eJxKl5bRwrfyYmJB.jpg"
-          },
-          {
-            "name": "寺島まゆみ",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/65vfTfwT4bhzAHZQeU2NHqQ5MlA.jpg"
-          },
-          {
-            "name": "竹財輝之助",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/jzYrnlwZ5eMSB9KF9UJsre32y1l.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "城定秀夫",
-            "job": "Director"
-          },
-          {
-            "name": "城定秀夫",
-            "job": "Screenplay"
-          },
-          {
-            "name": "谷口恒平",
-            "job": "Screenplay"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "セフレの品格 終恋",
-        "platforms": [],
-        "popularity": 1.182,
-        "imdbId": null,
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 87,
-          "genres": [
-            "愛情",
-            "劇情"
-          ],
-          "synopsis": "",
-          "poster": "https://image.tmdb.org/t/p/w500/zkVSvorBqGic4g8axzliP5GDCmQ.jpg",
-          "backdrop": null,
-          "voteAverage": "",
-          "trailerKey": null,
-          "imdbId": null,
-          "countries": [
-            "Japan"
-          ],
-          "cast": [
-            {
-              "name": "行平あい佳",
-              "char": "Choko Morimura",
-              "photo": "https://image.tmdb.org/t/p/w500/4E1WGs2AFslZZUM3XCkPCdezBwP.jpg"
-            },
-            {
-              "name": "青柳翔",
-              "char": "Kazuki Kitada",
-              "photo": "https://image.tmdb.org/t/p/w500/pN2JQVg5OyNSdxSLAHE8ncSAnpT.jpg"
-            },
-            {
-              "name": "片山萌美",
-              "char": "Hanae Shindo",
-              "photo": "https://image.tmdb.org/t/p/w500/syqW0ezfH4mGs0fdp8ynKYccb3a.jpg"
-            },
-            {
-              "name": "山谷花純",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/p1Sz0xWqoiStAjaZc5kIOqX7TcV.jpg"
-            },
-            {
-              "name": "高石明里",
-              "char": "Saki Yamada",
-              "photo": "https://image.tmdb.org/t/p/w500/kZDRv1i5sGOvarjgraU195LqWjL.jpg"
-            },
-            {
-              "name": "石橋侑大",
-              "char": "",
-              "photo": null
-            },
-            {
-              "name": "吉岡睦雄",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/8yUiaPP8EwUAQDav6U5oQqiphmD.jpg"
-            },
-            {
-              "name": "松本利夫",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/8iBNR31fZR2v2e6Gurh3T5UUrnJ.jpg"
-            },
-            {
-              "name": "新納慎也",
-              "char": "Kuriyama",
-              "photo": "https://image.tmdb.org/t/p/w500/nUwBn1RhvpRtT83NSowtSJOnv00.jpg"
-            },
-            {
-              "name": "前野健太",
-              "char": "",
-              "photo": null
-            },
-            {
-              "name": "宮地真緒",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/yhVImgBPiN5eJxKl5bRwrfyYmJB.jpg"
-            },
-            {
-              "name": "寺島まゆみ",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/65vfTfwT4bhzAHZQeU2NHqQ5MlA.jpg"
-            },
-            {
-              "name": "竹財輝之助",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/jzYrnlwZ5eMSB9KF9UJsre32y1l.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "城定秀夫",
-              "job": "Director"
-            },
-            {
-              "name": "城定秀夫",
-              "job": "Screenplay"
-            },
-            {
-              "name": "谷口恒平",
-              "job": "Screenplay"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "セフレの品格 終恋",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1591609?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1688934,
-        "titleZh": "時薪三百圓的死神",
-        "titleEn": "時給三〇〇円の死神",
-        "releaseDate": "2026-12-24",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-24",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/90hu4UT6h2NY7dQ7ZfUQCb9jm7I.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/rZLtXLhvq7V6706vdCS7DU0c3sY.jpg",
-        "voteAverage": "",
-        "genre": [
-          "奇幻",
-          "劇情"
-        ],
-        "duration": 119,
-        "synopsis": "接連遭逢打擊的大學生佐倉真司，對人生徹底失去希望。某天，他接受了同學花森雪希邀請，加入一份時薪僅三百日圓的「死神」打工，工作內容是陪伴獲得生命延長時間的死者，傾聽他們生前未能實現的心願。",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "西畑大吾",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/twLGNAX0Y0By50PUKqCpVK4xKah.jpg"
-          },
-          {
-            "name": "福本莉子",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/kn57QYPmigWihRaSOtsRmjglbN4.jpg"
-          },
-          {
-            "name": "渋谷凪咲",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/pj7OoX34s52uIUNMZk0xOGBf99N.jpg"
-          },
-          {
-            "name": "齋藤潤",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/tYbBtEvzm3dqwdxS0h61TVwqAfN.jpg"
-          },
-          {
-            "name": "泉谷星奈",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/p0N3Ju6klHyXNgRnekslgADH6Mk.jpg"
-          },
-          {
-            "name": "佐津川愛美",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/3AFPVBclZGnr1pC4lvQDSKrxBau.jpg"
-          },
-          {
-            "name": "竹島由夏",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/utRnWzlrag16hOUxUkc8r35qsoy.jpg"
-          },
-          {
-            "name": "川瀬陽太",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/aPjf57B380k929h2OZ6FT0RLS4w.jpg"
-          },
-          {
-            "name": "山口馬木也",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/cIaFLd1jUFgRUhkauwr6eQiKbwE.jpg"
-          },
-          {
-            "name": "小澤征悦",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/j1W4aiBUCbv6zbm3ERz8wq7sjdv.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "酒井麻衣",
-            "job": "Director"
-          },
-          {
-            "name": "福田果歩",
-            "job": "Writer"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "時給三〇〇円の死神",
-        "platforms": [],
-        "popularity": 1.677,
-        "imdbId": "tt48311169",
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 119,
-          "genres": [
-            "奇幻",
-            "劇情"
-          ],
-          "synopsis": "接連遭逢打擊的大學生佐倉真司，對人生徹底失去希望。某天，他接受了同學花森雪希邀請，加入一份時薪僅三百日圓的「死神」打工，工作內容是陪伴獲得生命延長時間的死者，傾聽他們生前未能實現的心願。",
-          "poster": "https://image.tmdb.org/t/p/w500/90hu4UT6h2NY7dQ7ZfUQCb9jm7I.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/rZLtXLhvq7V6706vdCS7DU0c3sY.jpg",
-          "voteAverage": "",
-          "trailerKey": null,
-          "imdbId": "tt48311169",
-          "countries": [
-            "Japan"
-          ],
-          "cast": [
-            {
-              "name": "西畑大吾",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/twLGNAX0Y0By50PUKqCpVK4xKah.jpg"
-            },
-            {
-              "name": "福本莉子",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/kn57QYPmigWihRaSOtsRmjglbN4.jpg"
-            },
-            {
-              "name": "渋谷凪咲",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/pj7OoX34s52uIUNMZk0xOGBf99N.jpg"
-            },
-            {
-              "name": "齋藤潤",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/tYbBtEvzm3dqwdxS0h61TVwqAfN.jpg"
-            },
-            {
-              "name": "泉谷星奈",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/p0N3Ju6klHyXNgRnekslgADH6Mk.jpg"
-            },
-            {
-              "name": "佐津川愛美",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/3AFPVBclZGnr1pC4lvQDSKrxBau.jpg"
-            },
-            {
-              "name": "竹島由夏",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/utRnWzlrag16hOUxUkc8r35qsoy.jpg"
-            },
-            {
-              "name": "川瀬陽太",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/aPjf57B380k929h2OZ6FT0RLS4w.jpg"
-            },
-            {
-              "name": "山口馬木也",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/cIaFLd1jUFgRUhkauwr6eQiKbwE.jpg"
-            },
-            {
-              "name": "小澤征悦",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/j1W4aiBUCbv6zbm3ERz8wq7sjdv.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "酒井麻衣",
-              "job": "Director"
-            },
-            {
-              "name": "福田果歩",
-              "job": "Writer"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "時給三〇〇円の死神",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1688934?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
       {
         "id": 1464829,
         "titleZh": "見晴世代",
@@ -17731,7 +18000,7 @@
         "twReleaseDateVerified": true,
         "poster": "https://image.tmdb.org/t/p/w500/gVzjcXo31Ey2xiGPJWFGKNvbCC9.jpg",
         "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
         "voteAverage": "8.0",
         "genre": [
           "劇情",
@@ -17871,7 +18140,7 @@
           ],
           "synopsis": "落魄的夜店咖彼得成天流連夜店、渾渾噩噩度日，直到一名素未謀面、年僅10歲的兒子艾羅，因母親驟逝而意外闖入他的人生，讓彼得被迫扛起成為父親的責任。隨著艾羅逐漸融入彼得混亂卻有趣的派對生活，兩人也磨合出麻吉般的父子情誼；然而，成人世界的殘酷現實接踵而至，彼得過去荒唐的生活方式，隨時可能讓這個得來不易的「家」瞬間瓦解，他能否告別耍酷的跑趴人生一夜長大？",
           "poster": "https://image.tmdb.org/t/p/w500/gVzjcXo31Ey2xiGPJWFGKNvbCC9.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
           "voteAverage": "8.0",
           "trailerKey": "RBWqEYXP4zQ",
           "imdbId": "tt38058097",
@@ -19049,11 +19318,11 @@
         "crew": [
           {
             "name": "馬丁·麥克唐納",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "馬丁·麥克唐納",
-            "job": "Writer"
+            "job": "Director"
           }
         ],
         "budget": 15000000,
@@ -19170,11 +19439,11 @@
           "crew": [
             {
               "name": "馬丁·麥克唐納",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "馬丁·麥克唐納",
-              "job": "Writer"
+              "job": "Director"
             }
           ],
           "budget": 15000000,
@@ -19565,11 +19834,11 @@
         ],
         "crew": [
           {
-            "name": "ภาคภูมิ วงษ์จินดา",
+            "name": "Chalit Krileadmongkon",
             "job": "Director"
           },
           {
-            "name": "Chalit Krileadmongkon",
+            "name": "ภาคภูมิ วงษ์จินดา",
             "job": "Director"
           },
           {
@@ -19688,11 +19957,11 @@
           ],
           "crew": [
             {
-              "name": "ภาคภูมิ วงษ์จินดา",
+              "name": "Chalit Krileadmongkon",
               "job": "Director"
             },
             {
-              "name": "Chalit Krileadmongkon",
+              "name": "ภาคภูมิ วงษ์จินดา",
               "job": "Director"
             },
             {
@@ -19842,11 +20111,11 @@
         "crew": [
           {
             "name": "Emmanuel Marre",
-            "job": "Screenplay"
+            "job": "Director"
           },
           {
             "name": "Emmanuel Marre",
-            "job": "Director"
+            "job": "Screenplay"
           }
         ],
         "budget": 0,
@@ -19962,11 +20231,11 @@
           "crew": [
             {
               "name": "Emmanuel Marre",
-              "job": "Screenplay"
+              "job": "Director"
             },
             {
               "name": "Emmanuel Marre",
-              "job": "Director"
+              "job": "Screenplay"
             }
           ],
           "budget": 0,
@@ -23617,16 +23886,16 @@
         ],
         "crew": [
           {
+            "name": "王逸鈴",
+            "job": "Director"
+          },
+          {
             "name": "Leong Siew-hong",
             "job": "Writer"
           },
           {
             "name": "王逸鈴",
             "job": "Writer"
-          },
-          {
-            "name": "王逸鈴",
-            "job": "Director"
           }
         ],
         "budget": 0,
@@ -23681,16 +23950,16 @@
           ],
           "crew": [
             {
+              "name": "王逸鈴",
+              "job": "Director"
+            },
+            {
               "name": "Leong Siew-hong",
               "job": "Writer"
             },
             {
               "name": "王逸鈴",
               "job": "Writer"
-            },
-            {
-              "name": "王逸鈴",
-              "job": "Director"
             }
           ],
           "budget": 0,
@@ -24314,12 +24583,12 @@
         ],
         "crew": [
           {
-            "name": "Samy Burch",
-            "job": "Screenplay"
-          },
-          {
             "name": "Dave Green",
             "job": "Director"
+          },
+          {
+            "name": "Samy Burch",
+            "job": "Screenplay"
           }
         ],
         "budget": 72000000,
@@ -24434,12 +24703,12 @@
           ],
           "crew": [
             {
-              "name": "Samy Burch",
-              "job": "Screenplay"
-            },
-            {
               "name": "Dave Green",
               "job": "Director"
+            },
+            {
+              "name": "Samy Burch",
+              "job": "Screenplay"
             }
           ],
           "budget": 72000000,
@@ -24829,7 +25098,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/lmtQ1hltmQhxqi20uEi2SAEhOqq.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-        "voteAverage": "7.9",
+        "voteAverage": "8.0",
         "genre": [
           "冒險",
           "喜劇",
@@ -24972,7 +25241,7 @@
           "synopsis": "",
           "poster": "https://image.tmdb.org/t/p/w500/lmtQ1hltmQhxqi20uEi2SAEhOqq.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-          "voteAverage": "7.9",
+          "voteAverage": "8.0",
           "trailerKey": "EeNgIvSFVYk",
           "imdbId": "tt26735127",
           "countries": [
@@ -27150,7 +27419,7 @@
         "genre": [
           "愛情",
           "懸疑",
-          "恐怖"
+          "驚悚"
         ],
         "duration": "",
         "synopsis": "泰特高登是個低調遁世的建築師，他搬到沿海小鎮，準備完成他最新的作品。不久他遇見一名迷人的年輕女子，她使他走出封閉的世界，卻也讓他捲入籠罩著全鎮的致命謎團中。",
@@ -27252,7 +27521,7 @@
           "genres": [
             "愛情",
             "懸疑",
-            "恐怖"
+            "驚悚"
           ],
           "synopsis": "泰特高登是個低調遁世的建築師，他搬到沿海小鎮，準備完成他最新的作品。不久他遇見一名迷人的年輕女子，她使他走出封閉的世界，卻也讓他捲入籠罩著全鎮的致命謎團中。",
           "poster": "https://image.tmdb.org/t/p/w500/5T2UuYXXvope5stKWCUAG89ZeGy.jpg",
@@ -27543,7 +27812,7 @@
           {
             "name": "蒼井優",
             "char": "Satomi",
-            "photo": "https://image.tmdb.org/t/p/w500/xxZuHK0Be3caq3iTe03rbfzC5xB.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/69ArHCc1hZTclb7igWIxLd1EpFr.jpg"
           },
           {
             "name": "イッセー尾形",
@@ -27600,7 +27869,7 @@
             {
               "name": "蒼井優",
               "char": "Satomi",
-              "photo": "https://image.tmdb.org/t/p/w500/xxZuHK0Be3caq3iTe03rbfzC5xB.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/69ArHCc1hZTclb7igWIxLd1EpFr.jpg"
             },
             {
               "name": "イッセー尾形",
