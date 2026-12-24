@@ -650,6 +650,8 @@ def choose_tmdb_match(movie):
                 candidates[result["id"]] = result
             time.sleep(TMDB_DELAY)
 
+    for rejected_id in (find_tmdb_override(movie) or {}).get("supersedes_tmdb_ids", []):
+        candidates.pop(rejected_id, None)
     if not candidates:
         return None
 
@@ -700,6 +702,7 @@ def choose_rerelease_tmdb_match(movie, rejected=None):
             source_key = movie.get("atmovies_id") or movie.get("title_zh") or movie.get("title_en")
             log(f"  TMDB rerelease override: {source_key} -> {result['id']}")
             return result
+        return None
 
     title_zh = cinema_match_title(movie.get("title_zh")) or movie.get("title_zh", "")
     title_en = cinema_match_title(movie.get("title_en")) or movie.get("title_en", "")
@@ -717,6 +720,8 @@ def choose_rerelease_tmdb_match(movie, rejected=None):
         for result in tmdb_search(query, region=False):
             candidates[result["id"]] = result
         time.sleep(TMDB_DELAY)
+    for rejected_id in (override or {}).get("supersedes_tmdb_ids", []):
+        candidates.pop(rejected_id, None)
     if not candidates:
         return None
 
