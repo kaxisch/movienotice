@@ -1,12 +1,316 @@
 {
-  "generated_at": "2026-12-24T18:54:01.849782+08:00",
+  "generated_at": "2026-12-25T03:12:45.187696+08:00",
   "source": "api.themoviedb.org",
   "summary": {
-    "now_count": 77,
-    "soon_count": 71
+    "now_count": 79,
+    "soon_count": 69
   },
   "movies": {
     "now": [
+      {
+        "id": 1464829,
+        "titleZh": "見晴世代",
+        "titleEn": "見はらし世代",
+        "releaseDate": "2026-12-25",
+        "releaseYear": "2025",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-25",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/n4OtiOk7uReqIjCEYfKGyqu4oA6.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/1SaMroFvHDwizysZkVQANR6UPRk.jpg",
+        "voteAverage": "4.4",
+        "genre": [
+          "劇情"
+        ],
+        "duration": 115,
+        "synopsis": "",
+        "imdb": "5.8",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 161,
+            "lastChanged": "2026-12-06T02:24:17.091067+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "黒崎煌代",
+            "char": "Ren Takano",
+            "photo": "https://image.tmdb.org/t/p/w500/wHxnjySQ9vz7ilS1Cj2oWMPjsaY.jpg"
+          },
+          {
+            "name": "遠藤憲一",
+            "char": "Hajime Takano",
+            "photo": "https://image.tmdb.org/t/p/w500/5NyLtChKpQ0KLiYjZ3aSDylBIou.jpg"
+          },
+          {
+            "name": "木竜麻生",
+            "char": "Emi Takano",
+            "photo": "https://image.tmdb.org/t/p/w500/2NsaouRvBljwKh0XWhbhfJ5T41V.jpg"
+          },
+          {
+            "name": "井川遥",
+            "char": "Yumiko Takano",
+            "photo": "https://image.tmdb.org/t/p/w500/vmXd5rOa5YiIbQM01JNHYW3w58W.jpg"
+          },
+          {
+            "name": "菊池亞希子",
+            "char": "Maki",
+            "photo": "https://image.tmdb.org/t/p/w500/5wSxRtx4NiIgSfBNJHlzMeyUPhm.jpg"
+          },
+          {
+            "name": "中村蒼",
+            "char": "Akira Ando",
+            "photo": "https://image.tmdb.org/t/p/w500/melP3Udhsm8jpesyHURSFh3gGEL.jpg"
+          },
+          {
+            "name": "Shingo Nakayama",
+            "char": "Takuya",
+            "photo": null
+          },
+          {
+            "name": "吉岡睦雄",
+            "char": "Hirata",
+            "photo": "https://image.tmdb.org/t/p/w500/8yUiaPP8EwUAQDav6U5oQqiphmD.jpg"
+          },
+          {
+            "name": "蘇鈺淳",
+            "char": "Zhāng",
+            "photo": "https://image.tmdb.org/t/p/w500/2mOqEScPANxnX8DgjaV1tkkkMYu.jpg"
+          },
+          {
+            "name": "服部樹咲",
+            "char": "Natsuki",
+            "photo": "https://image.tmdb.org/t/p/w500/xwzbvrgj0mnOY8gvZb97pIGp40r.jpg"
+          },
+          {
+            "name": "石田莉子",
+            "char": "Young Emi",
+            "photo": "https://image.tmdb.org/t/p/w500/qO8asuBG9YvHOHYFKeO2cQLj1Ok.jpg"
+          },
+          {
+            "name": "Rintaro Arao",
+            "char": "Young Ren",
+            "photo": null
+          }
+        ],
+        "crew": [
+          {
+            "name": "団塚唯我",
+            "job": "Director"
+          },
+          {
+            "name": "団塚唯我",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "見はらし世代",
+        "platforms": [],
+        "popularity": 0.6376,
+        "imdbId": "tt36579933",
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 115,
+          "genres": [
+            "劇情"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/n4OtiOk7uReqIjCEYfKGyqu4oA6.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/1SaMroFvHDwizysZkVQANR6UPRk.jpg",
+          "voteAverage": "4.4",
+          "trailerKey": null,
+          "imdbId": "tt36579933",
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "黒崎煌代",
+              "char": "Ren Takano",
+              "photo": "https://image.tmdb.org/t/p/w500/wHxnjySQ9vz7ilS1Cj2oWMPjsaY.jpg"
+            },
+            {
+              "name": "遠藤憲一",
+              "char": "Hajime Takano",
+              "photo": "https://image.tmdb.org/t/p/w500/5NyLtChKpQ0KLiYjZ3aSDylBIou.jpg"
+            },
+            {
+              "name": "木竜麻生",
+              "char": "Emi Takano",
+              "photo": "https://image.tmdb.org/t/p/w500/2NsaouRvBljwKh0XWhbhfJ5T41V.jpg"
+            },
+            {
+              "name": "井川遥",
+              "char": "Yumiko Takano",
+              "photo": "https://image.tmdb.org/t/p/w500/vmXd5rOa5YiIbQM01JNHYW3w58W.jpg"
+            },
+            {
+              "name": "菊池亞希子",
+              "char": "Maki",
+              "photo": "https://image.tmdb.org/t/p/w500/5wSxRtx4NiIgSfBNJHlzMeyUPhm.jpg"
+            },
+            {
+              "name": "中村蒼",
+              "char": "Akira Ando",
+              "photo": "https://image.tmdb.org/t/p/w500/melP3Udhsm8jpesyHURSFh3gGEL.jpg"
+            },
+            {
+              "name": "Shingo Nakayama",
+              "char": "Takuya",
+              "photo": null
+            },
+            {
+              "name": "吉岡睦雄",
+              "char": "Hirata",
+              "photo": "https://image.tmdb.org/t/p/w500/8yUiaPP8EwUAQDav6U5oQqiphmD.jpg"
+            },
+            {
+              "name": "蘇鈺淳",
+              "char": "Zhāng",
+              "photo": "https://image.tmdb.org/t/p/w500/2mOqEScPANxnX8DgjaV1tkkkMYu.jpg"
+            },
+            {
+              "name": "服部樹咲",
+              "char": "Natsuki",
+              "photo": "https://image.tmdb.org/t/p/w500/xwzbvrgj0mnOY8gvZb97pIGp40r.jpg"
+            },
+            {
+              "name": "石田莉子",
+              "char": "Young Emi",
+              "photo": "https://image.tmdb.org/t/p/w500/qO8asuBG9YvHOHYFKeO2cQLj1Ok.jpg"
+            },
+            {
+              "name": "Rintaro Arao",
+              "char": "Young Ren",
+              "photo": null
+            }
+          ],
+          "crew": [
+            {
+              "name": "団塚唯我",
+              "job": "Director"
+            },
+            {
+              "name": "団塚唯我",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "見はらし世代",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1464829?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1467188,
+        "titleZh": "104歲哲代奶奶：一個人生活",
+        "titleEn": "104歳、哲代さんのひとり暮らし",
+        "releaseDate": "2026-12-25",
+        "releaseYear": "2025",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-25",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/kvPKjdtWBzoN8GogzQfUqp9dGLJ.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": null,
+        "voteAverage": "5.0",
+        "genre": [
+          "紀錄"
+        ],
+        "duration": 94,
+        "synopsis": "",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [],
+        "crew": [
+          {
+            "name": "山本和宏",
+            "job": "Director"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "104歳、哲代さんのひとり暮らし",
+        "platforms": [
+          {
+            "name": "Catchplay",
+            "logo": "/bonc3GQiIbZVG9WyNYEYAI9mqFy.png"
+          }
+        ],
+        "popularity": 0.0682,
+        "imdbId": null,
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 94,
+          "genres": [
+            "紀錄"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/kvPKjdtWBzoN8GogzQfUqp9dGLJ.jpg",
+          "backdrop": null,
+          "voteAverage": "5.0",
+          "trailerKey": null,
+          "imdbId": null,
+          "countries": [
+            "Japan"
+          ],
+          "cast": [],
+          "crew": [
+            {
+              "name": "山本和宏",
+              "job": "Director"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "104歳、哲代さんのひとり暮らし",
+          "platforms": [
+            {
+              "name": "Catchplay",
+              "logo": "/bonc3GQiIbZVG9WyNYEYAI9mqFy.png"
+            }
+          ]
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1467188?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
       {
         "id": 72592,
         "titleZh": "蜂蜜幸運草",
@@ -587,11 +891,11 @@
         "crew": [
           {
             "name": "Alberto Vázquez",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "Alberto Vázquez",
-            "job": "Writer"
+            "job": "Director"
           },
           {
             "name": "F. Xavier Manuel",
@@ -710,11 +1014,11 @@
           "crew": [
             {
               "name": "Alberto Vázquez",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "Alberto Vázquez",
-              "job": "Writer"
+              "job": "Director"
             },
             {
               "name": "F. Xavier Manuel",
@@ -3891,7 +4195,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-        "voteAverage": "7.5",
+        "voteAverage": "7.4",
         "genre": [
           "科幻",
           "劇情",
@@ -4017,7 +4321,7 @@
           }
         ],
         "budget": 250000000,
-        "revenue": 181001145,
+        "revenue": 214672876,
         "status": "Released",
         "origLang": "en",
         "origTitle": "Dune: Part Three",
@@ -4038,7 +4342,7 @@
           "synopsis": "故事背景發生在保羅亞崔迪奪取帝國統治權的近二十年之後。如今已成為冷酷皇帝的保羅，在昔日盟友重現、可怕的新威脅接踵而至，而背叛的陰影更潛伏在每個角落之際，保羅必須面對他極權統治所帶來的後果。帝國崩塌的幻象與不幸身亡的愛人重現的交織景象不斷地困擾著保羅，將他捲入一場縝密又宏大的陰謀之中，而荃妮正是這重重謎團中的核心人物。隨著叛亂暗流湧動、強敵步步緊逼，保羅必須面對終極權力的真正代價，以及他摯愛之人的命運。",
           "poster": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-          "voteAverage": "7.5",
+          "voteAverage": "7.4",
           "trailerKey": "wY8n1ExAN-s",
           "imdbId": "tt31378509",
           "countries": [
@@ -4142,7 +4446,7 @@
             }
           ],
           "budget": 250000000,
-          "revenue": 181001145,
+          "revenue": 214672876,
           "status": "Released",
           "origLang": "en",
           "origTitle": "Dune: Part Three",
@@ -6747,7 +7051,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/Y1wom3j2NMVufXNWsgpfN0kvpi.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-        "voteAverage": "6.9",
+        "voteAverage": "7.0",
         "genre": [
           "動畫",
           "奇幻",
@@ -6862,11 +7166,11 @@
         ],
         "crew": [
           {
-            "name": "Erica Rivinoja",
+            "name": "Alessandro Carloni",
             "job": "Screenplay"
           },
           {
-            "name": "Alessandro Carloni",
+            "name": "Erica Rivinoja",
             "job": "Screenplay"
           },
           {
@@ -6898,7 +7202,7 @@
           "synopsis": "延續蘇斯博士奇妙又異想天開的傳統，兒童名著《戴帽子的貓》首次以動畫長片的形式躍上大銀幕，這是一場史詩般的瘋狂冒險旅程，充滿創意點子、惡作劇與奇幻魔法。戴帽子的貓接下了迄今最艱鉅的任務：為蓋比和賽巴斯汀這對姊弟加油打氣。對這位闖禍精來說，這可能是他證明自己的最後機會……否則他就會失去他的魔法帽！",
           "poster": "https://image.tmdb.org/t/p/w500/Y1wom3j2NMVufXNWsgpfN0kvpi.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-          "voteAverage": "6.9",
+          "voteAverage": "7.0",
           "trailerKey": "L8j4Xmx7Nvs",
           "imdbId": "tt2321555",
           "countries": [
@@ -6989,11 +7293,11 @@
           ],
           "crew": [
             {
-              "name": "Erica Rivinoja",
+              "name": "Alessandro Carloni",
               "job": "Screenplay"
             },
             {
-              "name": "Alessandro Carloni",
+              "name": "Erica Rivinoja",
               "job": "Screenplay"
             },
             {
@@ -7082,16 +7386,16 @@
         ],
         "crew": [
           {
-            "name": "Elizabeth Morris",
-            "job": "Writer"
-          },
-          {
             "name": "Martin Owen",
             "job": "Director"
           },
           {
             "name": "伊卓瑞斯·艾巴",
             "job": "Director"
+          },
+          {
+            "name": "Vicki Sargent",
+            "job": "Writer"
           }
         ],
         "budget": 0,
@@ -7151,16 +7455,16 @@
           ],
           "crew": [
             {
-              "name": "Elizabeth Morris",
-              "job": "Writer"
-            },
-            {
               "name": "Martin Owen",
               "job": "Director"
             },
             {
               "name": "伊卓瑞斯·艾巴",
               "job": "Director"
+            },
+            {
+              "name": "Vicki Sargent",
+              "job": "Writer"
             }
           ],
           "budget": 0,
@@ -7308,7 +7612,7 @@
           }
         ],
         "budget": 27000000,
-        "revenue": 52934677,
+        "revenue": 53129903,
         "status": "Released",
         "origLang": "en",
         "origTitle": "I Play Rocky",
@@ -7428,7 +7732,7 @@
             }
           ],
           "budget": 27000000,
-          "revenue": 52934677,
+          "revenue": 53129903,
           "status": "Released",
           "origLang": "en",
           "origTitle": "I Play Rocky",
@@ -10473,7 +10777,7 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 34,
+            "votes": 35,
             "lastChanged": "2026-12-04T23:18:28.293121+08:00"
           },
           "mc": {
@@ -10732,13 +11036,13 @@
         "duration": 105,
         "synopsis": "當年為了討好岳父而鬧出不少笑話的貴格，如今成了過度保護兒子的爸爸。兒子亨利帶著女友奧莉薇亞回家替傑克慶祝 80 歲生日，並透露求婚打算。奧莉薇亞不僅迅速融入大家庭、獲得傑克賞識，更讓貴格起疑並試圖揭穿她，進而引爆一連串家庭鬧劇。",
         "imdb": "",
-        "rt": "37%",
+        "rt": "36%",
         "mc": "40",
         "ratingMeta": {
           "rt": {
             "source": "mdblist",
-            "votes": 164,
-            "lastChanged": "2026-12-03T11:02:31.231655+08:00"
+            "votes": 165,
+            "lastChanged": "2026-12-25T03:12:45.187696+08:00"
           },
           "mc": {
             "source": "mdblist",
@@ -16678,310 +16982,6 @@
     ],
     "soon": [
       {
-        "id": 1464829,
-        "titleZh": "見晴世代",
-        "titleEn": "見はらし世代",
-        "releaseDate": "2026-12-25",
-        "releaseYear": "2025",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-25",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/n4OtiOk7uReqIjCEYfKGyqu4oA6.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/1SaMroFvHDwizysZkVQANR6UPRk.jpg",
-        "voteAverage": "4.4",
-        "genre": [
-          "劇情"
-        ],
-        "duration": 115,
-        "synopsis": "",
-        "imdb": "5.8",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 161,
-            "lastChanged": "2026-12-06T02:24:17.091067+08:00"
-          }
-        },
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "黒崎煌代",
-            "char": "Ren Takano",
-            "photo": "https://image.tmdb.org/t/p/w500/wHxnjySQ9vz7ilS1Cj2oWMPjsaY.jpg"
-          },
-          {
-            "name": "遠藤憲一",
-            "char": "Hajime Takano",
-            "photo": "https://image.tmdb.org/t/p/w500/5NyLtChKpQ0KLiYjZ3aSDylBIou.jpg"
-          },
-          {
-            "name": "木竜麻生",
-            "char": "Emi Takano",
-            "photo": "https://image.tmdb.org/t/p/w500/2NsaouRvBljwKh0XWhbhfJ5T41V.jpg"
-          },
-          {
-            "name": "井川遥",
-            "char": "Yumiko Takano",
-            "photo": "https://image.tmdb.org/t/p/w500/vmXd5rOa5YiIbQM01JNHYW3w58W.jpg"
-          },
-          {
-            "name": "菊池亞希子",
-            "char": "Maki",
-            "photo": "https://image.tmdb.org/t/p/w500/5wSxRtx4NiIgSfBNJHlzMeyUPhm.jpg"
-          },
-          {
-            "name": "中村蒼",
-            "char": "Akira Ando",
-            "photo": "https://image.tmdb.org/t/p/w500/melP3Udhsm8jpesyHURSFh3gGEL.jpg"
-          },
-          {
-            "name": "Shingo Nakayama",
-            "char": "Takuya",
-            "photo": null
-          },
-          {
-            "name": "吉岡睦雄",
-            "char": "Hirata",
-            "photo": "https://image.tmdb.org/t/p/w500/8yUiaPP8EwUAQDav6U5oQqiphmD.jpg"
-          },
-          {
-            "name": "蘇鈺淳",
-            "char": "Zhāng",
-            "photo": "https://image.tmdb.org/t/p/w500/2mOqEScPANxnX8DgjaV1tkkkMYu.jpg"
-          },
-          {
-            "name": "服部樹咲",
-            "char": "Natsuki",
-            "photo": "https://image.tmdb.org/t/p/w500/xwzbvrgj0mnOY8gvZb97pIGp40r.jpg"
-          },
-          {
-            "name": "石田莉子",
-            "char": "Young Emi",
-            "photo": "https://image.tmdb.org/t/p/w500/qO8asuBG9YvHOHYFKeO2cQLj1Ok.jpg"
-          },
-          {
-            "name": "Rintaro Arao",
-            "char": "Young Ren",
-            "photo": null
-          }
-        ],
-        "crew": [
-          {
-            "name": "団塚唯我",
-            "job": "Director"
-          },
-          {
-            "name": "団塚唯我",
-            "job": "Writer"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "見はらし世代",
-        "platforms": [],
-        "popularity": 0.6376,
-        "imdbId": "tt36579933",
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 115,
-          "genres": [
-            "劇情"
-          ],
-          "synopsis": "",
-          "poster": "https://image.tmdb.org/t/p/w500/n4OtiOk7uReqIjCEYfKGyqu4oA6.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/1SaMroFvHDwizysZkVQANR6UPRk.jpg",
-          "voteAverage": "4.4",
-          "trailerKey": null,
-          "imdbId": "tt36579933",
-          "countries": [
-            "Japan"
-          ],
-          "cast": [
-            {
-              "name": "黒崎煌代",
-              "char": "Ren Takano",
-              "photo": "https://image.tmdb.org/t/p/w500/wHxnjySQ9vz7ilS1Cj2oWMPjsaY.jpg"
-            },
-            {
-              "name": "遠藤憲一",
-              "char": "Hajime Takano",
-              "photo": "https://image.tmdb.org/t/p/w500/5NyLtChKpQ0KLiYjZ3aSDylBIou.jpg"
-            },
-            {
-              "name": "木竜麻生",
-              "char": "Emi Takano",
-              "photo": "https://image.tmdb.org/t/p/w500/2NsaouRvBljwKh0XWhbhfJ5T41V.jpg"
-            },
-            {
-              "name": "井川遥",
-              "char": "Yumiko Takano",
-              "photo": "https://image.tmdb.org/t/p/w500/vmXd5rOa5YiIbQM01JNHYW3w58W.jpg"
-            },
-            {
-              "name": "菊池亞希子",
-              "char": "Maki",
-              "photo": "https://image.tmdb.org/t/p/w500/5wSxRtx4NiIgSfBNJHlzMeyUPhm.jpg"
-            },
-            {
-              "name": "中村蒼",
-              "char": "Akira Ando",
-              "photo": "https://image.tmdb.org/t/p/w500/melP3Udhsm8jpesyHURSFh3gGEL.jpg"
-            },
-            {
-              "name": "Shingo Nakayama",
-              "char": "Takuya",
-              "photo": null
-            },
-            {
-              "name": "吉岡睦雄",
-              "char": "Hirata",
-              "photo": "https://image.tmdb.org/t/p/w500/8yUiaPP8EwUAQDav6U5oQqiphmD.jpg"
-            },
-            {
-              "name": "蘇鈺淳",
-              "char": "Zhāng",
-              "photo": "https://image.tmdb.org/t/p/w500/2mOqEScPANxnX8DgjaV1tkkkMYu.jpg"
-            },
-            {
-              "name": "服部樹咲",
-              "char": "Natsuki",
-              "photo": "https://image.tmdb.org/t/p/w500/xwzbvrgj0mnOY8gvZb97pIGp40r.jpg"
-            },
-            {
-              "name": "石田莉子",
-              "char": "Young Emi",
-              "photo": "https://image.tmdb.org/t/p/w500/qO8asuBG9YvHOHYFKeO2cQLj1Ok.jpg"
-            },
-            {
-              "name": "Rintaro Arao",
-              "char": "Young Ren",
-              "photo": null
-            }
-          ],
-          "crew": [
-            {
-              "name": "団塚唯我",
-              "job": "Director"
-            },
-            {
-              "name": "団塚唯我",
-              "job": "Writer"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "見はらし世代",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1464829?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1467188,
-        "titleZh": "104歲哲代奶奶：一個人生活",
-        "titleEn": "104歳、哲代さんのひとり暮らし",
-        "releaseDate": "2026-12-25",
-        "releaseYear": "2025",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-25",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/kvPKjdtWBzoN8GogzQfUqp9dGLJ.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": null,
-        "voteAverage": "5.0",
-        "genre": [
-          "紀錄"
-        ],
-        "duration": 94,
-        "synopsis": "",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": null,
-        "cast": [],
-        "crew": [
-          {
-            "name": "山本和宏",
-            "job": "Director"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "104歳、哲代さんのひとり暮らし",
-        "platforms": [
-          {
-            "name": "Catchplay",
-            "logo": "/bonc3GQiIbZVG9WyNYEYAI9mqFy.png"
-          }
-        ],
-        "popularity": 0.0682,
-        "imdbId": null,
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 94,
-          "genres": [
-            "紀錄"
-          ],
-          "synopsis": "",
-          "poster": "https://image.tmdb.org/t/p/w500/kvPKjdtWBzoN8GogzQfUqp9dGLJ.jpg",
-          "backdrop": null,
-          "voteAverage": "5.0",
-          "trailerKey": null,
-          "imdbId": null,
-          "countries": [
-            "Japan"
-          ],
-          "cast": [],
-          "crew": [
-            {
-              "name": "山本和宏",
-              "job": "Director"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "104歳、哲代さんのひとり暮らし",
-          "platforms": [
-            {
-              "name": "Catchplay",
-              "logo": "/bonc3GQiIbZVG9WyNYEYAI9mqFy.png"
-            }
-          ]
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1467188?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
         "id": 1300926,
         "titleZh": "憤怒鳥玩電影3：全家總動員",
         "titleEn": "The Angry Birds Movie 3",
@@ -17752,7 +17752,7 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 71,
+            "votes": 72,
             "lastChanged": "2026-11-28T16:22:44.093274+08:00"
           },
           "mc": {
@@ -19834,11 +19834,11 @@
         ],
         "crew": [
           {
-            "name": "Chalit Krileadmongkon",
+            "name": "ภาคภูมิ วงษ์จินดา",
             "job": "Director"
           },
           {
-            "name": "ภาคภูมิ วงษ์จินดา",
+            "name": "Chalit Krileadmongkon",
             "job": "Director"
           },
           {
@@ -19957,11 +19957,11 @@
           ],
           "crew": [
             {
-              "name": "Chalit Krileadmongkon",
+              "name": "ภาคภูมิ วงษ์จินดา",
               "job": "Director"
             },
             {
-              "name": "ภาคภูมิ วงษ์จินดา",
+              "name": "Chalit Krileadmongkon",
               "job": "Director"
             },
             {
@@ -24409,11 +24409,11 @@
         ],
         "crew": [
           {
-            "name": "王逸鈴",
+            "name": "Leong Siew-hong",
             "job": "Writer"
           },
           {
-            "name": "Leong Siew-hong",
+            "name": "王逸鈴",
             "job": "Writer"
           },
           {
@@ -24473,11 +24473,11 @@
           ],
           "crew": [
             {
-              "name": "王逸鈴",
+              "name": "Leong Siew-hong",
               "job": "Writer"
             },
             {
-              "name": "Leong Siew-hong",
+              "name": "王逸鈴",
               "job": "Writer"
             },
             {
@@ -24511,7 +24511,7 @@
           }
         ],
         "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/wi15mXRZlqMDcY75SJei3Mdx76p.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/pWIq67KsOPYwzrPdWAtEWNlyvMo.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/5GzUHy501w6ojOUTmSnb7wPl1wK.jpg",
         "voteAverage": "",
@@ -24618,7 +24618,7 @@
             "恐怖"
           ],
           "synopsis": "台北市的「辛亥隧道」雖連結繁華的大安區及文教著名的文山區，卻因附近有殯儀館及墳地，被封為「最陰路段」，鬼故事層出不窮，其中最知名的便是各種「鬼打牆」的遭遇，像是計乘車司機載到鬼乘客或機車騎士見到路邊的長髮女子之後就再也開不出隧道等。經過多年籌備和田調，「辛亥隧道」的故事終於要影像化，揭開隧道鬧鬼的起源。",
-          "poster": "https://image.tmdb.org/t/p/w500/wi15mXRZlqMDcY75SJei3Mdx76p.jpg",
+          "poster": "https://image.tmdb.org/t/p/w500/pWIq67KsOPYwzrPdWAtEWNlyvMo.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/5GzUHy501w6ojOUTmSnb7wPl1wK.jpg",
           "voteAverage": "",
           "trailerKey": "c3G9vYOOvH0",
@@ -24845,12 +24845,12 @@
         ],
         "crew": [
           {
-            "name": "Dave Green",
-            "job": "Director"
-          },
-          {
             "name": "Samy Burch",
             "job": "Screenplay"
+          },
+          {
+            "name": "Dave Green",
+            "job": "Director"
           }
         ],
         "budget": 72000000,
@@ -24965,12 +24965,12 @@
           ],
           "crew": [
             {
-              "name": "Dave Green",
-              "job": "Director"
-            },
-            {
               "name": "Samy Burch",
               "job": "Screenplay"
+            },
+            {
+              "name": "Dave Green",
+              "job": "Director"
             }
           ],
           "budget": 72000000,
