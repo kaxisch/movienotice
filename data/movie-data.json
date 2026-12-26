@@ -1,12 +1,297 @@
 {
-  "generated_at": "2026-12-26T19:01:56.751961+08:00",
+  "generated_at": "2026-12-27T01:51:43.901027+08:00",
   "source": "api.themoviedb.org",
   "summary": {
-    "now_count": 75,
-    "soon_count": 74
+    "now_count": 76,
+    "soon_count": 78
   },
   "movies": {
     "now": [
+      {
+        "id": 200145,
+        "titleZh": "横道世之介",
+        "titleEn": "横道世之介",
+        "releaseDate": "2026-12-25",
+        "releaseYear": "2013",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-25",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/v2ADqXoOtkv9YIxRNVRyOAE9xnc.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/9HDeNxV4NDenwMzC1Gx9pnBeRZ2.jpg",
+        "voteAverage": "7.1",
+        "genre": [
+          "劇情",
+          "愛情",
+          "喜劇"
+        ],
+        "duration": 160,
+        "synopsis": "1987年，在長崎縣一個港灣小鎮出身、年值18歲的主人公－－横道世之介，隻身來到喧繁的東京就讀大學。性格憨直善良、不懂得拒絕別人的世之介，懵懂地學習著適應大都會的生活步伐，期間分別遇上大企業的千金小姐—與謝野祥子、大學同窗—倉持一平、神秘交際花—片瀬千春，以及對女性沒有興趣的同年生加藤雄介。  每日看似平淡的生活中，圍繞在身邊的眾人，漸漸被世之介的正能量感染，十多年匆匆過去了，驀然回首，已經分散不見的眾人不自覺地回憶到世之介，想起那一年與他的相遇。",
+        "imdb": "7.5",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 2370,
+            "lastChanged": "2026-12-27T01:51:43.901027+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "高良健吾",
+            "char": "Yonosuke Yokomichi",
+            "photo": "https://image.tmdb.org/t/p/w500/wb293WmYQ7yTAtf3opmhCoTJQfa.jpg"
+          },
+          {
+            "name": "吉高由里子",
+            "char": "Shōko Yosano",
+            "photo": "https://image.tmdb.org/t/p/w500/YJfw7d3ZbHyfLoeKnNBnKN0aRo.jpg"
+          },
+          {
+            "name": "池松壮亮",
+            "char": "Ippei Kuramochi",
+            "photo": "https://image.tmdb.org/t/p/w500/iLigRjUlOlcck5X8TW5T1j4VvoV.jpg"
+          },
+          {
+            "name": "伊藤歩",
+            "char": "Chiharu Katase",
+            "photo": "https://image.tmdb.org/t/p/w500/5Lon3bBtHjiFCyNLpiDNI2oVinj.jpg"
+          },
+          {
+            "name": "綾野剛",
+            "char": "Yusuke Kato",
+            "photo": "https://image.tmdb.org/t/p/w500/Ap5IuncBMYnABsvkEtsdoM92VTh.jpg"
+          },
+          {
+            "name": "朝倉あき",
+            "char": "Yui Akutsu",
+            "photo": "https://image.tmdb.org/t/p/w500/65ZiHTem1HFNx4aHBcqQPdRRsPn.jpg"
+          },
+          {
+            "name": "黒川芽以",
+            "char": "Sakura Osaki",
+            "photo": "https://image.tmdb.org/t/p/w500/ks4z5Vy2CRLpWsFp0tXHnvbCMKf.jpg"
+          },
+          {
+            "name": "柄本佑",
+            "char": "Ozawa",
+            "photo": "https://image.tmdb.org/t/p/w500/8XyxsIKNuvwTSCnfXzlN6Bmc5aO.jpg"
+          },
+          {
+            "name": "佐津川愛美",
+            "char": "Mutsumi Toi",
+            "photo": "https://image.tmdb.org/t/p/w500/3AFPVBclZGnr1pC4lvQDSKrxBau.jpg"
+          },
+          {
+            "name": "堀内敬子",
+            "char": "Kaori Yosano",
+            "photo": "https://image.tmdb.org/t/p/w500/3ofevrPHi4imacklV5Xc7uVOcIm.jpg"
+          },
+          {
+            "name": "井浦新",
+            "char": "Keisuke Murota",
+            "photo": "https://image.tmdb.org/t/p/w500/uJbyT6FDqDfVZKXpkDvRDS7NcQj.jpg"
+          },
+          {
+            "name": "國村隼",
+            "char": "Hiro Yosano",
+            "photo": "https://image.tmdb.org/t/p/w500/zC0GbuXQGPur7i8AkdPUWedmDKz.jpg"
+          },
+          {
+            "name": "きたろう",
+            "char": "Yozo Yokomichi",
+            "photo": "https://image.tmdb.org/t/p/w500/2L4TVkoMrdBbnRllnt1Y74SU4DL.jpg"
+          },
+          {
+            "name": "余貴美子",
+            "char": "Taeko Yokomichi",
+            "photo": "https://image.tmdb.org/t/p/w500/g1NZGtCzJKpqgdjNbNYaKBPyYRw.jpg"
+          },
+          {
+            "name": "大水洋介",
+            "char": "Kenji Ishida",
+            "photo": "https://image.tmdb.org/t/p/w500/uNGt472d3lbNduR9QgEwfz5Dqo8.jpg"
+          },
+          {
+            "name": "Konatsu Tanaka",
+            "char": "Yukie Seiji",
+            "photo": "https://image.tmdb.org/t/p/w500/vAV0E1VkiWBUorgM68FwuGmpZJC.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "沖田修一",
+            "job": "Director"
+          },
+          {
+            "name": "前田司郎",
+            "job": "Screenplay"
+          },
+          {
+            "name": "沖田修一",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "横道世之介",
+        "platforms": [
+          {
+            "name": "Catchplay",
+            "logo": "/bonc3GQiIbZVG9WyNYEYAI9mqFy.png"
+          },
+          {
+            "name": "Apple TV Store",
+            "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+          }
+        ],
+        "popularity": 3.0159,
+        "imdbId": "tt2151915",
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 160,
+          "genres": [
+            "劇情",
+            "愛情",
+            "喜劇"
+          ],
+          "synopsis": "1987年，在長崎縣一個港灣小鎮出身、年值18歲的主人公－－横道世之介，隻身來到喧繁的東京就讀大學。性格憨直善良、不懂得拒絕別人的世之介，懵懂地學習著適應大都會的生活步伐，期間分別遇上大企業的千金小姐—與謝野祥子、大學同窗—倉持一平、神秘交際花—片瀬千春，以及對女性沒有興趣的同年生加藤雄介。  每日看似平淡的生活中，圍繞在身邊的眾人，漸漸被世之介的正能量感染，十多年匆匆過去了，驀然回首，已經分散不見的眾人不自覺地回憶到世之介，想起那一年與他的相遇。",
+          "poster": "https://image.tmdb.org/t/p/w500/v2ADqXoOtkv9YIxRNVRyOAE9xnc.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/9HDeNxV4NDenwMzC1Gx9pnBeRZ2.jpg",
+          "voteAverage": "7.1",
+          "trailerKey": null,
+          "imdbId": "tt2151915",
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "高良健吾",
+              "char": "Yonosuke Yokomichi",
+              "photo": "https://image.tmdb.org/t/p/w500/wb293WmYQ7yTAtf3opmhCoTJQfa.jpg"
+            },
+            {
+              "name": "吉高由里子",
+              "char": "Shōko Yosano",
+              "photo": "https://image.tmdb.org/t/p/w500/YJfw7d3ZbHyfLoeKnNBnKN0aRo.jpg"
+            },
+            {
+              "name": "池松壮亮",
+              "char": "Ippei Kuramochi",
+              "photo": "https://image.tmdb.org/t/p/w500/iLigRjUlOlcck5X8TW5T1j4VvoV.jpg"
+            },
+            {
+              "name": "伊藤歩",
+              "char": "Chiharu Katase",
+              "photo": "https://image.tmdb.org/t/p/w500/5Lon3bBtHjiFCyNLpiDNI2oVinj.jpg"
+            },
+            {
+              "name": "綾野剛",
+              "char": "Yusuke Kato",
+              "photo": "https://image.tmdb.org/t/p/w500/Ap5IuncBMYnABsvkEtsdoM92VTh.jpg"
+            },
+            {
+              "name": "朝倉あき",
+              "char": "Yui Akutsu",
+              "photo": "https://image.tmdb.org/t/p/w500/65ZiHTem1HFNx4aHBcqQPdRRsPn.jpg"
+            },
+            {
+              "name": "黒川芽以",
+              "char": "Sakura Osaki",
+              "photo": "https://image.tmdb.org/t/p/w500/ks4z5Vy2CRLpWsFp0tXHnvbCMKf.jpg"
+            },
+            {
+              "name": "柄本佑",
+              "char": "Ozawa",
+              "photo": "https://image.tmdb.org/t/p/w500/8XyxsIKNuvwTSCnfXzlN6Bmc5aO.jpg"
+            },
+            {
+              "name": "佐津川愛美",
+              "char": "Mutsumi Toi",
+              "photo": "https://image.tmdb.org/t/p/w500/3AFPVBclZGnr1pC4lvQDSKrxBau.jpg"
+            },
+            {
+              "name": "堀内敬子",
+              "char": "Kaori Yosano",
+              "photo": "https://image.tmdb.org/t/p/w500/3ofevrPHi4imacklV5Xc7uVOcIm.jpg"
+            },
+            {
+              "name": "井浦新",
+              "char": "Keisuke Murota",
+              "photo": "https://image.tmdb.org/t/p/w500/uJbyT6FDqDfVZKXpkDvRDS7NcQj.jpg"
+            },
+            {
+              "name": "國村隼",
+              "char": "Hiro Yosano",
+              "photo": "https://image.tmdb.org/t/p/w500/zC0GbuXQGPur7i8AkdPUWedmDKz.jpg"
+            },
+            {
+              "name": "きたろう",
+              "char": "Yozo Yokomichi",
+              "photo": "https://image.tmdb.org/t/p/w500/2L4TVkoMrdBbnRllnt1Y74SU4DL.jpg"
+            },
+            {
+              "name": "余貴美子",
+              "char": "Taeko Yokomichi",
+              "photo": "https://image.tmdb.org/t/p/w500/g1NZGtCzJKpqgdjNbNYaKBPyYRw.jpg"
+            },
+            {
+              "name": "大水洋介",
+              "char": "Kenji Ishida",
+              "photo": "https://image.tmdb.org/t/p/w500/uNGt472d3lbNduR9QgEwfz5Dqo8.jpg"
+            },
+            {
+              "name": "Konatsu Tanaka",
+              "char": "Yukie Seiji",
+              "photo": "https://image.tmdb.org/t/p/w500/vAV0E1VkiWBUorgM68FwuGmpZJC.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "沖田修一",
+              "job": "Director"
+            },
+            {
+              "name": "前田司郎",
+              "job": "Screenplay"
+            },
+            {
+              "name": "沖田修一",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "横道世之介",
+          "platforms": [
+            {
+              "name": "Catchplay",
+              "logo": "/bonc3GQiIbZVG9WyNYEYAI9mqFy.png"
+            },
+            {
+              "name": "Apple TV Store",
+              "logo": "/qdEGArH3lKfFnAtYXMkSYk5wxuG.png"
+            }
+          ]
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/200145?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
       {
         "id": 1464829,
         "titleZh": "見晴世代",
@@ -2406,11 +2691,11 @@
         "crew": [
           {
             "name": "Robert Budreau",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "Robert Budreau",
-            "job": "Writer"
+            "job": "Director"
           }
         ],
         "budget": 0,
@@ -2526,11 +2811,11 @@
           "crew": [
             {
               "name": "Robert Budreau",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "Robert Budreau",
-              "job": "Writer"
+              "job": "Director"
             }
           ],
           "budget": 0,
@@ -3517,11 +3802,11 @@
         "crew": [
           {
             "name": "Ang Geck Geck",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "Ang Geck Geck",
-            "job": "Writer"
+            "job": "Director"
           }
         ],
         "budget": 0,
@@ -3636,11 +3921,11 @@
           "crew": [
             {
               "name": "Ang Geck Geck",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "Ang Geck Geck",
-              "job": "Writer"
+              "job": "Director"
             }
           ],
           "budget": 0,
@@ -4823,11 +5108,11 @@
         "crew": [
           {
             "name": "丹尼·維勒納夫",
-            "job": "Director"
+            "job": "Screenplay"
           },
           {
             "name": "丹尼·維勒納夫",
-            "job": "Screenplay"
+            "job": "Director"
           },
           {
             "name": "Brian K. Vaughan",
@@ -4948,11 +5233,11 @@
           "crew": [
             {
               "name": "丹尼·維勒納夫",
-              "job": "Director"
+              "job": "Screenplay"
             },
             {
               "name": "丹尼·維勒納夫",
-              "job": "Screenplay"
+              "job": "Director"
             },
             {
               "name": "Brian K. Vaughan",
@@ -4988,7 +5273,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/smf7tL7UcRPfFSeFTbvii9sgNlp.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-        "voteAverage": "7.7",
+        "voteAverage": "7.6",
         "genre": [
           "科幻",
           "恐怖",
@@ -5125,7 +5410,7 @@
           "synopsis": "戰爭讓日本歸零，而哥吉拉將一切推向負數深淵。兩年過去，日本歷經無數艱難掙扎，努力重建家園，終於一步步找回原本的日常。就在人類好不容易守住得來不易的和平之際，新的威脅驟然襲來，瞬間粉碎了希望。",
           "poster": "https://image.tmdb.org/t/p/w500/smf7tL7UcRPfFSeFTbvii9sgNlp.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/rV6aarXKIRU5Nk5RfJdbrOLw05a.jpg",
-          "voteAverage": "7.7",
+          "voteAverage": "7.6",
           "trailerKey": "ej4rt2o9OlA",
           "imdbId": "tt34384661",
           "countries": [
@@ -7748,7 +8033,7 @@
           {
             "name": "Lucy Boynton",
             "char": "AI Voice",
-            "photo": "https://image.tmdb.org/t/p/w500/znBMEv0NmBewhZWHUopmzEIYVyY.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/wKNUTqAfi3QW2t2MwMotwOXKkZx.jpg"
           }
         ],
         "crew": [
@@ -7757,11 +8042,11 @@
             "job": "Writer"
           },
           {
-            "name": "Martin Owen",
-            "job": "Director"
+            "name": "Matt Mitchell",
+            "job": "Writer"
           },
           {
-            "name": "伊卓瑞斯·艾巴",
+            "name": "Martin Owen",
             "job": "Director"
           }
         ],
@@ -7817,7 +8102,7 @@
             {
               "name": "Lucy Boynton",
               "char": "AI Voice",
-              "photo": "https://image.tmdb.org/t/p/w500/znBMEv0NmBewhZWHUopmzEIYVyY.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/wKNUTqAfi3QW2t2MwMotwOXKkZx.jpg"
             }
           ],
           "crew": [
@@ -7826,11 +8111,11 @@
               "job": "Writer"
             },
             {
-              "name": "Martin Owen",
-              "job": "Director"
+              "name": "Matt Mitchell",
+              "job": "Writer"
             },
             {
-              "name": "伊卓瑞斯·艾巴",
+              "name": "Martin Owen",
               "job": "Director"
             }
           ],
@@ -12133,7 +12418,7 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 245,
+            "votes": 246,
             "lastChanged": "2026-12-11T19:08:35.359729+08:00"
           },
           "mc": {
@@ -18148,6 +18433,271 @@
         "sourceBucket": "tmdb"
       },
       {
+        "id": 26280,
+        "titleZh": "聽媽媽的話",
+        "titleEn": "J'ai tué ma mère",
+        "releaseDate": "2027-01-01",
+        "releaseYear": "2009",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-01-01",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/5Qz5YnQPrEkdwNxAiKG1GiPtiqc.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/72G2cjD0sVmpkQqFkSmADUz0g5s.jpg",
+        "voteAverage": "7.4",
+        "genre": [
+          "劇情"
+        ],
+        "duration": 100,
+        "synopsis": "",
+        "imdb": "7.4",
+        "rt": "87%",
+        "mc": "77",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 32868,
+            "lastChanged": "2026-12-27T01:51:43.901027+08:00"
+          },
+          "rt": {
+            "source": "mdblist",
+            "votes": 23,
+            "lastChanged": "2026-12-27T01:51:43.901027+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 9,
+            "lastChanged": "2026-12-27T01:51:43.901027+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "Anne Dorval",
+            "char": "Chantale Lemming",
+            "photo": "https://image.tmdb.org/t/p/w500/qepLsxlg2p5qai1y2bwI2zUM5iz.jpg"
+          },
+          {
+            "name": "Xavier Dolan",
+            "char": "Hubert Minel",
+            "photo": "https://image.tmdb.org/t/p/w500/dfZnAEiwGjUkymUHf4zl6vR4uSp.jpg"
+          },
+          {
+            "name": "弗朗索瓦·阿諾德",
+            "char": "Antonin Rimbaud",
+            "photo": "https://image.tmdb.org/t/p/w500/2aPDGUGRcrBYmrQLc8AklEqp7xI.jpg"
+          },
+          {
+            "name": "Suzanne Clément",
+            "char": "Julie Cloutier",
+            "photo": "https://image.tmdb.org/t/p/w500/e0mxmpWuRxT2PfIi8BAPvLU2P2t.jpg"
+          },
+          {
+            "name": "Patricia Tulasne",
+            "char": "Hélène Rimbaud",
+            "photo": "https://image.tmdb.org/t/p/w500/2j11ix8yvoINGGfho4U5C96U4C0.jpg"
+          },
+          {
+            "name": "Niels Schneider",
+            "char": "Eric",
+            "photo": "https://image.tmdb.org/t/p/w500/59eN44ZM3dFznpmB4mh28KxDqHz.jpg"
+          },
+          {
+            "name": "Monique Spaziani",
+            "char": "Denise",
+            "photo": "https://image.tmdb.org/t/p/w500/cYJTsDaFH9Ipl9Lhu9uRhsbcSs1.jpg"
+          },
+          {
+            "name": "Pierre Chagnon",
+            "char": "Richard Minel",
+            "photo": "https://image.tmdb.org/t/p/w500/iqdvHnF92IvhLfiT7ZcKpYiK5u8.jpg"
+          },
+          {
+            "name": "Justin Caron",
+            "char": "Young Hubert",
+            "photo": null
+          },
+          {
+            "name": "Benoît Gouin",
+            "char": "Boarding School Principal",
+            "photo": "https://image.tmdb.org/t/p/w500/gk9ATIRu5EeMoK0VYNK7TOS7XDc.jpg"
+          },
+          {
+            "name": "Johanne-Marie Tremblay",
+            "char": "Boarding School Teacher",
+            "photo": "https://image.tmdb.org/t/p/w500/vjaIzsYH7qxImdpEO65hBVr3MpZ.jpg"
+          },
+          {
+            "name": "Hugolin Chevrette",
+            "char": "Student Fighter #1",
+            "photo": "https://image.tmdb.org/t/p/w500/qnLFyt88G5MLxskXlhLTNUvHH8C.jpg"
+          },
+          {
+            "name": "Francis Ducharme",
+            "char": "Student Fighter #2",
+            "photo": "https://image.tmdb.org/t/p/w500/qyhHHcFPz7SSMWC2Qno2WTMo035.jpg"
+          },
+          {
+            "name": "Pascale Audrey",
+            "char": "Art Professor",
+            "photo": "https://image.tmdb.org/t/p/w500/j2OQTOfUZV17EgdA2dSPXbshnje.jpg"
+          },
+          {
+            "name": "Émile Mailhiot",
+            "char": "Classroom Student #1",
+            "photo": "https://image.tmdb.org/t/p/w500/uCy1QKgYyWviHdsheu1ohO7oL0y.jpg"
+          },
+          {
+            "name": "Laurent-Christophe De Ruelle",
+            "char": "Classroom Student #2",
+            "photo": "https://image.tmdb.org/t/p/w500/xbuypD7N5bYRKa1OAQNfK5bnrmC.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Xavier Dolan",
+            "job": "Director"
+          },
+          {
+            "name": "Xavier Dolan",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "fr",
+        "origTitle": "J'ai tué ma mère",
+        "platforms": [],
+        "popularity": 1.9455,
+        "imdbId": "tt1424797",
+        "countries": [
+          "Canada"
+        ],
+        "detail": {
+          "duration": 100,
+          "genres": [
+            "劇情"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/5Qz5YnQPrEkdwNxAiKG1GiPtiqc.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/72G2cjD0sVmpkQqFkSmADUz0g5s.jpg",
+          "voteAverage": "7.4",
+          "trailerKey": null,
+          "imdbId": "tt1424797",
+          "countries": [
+            "Canada"
+          ],
+          "cast": [
+            {
+              "name": "Anne Dorval",
+              "char": "Chantale Lemming",
+              "photo": "https://image.tmdb.org/t/p/w500/qepLsxlg2p5qai1y2bwI2zUM5iz.jpg"
+            },
+            {
+              "name": "Xavier Dolan",
+              "char": "Hubert Minel",
+              "photo": "https://image.tmdb.org/t/p/w500/dfZnAEiwGjUkymUHf4zl6vR4uSp.jpg"
+            },
+            {
+              "name": "弗朗索瓦·阿諾德",
+              "char": "Antonin Rimbaud",
+              "photo": "https://image.tmdb.org/t/p/w500/2aPDGUGRcrBYmrQLc8AklEqp7xI.jpg"
+            },
+            {
+              "name": "Suzanne Clément",
+              "char": "Julie Cloutier",
+              "photo": "https://image.tmdb.org/t/p/w500/e0mxmpWuRxT2PfIi8BAPvLU2P2t.jpg"
+            },
+            {
+              "name": "Patricia Tulasne",
+              "char": "Hélène Rimbaud",
+              "photo": "https://image.tmdb.org/t/p/w500/2j11ix8yvoINGGfho4U5C96U4C0.jpg"
+            },
+            {
+              "name": "Niels Schneider",
+              "char": "Eric",
+              "photo": "https://image.tmdb.org/t/p/w500/59eN44ZM3dFznpmB4mh28KxDqHz.jpg"
+            },
+            {
+              "name": "Monique Spaziani",
+              "char": "Denise",
+              "photo": "https://image.tmdb.org/t/p/w500/cYJTsDaFH9Ipl9Lhu9uRhsbcSs1.jpg"
+            },
+            {
+              "name": "Pierre Chagnon",
+              "char": "Richard Minel",
+              "photo": "https://image.tmdb.org/t/p/w500/iqdvHnF92IvhLfiT7ZcKpYiK5u8.jpg"
+            },
+            {
+              "name": "Justin Caron",
+              "char": "Young Hubert",
+              "photo": null
+            },
+            {
+              "name": "Benoît Gouin",
+              "char": "Boarding School Principal",
+              "photo": "https://image.tmdb.org/t/p/w500/gk9ATIRu5EeMoK0VYNK7TOS7XDc.jpg"
+            },
+            {
+              "name": "Johanne-Marie Tremblay",
+              "char": "Boarding School Teacher",
+              "photo": "https://image.tmdb.org/t/p/w500/vjaIzsYH7qxImdpEO65hBVr3MpZ.jpg"
+            },
+            {
+              "name": "Hugolin Chevrette",
+              "char": "Student Fighter #1",
+              "photo": "https://image.tmdb.org/t/p/w500/qnLFyt88G5MLxskXlhLTNUvHH8C.jpg"
+            },
+            {
+              "name": "Francis Ducharme",
+              "char": "Student Fighter #2",
+              "photo": "https://image.tmdb.org/t/p/w500/qyhHHcFPz7SSMWC2Qno2WTMo035.jpg"
+            },
+            {
+              "name": "Pascale Audrey",
+              "char": "Art Professor",
+              "photo": "https://image.tmdb.org/t/p/w500/j2OQTOfUZV17EgdA2dSPXbshnje.jpg"
+            },
+            {
+              "name": "Émile Mailhiot",
+              "char": "Classroom Student #1",
+              "photo": "https://image.tmdb.org/t/p/w500/uCy1QKgYyWviHdsheu1ohO7oL0y.jpg"
+            },
+            {
+              "name": "Laurent-Christophe De Ruelle",
+              "char": "Classroom Student #2",
+              "photo": "https://image.tmdb.org/t/p/w500/xbuypD7N5bYRKa1OAQNfK5bnrmC.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Xavier Dolan",
+              "job": "Director"
+            },
+            {
+              "name": "Xavier Dolan",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "fr",
+          "origTitle": "J'ai tué ma mère",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/26280?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
         "id": 969681,
         "titleZh": "蜘蛛人：重生日",
         "titleEn": "Spider-Man: Brand New Day",
@@ -18767,14 +19317,14 @@
         "trailerKey": "lyan7IXqfPA",
         "cast": [
           {
-            "name": "山姆·洛克威",
-            "char": "Lee",
-            "photo": "https://image.tmdb.org/t/p/w500/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
-          },
-          {
             "name": "約翰·馬克維奇",
             "char": "Chris",
             "photo": "https://image.tmdb.org/t/p/w500/7GoOdGNc4ra1L0F5nJTkmIB37iu.jpg"
+          },
+          {
+            "name": "山姆·洛克威",
+            "char": "Lee",
+            "photo": "https://image.tmdb.org/t/p/w500/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
           },
           {
             "name": "史蒂夫·布希密",
@@ -18793,7 +19343,7 @@
           },
           {
             "name": "Parker Posey",
-            "char": "Marge",
+            "char": "Margie",
             "photo": "https://image.tmdb.org/t/p/w500/eWZbjpBmdW4nb2Fo3ekqABGqpzm.jpg"
           },
           {
@@ -18822,7 +19372,7 @@
             "photo": null
           },
           {
-            "name": "Laura Villa",
+            "name": "Laura Vila",
             "char": "Student",
             "photo": null
           },
@@ -18850,11 +19400,11 @@
         "crew": [
           {
             "name": "馬丁·麥克唐納",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "馬丁·麥克唐納",
-            "job": "Writer"
+            "job": "Director"
           }
         ],
         "budget": 15000000,
@@ -18888,14 +19438,14 @@
           ],
           "cast": [
             {
-              "name": "山姆·洛克威",
-              "char": "Lee",
-              "photo": "https://image.tmdb.org/t/p/w500/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
-            },
-            {
               "name": "約翰·馬克維奇",
               "char": "Chris",
               "photo": "https://image.tmdb.org/t/p/w500/7GoOdGNc4ra1L0F5nJTkmIB37iu.jpg"
+            },
+            {
+              "name": "山姆·洛克威",
+              "char": "Lee",
+              "photo": "https://image.tmdb.org/t/p/w500/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg"
             },
             {
               "name": "史蒂夫·布希密",
@@ -18914,7 +19464,7 @@
             },
             {
               "name": "Parker Posey",
-              "char": "Marge",
+              "char": "Margie",
               "photo": "https://image.tmdb.org/t/p/w500/eWZbjpBmdW4nb2Fo3ekqABGqpzm.jpg"
             },
             {
@@ -18943,7 +19493,7 @@
               "photo": null
             },
             {
-              "name": "Laura Villa",
+              "name": "Laura Vila",
               "char": "Student",
               "photo": null
             },
@@ -18971,11 +19521,11 @@
           "crew": [
             {
               "name": "馬丁·麥克唐納",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "馬丁·麥克唐納",
-              "job": "Writer"
+              "job": "Director"
             }
           ],
           "budget": 15000000,
@@ -19366,11 +19916,11 @@
         ],
         "crew": [
           {
-            "name": "ภาคภูมิ วงษ์จินดา",
+            "name": "Chalit Krileadmongkon",
             "job": "Director"
           },
           {
-            "name": "Chalit Krileadmongkon",
+            "name": "ภาคภูมิ วงษ์จินดา",
             "job": "Director"
           },
           {
@@ -19489,11 +20039,11 @@
           ],
           "crew": [
             {
-              "name": "ภาคภูมิ วงษ์จินดา",
+              "name": "Chalit Krileadmongkon",
               "job": "Director"
             },
             {
-              "name": "Chalit Krileadmongkon",
+              "name": "ภาคภูมิ วงษ์จินดา",
               "job": "Director"
             },
             {
@@ -19910,11 +20460,11 @@
         "crew": [
           {
             "name": "Emmanuel Marre",
-            "job": "Director"
+            "job": "Screenplay"
           },
           {
             "name": "Emmanuel Marre",
-            "job": "Screenplay"
+            "job": "Director"
           }
         ],
         "budget": 0,
@@ -20030,11 +20580,11 @@
           "crew": [
             {
               "name": "Emmanuel Marre",
-              "job": "Director"
+              "job": "Screenplay"
             },
             {
               "name": "Emmanuel Marre",
-              "job": "Screenplay"
+              "job": "Director"
             }
           ],
           "budget": 0,
@@ -23369,6 +23919,257 @@
         "sourceBucket": "tmdb"
       },
       {
+        "id": 1503040,
+        "titleZh": "浪漫殺手",
+        "titleEn": "ロマンティック・キラー",
+        "releaseDate": "2027-01-15",
+        "releaseYear": "2025",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-01-15",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/sNweRdYBZv7MnGI0sRT5nH6KXXQ.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/2X6c7ReEDmC1guQHColocmcughI.jpg",
+        "voteAverage": "4.7",
+        "genre": [
+          "科幻",
+          "喜劇"
+        ],
+        "duration": 105,
+        "synopsis": "熱愛電玩、巧克力和貓的高中女生星野杏子對戀愛毫無興趣。某天，魔法使莉莉突然出現，說魔法世界靠戀愛的能量維持、如今陷入危機，要杏子在一個月內談一場戀愛，還用魔法奪走她最愛的電玩、巧克力和貓。轉學生香月司、青梅竹馬速水純太、某國的富家少爺小金井聖接連登場，杏子只能拚命躲開一個又一個戀愛陷阱……",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": "MDEoyK4Az48",
+        "cast": [
+          {
+            "name": "上白石萌歌",
+            "char": "Kyoko Hoshino",
+            "photo": "https://image.tmdb.org/t/p/w500/aBF4RdFWZbxyYVnQslgl3F5uCzR.jpg"
+          },
+          {
+            "name": "高橋恭平",
+            "char": "Tsukasa Katsuki",
+            "photo": "https://image.tmdb.org/t/p/w500/sNLPcVMZZqB8BEPYOYBR0L1FKTZ.jpg"
+          },
+          {
+            "name": "木村柾哉",
+            "char": "Junta Hayami",
+            "photo": "https://image.tmdb.org/t/p/w500/3STV1LW0D77s71yvAjynldCuGIT.jpg"
+          },
+          {
+            "name": "中島颯太",
+            "char": "Sei Koganei",
+            "photo": "https://image.tmdb.org/t/p/w500/ta7qeGM0cd81Q2lTL1zZ0UIdYhh.jpg"
+          },
+          {
+            "name": "Okawa Taiga",
+            "char": "Member of class 3-1",
+            "photo": "https://image.tmdb.org/t/p/w500/imLWUFDitMJUJekZ2st1K80PO5R.jpg"
+          },
+          {
+            "name": "道",
+            "char": "Handsome guys group member",
+            "photo": "https://image.tmdb.org/t/p/w500/ur5EYb9mn3r7ss4GViVG4QZStUO.jpg"
+          },
+          {
+            "name": "醍醐虎汰朗",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/i2pNaX2x4naW6Eyf4SGPypqh7To.jpg"
+          },
+          {
+            "name": "倉悠貴",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/dPTlgkUvQXPfc1yZLXSsdF5gOQM.jpg"
+          },
+          {
+            "name": "白濱亜嵐",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/aQhbfVKh3YFcUYd5KxS9LzB3QNV.jpg"
+          },
+          {
+            "name": "與那城奨",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/89472zOvnnM6MOuC3Hq7kMCBs3T.jpg"
+          },
+          {
+            "name": "佐藤大樹",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/16fuYbAiWXn3geiGu9zNanzAqxh.jpg"
+          },
+          {
+            "name": "上坂樹里",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/4DUqURiSN8uX6LRVB6TxlxyL1CO.jpg"
+          },
+          {
+            "name": "森香澄",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/1qIw9YjpnTsDoW5PZXfndlZlujs.jpg"
+          },
+          {
+            "name": "本多力",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/nwNAFZjBYv15HrV66vwUL60hBkv.jpg"
+          },
+          {
+            "name": "Hinata Todo",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/6nIfJ4VzL39Xc79gYAlNXu1Vzr1.jpg"
+          },
+          {
+            "name": "津田健次郎",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/yFpSPNHqYN4rdRiVpVaYmqXMkmi.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "英勉",
+            "job": "Director"
+          },
+          {
+            "name": "山岡潤平",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "ロマンティック・キラー",
+        "platforms": [],
+        "popularity": 2.1969,
+        "imdbId": "tt37435553",
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 105,
+          "genres": [
+            "科幻",
+            "喜劇"
+          ],
+          "synopsis": "熱愛電玩、巧克力和貓的高中女生星野杏子對戀愛毫無興趣。某天，魔法使莉莉突然出現，說魔法世界靠戀愛的能量維持、如今陷入危機，要杏子在一個月內談一場戀愛，還用魔法奪走她最愛的電玩、巧克力和貓。轉學生香月司、青梅竹馬速水純太、某國的富家少爺小金井聖接連登場，杏子只能拚命躲開一個又一個戀愛陷阱……",
+          "poster": "https://image.tmdb.org/t/p/w500/sNweRdYBZv7MnGI0sRT5nH6KXXQ.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/2X6c7ReEDmC1guQHColocmcughI.jpg",
+          "voteAverage": "4.7",
+          "trailerKey": "MDEoyK4Az48",
+          "imdbId": "tt37435553",
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "上白石萌歌",
+              "char": "Kyoko Hoshino",
+              "photo": "https://image.tmdb.org/t/p/w500/aBF4RdFWZbxyYVnQslgl3F5uCzR.jpg"
+            },
+            {
+              "name": "高橋恭平",
+              "char": "Tsukasa Katsuki",
+              "photo": "https://image.tmdb.org/t/p/w500/sNLPcVMZZqB8BEPYOYBR0L1FKTZ.jpg"
+            },
+            {
+              "name": "木村柾哉",
+              "char": "Junta Hayami",
+              "photo": "https://image.tmdb.org/t/p/w500/3STV1LW0D77s71yvAjynldCuGIT.jpg"
+            },
+            {
+              "name": "中島颯太",
+              "char": "Sei Koganei",
+              "photo": "https://image.tmdb.org/t/p/w500/ta7qeGM0cd81Q2lTL1zZ0UIdYhh.jpg"
+            },
+            {
+              "name": "Okawa Taiga",
+              "char": "Member of class 3-1",
+              "photo": "https://image.tmdb.org/t/p/w500/imLWUFDitMJUJekZ2st1K80PO5R.jpg"
+            },
+            {
+              "name": "道",
+              "char": "Handsome guys group member",
+              "photo": "https://image.tmdb.org/t/p/w500/ur5EYb9mn3r7ss4GViVG4QZStUO.jpg"
+            },
+            {
+              "name": "醍醐虎汰朗",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/i2pNaX2x4naW6Eyf4SGPypqh7To.jpg"
+            },
+            {
+              "name": "倉悠貴",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/dPTlgkUvQXPfc1yZLXSsdF5gOQM.jpg"
+            },
+            {
+              "name": "白濱亜嵐",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/aQhbfVKh3YFcUYd5KxS9LzB3QNV.jpg"
+            },
+            {
+              "name": "與那城奨",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/89472zOvnnM6MOuC3Hq7kMCBs3T.jpg"
+            },
+            {
+              "name": "佐藤大樹",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/16fuYbAiWXn3geiGu9zNanzAqxh.jpg"
+            },
+            {
+              "name": "上坂樹里",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/4DUqURiSN8uX6LRVB6TxlxyL1CO.jpg"
+            },
+            {
+              "name": "森香澄",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/1qIw9YjpnTsDoW5PZXfndlZlujs.jpg"
+            },
+            {
+              "name": "本多力",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/nwNAFZjBYv15HrV66vwUL60hBkv.jpg"
+            },
+            {
+              "name": "Hinata Todo",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/6nIfJ4VzL39Xc79gYAlNXu1Vzr1.jpg"
+            },
+            {
+              "name": "津田健次郎",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/yFpSPNHqYN4rdRiVpVaYmqXMkmi.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "英勉",
+              "job": "Director"
+            },
+            {
+              "name": "山岡潤平",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "ロマンティック・キラー",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1503040?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
         "id": 1520592,
         "titleZh": "暗流",
         "titleEn": "River",
@@ -23626,6 +24427,257 @@
           "platforms": []
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/1520592?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1537161,
+        "titleZh": "東京愛的證明",
+        "titleEn": "あかし",
+        "releaseDate": "2027-01-15",
+        "releaseYear": "2027",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-01-15",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/uFba6D9Xrhthi5iwOJYUyFMa3qs.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/kAINv6VvVN6nU2R4rfyG3g3IM1P.jpg",
+        "voteAverage": "",
+        "genre": [
+          "劇情"
+        ],
+        "duration": 100,
+        "synopsis": "",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "Mayumi Yoshida",
+            "char": "Kana",
+            "photo": "https://image.tmdb.org/t/p/w500/4YC4GYirJsoYlwKNQB1ewnbgj3R.jpg"
+          },
+          {
+            "name": "木野花",
+            "char": "Grandma",
+            "photo": "https://image.tmdb.org/t/p/w500/fw0iijyjfFFzibOZN0FqoxBPvpe.jpg"
+          },
+          {
+            "name": "田島亮",
+            "char": "Hiro",
+            "photo": "https://image.tmdb.org/t/p/w500/yHQ8gsUTxZiAXB5KUlaNwDAVLZi.jpg"
+          },
+          {
+            "name": "松原智恵子",
+            "char": "Wakako",
+            "photo": "https://image.tmdb.org/t/p/w500/t6ms64fzvYnAvvffxQST2kojvSe.jpg"
+          },
+          {
+            "name": "村井國夫",
+            "char": "Grandpa",
+            "photo": "https://image.tmdb.org/t/p/w500/cqtVi31xDD3M9N6pg2vbgUrvpsQ.jpg"
+          },
+          {
+            "name": "Jess McLeod",
+            "char": "Shelby",
+            "photo": "https://image.tmdb.org/t/p/w500/nJXORUI8JJVkYTCO4Lpjxz6VgzF.jpg"
+          },
+          {
+            "name": "菅田俊",
+            "char": "Tadashi",
+            "photo": "https://image.tmdb.org/t/p/w500/jlcZIG2sKDQS7RfhcTFC4Z6mimj.jpg"
+          },
+          {
+            "name": "annie the clumsy",
+            "char": "Mika",
+            "photo": "https://image.tmdb.org/t/p/w500/sIIjhGq7lIhacC8b1Qnpw5pxYJA.jpg"
+          },
+          {
+            "name": "柾賢志",
+            "char": "Nobu",
+            "photo": "https://image.tmdb.org/t/p/w500/EXxAY59YgjkZqR7WMjb9ybnsL9.jpg"
+          },
+          {
+            "name": "輝有子",
+            "char": "Tomomi",
+            "photo": null
+          },
+          {
+            "name": "Yuriko Ohnuma",
+            "char": "Seiko",
+            "photo": null
+          },
+          {
+            "name": "山崎将平",
+            "char": "Koji",
+            "photo": null
+          },
+          {
+            "name": "Tyson Ohya",
+            "char": "Ryu",
+            "photo": null
+          },
+          {
+            "name": "ヒロ・カナガワ",
+            "char": "Cab Driver",
+            "photo": "https://image.tmdb.org/t/p/w500/oXpKxlNED8KApjGOK75q8OF3zMs.jpg"
+          },
+          {
+            "name": "Sayaka Kunisada",
+            "char": "Young Wakako",
+            "photo": null
+          },
+          {
+            "name": "木村文",
+            "char": "Young Grandpa",
+            "photo": "https://image.tmdb.org/t/p/w500/rT33pSSDQbU62kiWz4CRWcRZ4VW.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Mayumi Yoshida",
+            "job": "Director"
+          },
+          {
+            "name": "Mayumi Yoshida",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "あかし",
+        "platforms": [],
+        "popularity": 1.1695,
+        "imdbId": "tt30409944",
+        "countries": [
+          "Canada",
+          "Japan"
+        ],
+        "detail": {
+          "duration": 100,
+          "genres": [
+            "劇情"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/uFba6D9Xrhthi5iwOJYUyFMa3qs.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/kAINv6VvVN6nU2R4rfyG3g3IM1P.jpg",
+          "voteAverage": "",
+          "trailerKey": null,
+          "imdbId": "tt30409944",
+          "countries": [
+            "Canada",
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "Mayumi Yoshida",
+              "char": "Kana",
+              "photo": "https://image.tmdb.org/t/p/w500/4YC4GYirJsoYlwKNQB1ewnbgj3R.jpg"
+            },
+            {
+              "name": "木野花",
+              "char": "Grandma",
+              "photo": "https://image.tmdb.org/t/p/w500/fw0iijyjfFFzibOZN0FqoxBPvpe.jpg"
+            },
+            {
+              "name": "田島亮",
+              "char": "Hiro",
+              "photo": "https://image.tmdb.org/t/p/w500/yHQ8gsUTxZiAXB5KUlaNwDAVLZi.jpg"
+            },
+            {
+              "name": "松原智恵子",
+              "char": "Wakako",
+              "photo": "https://image.tmdb.org/t/p/w500/t6ms64fzvYnAvvffxQST2kojvSe.jpg"
+            },
+            {
+              "name": "村井國夫",
+              "char": "Grandpa",
+              "photo": "https://image.tmdb.org/t/p/w500/cqtVi31xDD3M9N6pg2vbgUrvpsQ.jpg"
+            },
+            {
+              "name": "Jess McLeod",
+              "char": "Shelby",
+              "photo": "https://image.tmdb.org/t/p/w500/nJXORUI8JJVkYTCO4Lpjxz6VgzF.jpg"
+            },
+            {
+              "name": "菅田俊",
+              "char": "Tadashi",
+              "photo": "https://image.tmdb.org/t/p/w500/jlcZIG2sKDQS7RfhcTFC4Z6mimj.jpg"
+            },
+            {
+              "name": "annie the clumsy",
+              "char": "Mika",
+              "photo": "https://image.tmdb.org/t/p/w500/sIIjhGq7lIhacC8b1Qnpw5pxYJA.jpg"
+            },
+            {
+              "name": "柾賢志",
+              "char": "Nobu",
+              "photo": "https://image.tmdb.org/t/p/w500/EXxAY59YgjkZqR7WMjb9ybnsL9.jpg"
+            },
+            {
+              "name": "輝有子",
+              "char": "Tomomi",
+              "photo": null
+            },
+            {
+              "name": "Yuriko Ohnuma",
+              "char": "Seiko",
+              "photo": null
+            },
+            {
+              "name": "山崎将平",
+              "char": "Koji",
+              "photo": null
+            },
+            {
+              "name": "Tyson Ohya",
+              "char": "Ryu",
+              "photo": null
+            },
+            {
+              "name": "ヒロ・カナガワ",
+              "char": "Cab Driver",
+              "photo": "https://image.tmdb.org/t/p/w500/oXpKxlNED8KApjGOK75q8OF3zMs.jpg"
+            },
+            {
+              "name": "Sayaka Kunisada",
+              "char": "Young Wakako",
+              "photo": null
+            },
+            {
+              "name": "木村文",
+              "char": "Young Grandpa",
+              "photo": "https://image.tmdb.org/t/p/w500/rT33pSSDQbU62kiWz4CRWcRZ4VW.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Mayumi Yoshida",
+              "job": "Director"
+            },
+            {
+              "name": "Mayumi Yoshida",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "あかし",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1537161?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
@@ -24338,7 +25390,7 @@
         "crew": [
           {
             "name": "王逸鈴",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "Leong Siew-hong",
@@ -24346,7 +25398,7 @@
           },
           {
             "name": "王逸鈴",
-            "job": "Writer"
+            "job": "Director"
           }
         ],
         "budget": 0,
@@ -24402,7 +25454,7 @@
           "crew": [
             {
               "name": "王逸鈴",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "Leong Siew-hong",
@@ -24410,7 +25462,7 @@
             },
             {
               "name": "王逸鈴",
-              "job": "Writer"
+              "job": "Director"
             }
           ],
           "budget": 0,
@@ -24666,7 +25718,7 @@
         "duration": 94,
         "synopsis": "17世紀德國農村，有座荒廢多時的莊園，出現一名自稱繼承人的神祕士兵；「他」行事粗獷俐落，逐漸建立起權力和威信，卻因一場意外暴露真實身分，走向審判。",
         "imdb": "7.5",
-        "rt": "93%",
+        "rt": "92%",
         "mc": "88",
         "ratingMeta": {
           "imdb": {
@@ -24676,8 +25728,8 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 70,
-            "lastChanged": "2026-12-26T09:40:05.426691+08:00"
+            "votes": 71,
+            "lastChanged": "2026-12-27T01:51:43.901027+08:00"
           },
           "mc": {
             "source": "omdb",
@@ -24771,11 +25823,11 @@
         "crew": [
           {
             "name": "Markus Schleinzer",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "Markus Schleinzer",
-            "job": "Writer"
+            "job": "Director"
           },
           {
             "name": "Alexander Brom",
@@ -24894,11 +25946,11 @@
           "crew": [
             {
               "name": "Markus Schleinzer",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "Markus Schleinzer",
-              "job": "Writer"
+              "job": "Director"
             },
             {
               "name": "Alexander Brom",
@@ -25770,6 +26822,261 @@
         "sourceBucket": "tmdb"
       },
       {
+        "id": 213135,
+        "titleZh": "魚影之群",
+        "titleEn": "魚影の群れ",
+        "releaseDate": "2027-01-22",
+        "releaseYear": "1983",
+        "isRerelease": true,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-01-22",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/AwqEXQyywev0tLyjaCs3sGiBfVu.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/6uC3e6ynYcRO2don5Vp9REb6tji.jpg",
+        "voteAverage": "6.8",
+        "genre": [
+          "劇情"
+        ],
+        "duration": 141,
+        "synopsis": "討海為生的房次郎，每天都孤身駛船征戰漁場。靠著強健體魄與豐富經驗，他往往能滿載而歸，也藉此將相依為命的女兒鷺子撫養長大。然而，多年的辛勞養育，卻換來愛女與男友俊一私定終身的消息。暴怒的房次郎雖然拒絕同意婚事，卻在女兒的堅持下，默許俊一隨船見習。不諳海性的俊一漸漸能獨當一面，房次郎也垂垂老去，在同一座港灣分開過活的三人，始終未能解開心結。某日，俊一出海後失聯，焦急的鷺子只能回頭向老父求援，房次郎是否願意為女兒放下身段，重操舊舵？",
+        "imdb": "6.9",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 181,
+            "lastChanged": "2026-12-27T01:51:43.901027+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "緒形拳",
+            "char": "Fusajiro",
+            "photo": "https://image.tmdb.org/t/p/w500/t3V4ajdDNTNaLnH3xhOEAuOXmB6.jpg"
+          },
+          {
+            "name": "夏目雅子",
+            "char": "Tokiko",
+            "photo": "https://image.tmdb.org/t/p/w500/lVWx4XO9Evci9FgHwXXtWGXVroG.jpg"
+          },
+          {
+            "name": "佐藤浩市",
+            "char": "Shunichi",
+            "photo": "https://image.tmdb.org/t/p/w500/9HdEboDbi3hLVGwkgljQDznMZnb.jpg"
+          },
+          {
+            "name": "下川辰平",
+            "char": "Asami",
+            "photo": "https://image.tmdb.org/t/p/w500/wu6MQHClX8QXit254eoDI5IiScZ.jpg"
+          },
+          {
+            "name": "矢崎滋",
+            "char": "Shinichi",
+            "photo": "https://image.tmdb.org/t/p/w500/JL3lmAERHj97blVaaQxriV3w9q.jpg"
+          },
+          {
+            "name": "寺田農",
+            "char": "Fisherman",
+            "photo": "https://image.tmdb.org/t/p/w500/sMgy1Gn24zHOyy82ksabfZHaWcv.jpg"
+          },
+          {
+            "name": "木之元亮",
+            "char": "Fisherman",
+            "photo": "https://image.tmdb.org/t/p/w500/azgIsSqaDJigPwkT5g2E0Nhc3BY.jpg"
+          },
+          {
+            "name": "伊勢将人",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "伊藤裕平",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "かわいのどか",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "石川慎二",
+            "char": "",
+            "photo": null
+          },
+          {
+            "name": "レオナルド熊",
+            "char": "Kumagai",
+            "photo": null
+          },
+          {
+            "name": "工藤栄一",
+            "char": "Bar Owner",
+            "photo": "https://image.tmdb.org/t/p/w500/i9dg7USuxcwLvJ1Tts9HH9uoo8c.jpg"
+          },
+          {
+            "name": "石倉三郎",
+            "char": "Kishimoto",
+            "photo": "https://image.tmdb.org/t/p/w500/dGA2VnbwUIP6qed2aRAycKpCAsX.jpg"
+          },
+          {
+            "name": "三遊亭圓楽",
+            "char": "Eisuke",
+            "photo": "https://image.tmdb.org/t/p/w500/njd64hCIsY9nfFgcSwtu8OF4Hg3.jpg"
+          },
+          {
+            "name": "十朱幸代",
+            "char": "Aya",
+            "photo": "https://image.tmdb.org/t/p/w500/dcfuuEQLEqVHDVeEjPH65ePVZEL.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "相米慎二",
+            "job": "Director"
+          },
+          {
+            "name": "田中陽造",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "魚影の群れ",
+        "platforms": [],
+        "popularity": 0.6751,
+        "imdbId": "tt0085632",
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 141,
+          "genres": [
+            "劇情"
+          ],
+          "synopsis": "討海為生的房次郎，每天都孤身駛船征戰漁場。靠著強健體魄與豐富經驗，他往往能滿載而歸，也藉此將相依為命的女兒鷺子撫養長大。然而，多年的辛勞養育，卻換來愛女與男友俊一私定終身的消息。暴怒的房次郎雖然拒絕同意婚事，卻在女兒的堅持下，默許俊一隨船見習。不諳海性的俊一漸漸能獨當一面，房次郎也垂垂老去，在同一座港灣分開過活的三人，始終未能解開心結。某日，俊一出海後失聯，焦急的鷺子只能回頭向老父求援，房次郎是否願意為女兒放下身段，重操舊舵？",
+          "poster": "https://image.tmdb.org/t/p/w500/AwqEXQyywev0tLyjaCs3sGiBfVu.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/6uC3e6ynYcRO2don5Vp9REb6tji.jpg",
+          "voteAverage": "6.8",
+          "trailerKey": null,
+          "imdbId": "tt0085632",
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "緒形拳",
+              "char": "Fusajiro",
+              "photo": "https://image.tmdb.org/t/p/w500/t3V4ajdDNTNaLnH3xhOEAuOXmB6.jpg"
+            },
+            {
+              "name": "夏目雅子",
+              "char": "Tokiko",
+              "photo": "https://image.tmdb.org/t/p/w500/lVWx4XO9Evci9FgHwXXtWGXVroG.jpg"
+            },
+            {
+              "name": "佐藤浩市",
+              "char": "Shunichi",
+              "photo": "https://image.tmdb.org/t/p/w500/9HdEboDbi3hLVGwkgljQDznMZnb.jpg"
+            },
+            {
+              "name": "下川辰平",
+              "char": "Asami",
+              "photo": "https://image.tmdb.org/t/p/w500/wu6MQHClX8QXit254eoDI5IiScZ.jpg"
+            },
+            {
+              "name": "矢崎滋",
+              "char": "Shinichi",
+              "photo": "https://image.tmdb.org/t/p/w500/JL3lmAERHj97blVaaQxriV3w9q.jpg"
+            },
+            {
+              "name": "寺田農",
+              "char": "Fisherman",
+              "photo": "https://image.tmdb.org/t/p/w500/sMgy1Gn24zHOyy82ksabfZHaWcv.jpg"
+            },
+            {
+              "name": "木之元亮",
+              "char": "Fisherman",
+              "photo": "https://image.tmdb.org/t/p/w500/azgIsSqaDJigPwkT5g2E0Nhc3BY.jpg"
+            },
+            {
+              "name": "伊勢将人",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "伊藤裕平",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "かわいのどか",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "石川慎二",
+              "char": "",
+              "photo": null
+            },
+            {
+              "name": "レオナルド熊",
+              "char": "Kumagai",
+              "photo": null
+            },
+            {
+              "name": "工藤栄一",
+              "char": "Bar Owner",
+              "photo": "https://image.tmdb.org/t/p/w500/i9dg7USuxcwLvJ1Tts9HH9uoo8c.jpg"
+            },
+            {
+              "name": "石倉三郎",
+              "char": "Kishimoto",
+              "photo": "https://image.tmdb.org/t/p/w500/dGA2VnbwUIP6qed2aRAycKpCAsX.jpg"
+            },
+            {
+              "name": "三遊亭圓楽",
+              "char": "Eisuke",
+              "photo": "https://image.tmdb.org/t/p/w500/njd64hCIsY9nfFgcSwtu8OF4Hg3.jpg"
+            },
+            {
+              "name": "十朱幸代",
+              "char": "Aya",
+              "photo": "https://image.tmdb.org/t/p/w500/dcfuuEQLEqVHDVeEjPH65ePVZEL.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "相米慎二",
+              "job": "Director"
+            },
+            {
+              "name": "田中陽造",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "魚影の群れ",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/213135?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
         "id": 1260649,
         "titleZh": "野蠻遊戲：虛實世界",
         "titleEn": "Jumanji: Open World",
@@ -25786,7 +27093,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/lmtQ1hltmQhxqi20uEi2SAEhOqq.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-        "voteAverage": "7.5",
+        "voteAverage": "7.6",
         "genre": [
           "冒險",
           "喜劇",
@@ -25929,7 +27236,7 @@
           "synopsis": "",
           "poster": "https://image.tmdb.org/t/p/w500/lmtQ1hltmQhxqi20uEi2SAEhOqq.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-          "voteAverage": "7.5",
+          "voteAverage": "7.6",
           "trailerKey": "EeNgIvSFVYk",
           "imdbId": "tt26735127",
           "countries": [
