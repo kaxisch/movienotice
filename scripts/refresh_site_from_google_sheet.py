@@ -36,6 +36,8 @@ from publish_to_google_sheet import (
 ROOT_DIR = Path(__file__).resolve().parent.parent
 MOVIE_DATA_FILE = ROOT_DIR / "data" / "movie-data.json"
 MANUAL_RELEASES_FILE = ROOT_DIR / "data" / "manual-releases.json"
+# 人工排除西班牙版《La abuela》，保留同名的泰國版《詛母》。
+EXCLUDED_TMDB_IDS = {661791}
 WHITELIST_FILE = ROOT_DIR / "data" / "tw-whitelist.json"
 GOOGLE_SHEETS_RETRY_ATTEMPTS = 4
 GOOGLE_SHEETS_RETRY_DELAY = 2
@@ -423,6 +425,9 @@ def build_verified_output(candidates):
     transient_failure_ids = set()
 
     for index, tmdb_id in enumerate(ordered_ids, 1):
+        if tmdb_id in EXCLUDED_TMDB_IDS:
+            log(f"  Manually excluded TMDB {tmdb_id}")
+            continue
         log(f"TMDB candidate [{index}/{len(ordered_ids)}] {tmdb_id}")
         movie = weekly.tmdb_movie(tmdb_id)
         if not movie:

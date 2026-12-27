@@ -368,6 +368,25 @@ class CandidatePresenceTests(unittest.TestCase):
 
         self.assertEqual(output["tmdb_has_tw_date"], [])
 
+    def test_refresh_excludes_only_spanish_film_even_if_rediscovered(self):
+        today = datetime.now(timezone(timedelta(hours=8))).date()
+        date_tw = (today + timedelta(days=15)).isoformat()
+        candidates = [{"tmdb_id": i, "cinema_present": True} for i in (661791, 1480276)]
+        with (
+            patch.object(refresh, "load_current_site_ids", return_value=[661791]),
+            patch.object(refresh, "load_current_whitelist_ids", return_value=[661791]),
+            patch.object(refresh, "load_manual_releases", return_value=[]),
+            patch.object(weekly, "fetch_supplemental_soon_candidates", return_value=[{"id": 661791}]),
+            patch.object(weekly, "tmdb_movie", side_effect=lambda i: {"id": i, "title": "詛母"}),
+            patch.object(weekly, "tmdb_release_dates", return_value=[{
+                "iso_3166_1": "TW", "release_dates": [{"type": 3, "release_date": date_tw}]
+            }]),
+            patch.object(refresh.time, "sleep"),
+        ):
+            output, _, retry_ids = refresh.build_verified_output(candidates)
+        self.assertEqual([m["tmdb_id"] for m in output["tmdb_has_tw_date"]], [1480276])
+        self.assertNotIn(661791, retry_ids)
+
     def test_refresh_does_not_publish_near_term_tmdb_only_discovery(self):
         today = datetime.now(timezone(timedelta(hours=8))).date()
         release_date = (today + timedelta(days=30)).isoformat()
