@@ -1,12 +1,1648 @@
 {
-  "generated_at": "2026-12-30T15:10:25.588875+08:00",
+  "generated_at": "2026-12-31T01:17:45.453677+08:00",
   "source": "api.themoviedb.org",
   "summary": {
-    "now_count": 70,
-    "soon_count": 75
+    "now_count": 77,
+    "soon_count": 68
   },
   "movies": {
     "now": [
+      {
+        "id": 1300926,
+        "titleZh": "憤怒鳥玩電影3：全家總動員",
+        "titleEn": "The Angry Birds Movie 3",
+        "releaseDate": "2026-12-31",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-31",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/r0s6CNO3IbIeGEyJwzuRdySc71d.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+        "voteAverage": "6.9",
+        "genre": [
+          "冒險",
+          "動畫",
+          "喜劇",
+          "家庭",
+          "科幻"
+        ],
+        "duration": 96,
+        "synopsis": "一隻憤怒鳥將面對他到目前為止最大的挑戰，那就是當一個奶爸……同時還要拯救世界！.",
+        "imdb": "",
+        "rt": "28%",
+        "mc": "43",
+        "ratingMeta": {
+          "rt": {
+            "source": "mdblist",
+            "votes": 29,
+            "lastChanged": "2026-12-30T01:31:10.657340+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 9,
+            "lastChanged": "2026-12-23T18:49:43.714543+08:00"
+          }
+        },
+        "trailerKey": "2pMPBMZGo14",
+        "cast": [
+          {
+            "name": "傑森·蘇戴西斯",
+            "char": "Red (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/uuacnP9DOHMsmj8FhBi0cWWDgrn.jpg"
+          },
+          {
+            "name": "喬許·蓋德",
+            "char": "Chuck (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
+          },
+          {
+            "name": "瑞秋·布魯",
+            "char": "Silver (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
+          },
+          {
+            "name": "愛瑪·梅耶斯",
+            "char": "June (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/v1Y8RP39135ZOary9M4MbkrCAdn.jpg"
+          },
+          {
+            "name": "沃克·斯克堡",
+            "char": "Glider (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg"
+          },
+          {
+            "name": "Danny McBride",
+            "char": "Bomb (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg"
+          },
+          {
+            "name": "Marcello Hernández",
+            "char": "Kurt (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
+          },
+          {
+            "name": "提姆·羅賓森",
+            "char": "Porkchop (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
+          },
+          {
+            "name": "安娜·凱赫卡特",
+            "char": "Noelle (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/fdWbljGWJ0T9ViOYB3BohnArM16.jpg"
+          },
+          {
+            "name": "麥崔伊·拉曼克莉希南",
+            "char": "Ava (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/sLOiWUGC9nKIYCetNvC00Razztc.jpg"
+          },
+          {
+            "name": "Nikki Glaser",
+            "char": "Greta Winger (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/zF2UyqN6000VpUkgXVnM9JHuAhW.jpg"
+          },
+          {
+            "name": "Psalm West",
+            "char": "Olly (voice)",
+            "photo": null
+          },
+          {
+            "name": "Jimmy Donaldson",
+            "char": "Kenny Trotter (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/xB7yokhM69xmaUcNvw3CnE3rXGz.jpg"
+          },
+          {
+            "name": "Salish Matter",
+            "char": "Gemini (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/zXY0z0G2An4v2pkWvpw0oEM37MZ.jpg"
+          },
+          {
+            "name": "薩姆·理查森",
+            "char": "Dean Somberg (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/hUN7IIbegvL7aSqQI5KRWoqqJLm.jpg"
+          },
+          {
+            "name": "James Austin Johnson",
+            "char": "Fuzzy (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/cLflkCIg1ZbfZLbIltNWk4izrhT.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "John Rice",
+            "job": "Director"
+          },
+          {
+            "name": "Thurop Van Orman",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 63000000,
+        "revenue": 26000000,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "The Angry Birds Movie 3",
+        "platforms": [],
+        "popularity": 50.2493,
+        "imdbId": "tt32557122",
+        "countries": [
+          "Finland",
+          "Japan",
+          "United States",
+          "India",
+          "Hong Kong SAR China",
+          "United Kingdom"
+        ],
+        "detail": {
+          "duration": 96,
+          "genres": [
+            "冒險",
+            "動畫",
+            "喜劇",
+            "家庭",
+            "科幻"
+          ],
+          "synopsis": "一隻憤怒鳥將面對他到目前為止最大的挑戰，那就是當一個奶爸……同時還要拯救世界！.",
+          "poster": "https://image.tmdb.org/t/p/w500/r0s6CNO3IbIeGEyJwzuRdySc71d.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+          "voteAverage": "6.9",
+          "trailerKey": "2pMPBMZGo14",
+          "imdbId": "tt32557122",
+          "countries": [
+            "Finland",
+            "Japan",
+            "United States",
+            "India",
+            "Hong Kong SAR China",
+            "United Kingdom"
+          ],
+          "cast": [
+            {
+              "name": "傑森·蘇戴西斯",
+              "char": "Red (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/uuacnP9DOHMsmj8FhBi0cWWDgrn.jpg"
+            },
+            {
+              "name": "喬許·蓋德",
+              "char": "Chuck (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
+            },
+            {
+              "name": "瑞秋·布魯",
+              "char": "Silver (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
+            },
+            {
+              "name": "愛瑪·梅耶斯",
+              "char": "June (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/v1Y8RP39135ZOary9M4MbkrCAdn.jpg"
+            },
+            {
+              "name": "沃克·斯克堡",
+              "char": "Glider (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg"
+            },
+            {
+              "name": "Danny McBride",
+              "char": "Bomb (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg"
+            },
+            {
+              "name": "Marcello Hernández",
+              "char": "Kurt (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
+            },
+            {
+              "name": "提姆·羅賓森",
+              "char": "Porkchop (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
+            },
+            {
+              "name": "安娜·凱赫卡特",
+              "char": "Noelle (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/fdWbljGWJ0T9ViOYB3BohnArM16.jpg"
+            },
+            {
+              "name": "麥崔伊·拉曼克莉希南",
+              "char": "Ava (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/sLOiWUGC9nKIYCetNvC00Razztc.jpg"
+            },
+            {
+              "name": "Nikki Glaser",
+              "char": "Greta Winger (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/zF2UyqN6000VpUkgXVnM9JHuAhW.jpg"
+            },
+            {
+              "name": "Psalm West",
+              "char": "Olly (voice)",
+              "photo": null
+            },
+            {
+              "name": "Jimmy Donaldson",
+              "char": "Kenny Trotter (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/xB7yokhM69xmaUcNvw3CnE3rXGz.jpg"
+            },
+            {
+              "name": "Salish Matter",
+              "char": "Gemini (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/zXY0z0G2An4v2pkWvpw0oEM37MZ.jpg"
+            },
+            {
+              "name": "薩姆·理查森",
+              "char": "Dean Somberg (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/hUN7IIbegvL7aSqQI5KRWoqqJLm.jpg"
+            },
+            {
+              "name": "James Austin Johnson",
+              "char": "Fuzzy (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/cLflkCIg1ZbfZLbIltNWk4izrhT.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "John Rice",
+              "job": "Director"
+            },
+            {
+              "name": "Thurop Van Orman",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 63000000,
+          "revenue": 26000000,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "The Angry Birds Movie 3",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1300926?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1380163,
+        "titleZh": "擺佈",
+        "titleEn": "Pendulum",
+        "releaseDate": "2026-12-31",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-31",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/yggL7p4cgn17xd1CWbXClFAysQE.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/zD8AaOuVE0YCXixuTztxsWnIGfM.jpg",
+        "voteAverage": "10.0",
+        "genre": [
+          "懸疑",
+          "恐怖",
+          "驚悚"
+        ],
+        "duration": 109,
+        "synopsis": "派崔克與妻子艾比蓋兒在經歷一場創傷後，來到新墨西哥州一處與世隔絕的新時代靈修營療傷。艾比蓋兒逐漸被神祕的靈修領袖艾拉羅絲吸引，派崔克卻越來越多疑、恐懼。他究竟是眼看著妻子被邪教奪走，還是自己快要失去理智？派崔克必須在一切太遲之前，分辨什麼才是真實的……",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": "Ei5XiQ5SO2g",
+        "cast": [
+          {
+            "name": "喬瑟夫·高登-李維",
+            "char": "Patrick",
+            "photo": "https://image.tmdb.org/t/p/w500/dhv9f3AaozOjpvjAwVzOWlmmT2V.jpg"
+          },
+          {
+            "name": "菲比·迪諾佛",
+            "char": "Abigail",
+            "photo": "https://image.tmdb.org/t/p/w500/cviluUTn94TaPy9rlVSkHpgGxRR.jpg"
+          },
+          {
+            "name": "吉娜·瑪隆",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/kGwV9iLmfUxJ6a73ehr0QvAnc8C.jpg"
+          },
+          {
+            "name": "諾曼·李杜斯",
+            "char": "",
+            "photo": "https://image.tmdb.org/t/p/w500/ozHPdO5jAt7ozzdZUgyRAMNPSDW.jpg"
+          },
+          {
+            "name": "Jacki Weaver",
+            "char": "Ella-Rose",
+            "photo": "https://image.tmdb.org/t/p/w500/zalCqZnNQMKseFmwQwOlLrl3w2P.jpg"
+          },
+          {
+            "name": "Anna Deavere Smith",
+            "char": "Cora",
+            "photo": "https://image.tmdb.org/t/p/w500/1LJYoLzI26BBm4pmOJk4UT9vABt.jpg"
+          },
+          {
+            "name": "Kevin B. London",
+            "char": "Victor Vale",
+            "photo": null
+          },
+          {
+            "name": "Rebekah Wiggins",
+            "char": "Emily",
+            "photo": "https://image.tmdb.org/t/p/w500/bvdfj5BCIhLss2QWmoTX8KNEmPx.jpg"
+          },
+          {
+            "name": "Justin Peach",
+            "char": "Darius Balhor",
+            "photo": "https://image.tmdb.org/t/p/w500/v7cz0claZfRhTgGCsLx84wwHth1.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Mark Heyman",
+            "job": "Director"
+          },
+          {
+            "name": "Mark Heyman",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "Pendulum",
+        "platforms": [],
+        "popularity": 6.3326,
+        "imdbId": "tt34378250",
+        "countries": [
+          "United States"
+        ],
+        "detail": {
+          "duration": 109,
+          "genres": [
+            "懸疑",
+            "恐怖",
+            "驚悚"
+          ],
+          "synopsis": "派崔克與妻子艾比蓋兒在經歷一場創傷後，來到新墨西哥州一處與世隔絕的新時代靈修營療傷。艾比蓋兒逐漸被神祕的靈修領袖艾拉羅絲吸引，派崔克卻越來越多疑、恐懼。他究竟是眼看著妻子被邪教奪走，還是自己快要失去理智？派崔克必須在一切太遲之前，分辨什麼才是真實的……",
+          "poster": "https://image.tmdb.org/t/p/w500/yggL7p4cgn17xd1CWbXClFAysQE.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/zD8AaOuVE0YCXixuTztxsWnIGfM.jpg",
+          "voteAverage": "10.0",
+          "trailerKey": "Ei5XiQ5SO2g",
+          "imdbId": "tt34378250",
+          "countries": [
+            "United States"
+          ],
+          "cast": [
+            {
+              "name": "喬瑟夫·高登-李維",
+              "char": "Patrick",
+              "photo": "https://image.tmdb.org/t/p/w500/dhv9f3AaozOjpvjAwVzOWlmmT2V.jpg"
+            },
+            {
+              "name": "菲比·迪諾佛",
+              "char": "Abigail",
+              "photo": "https://image.tmdb.org/t/p/w500/cviluUTn94TaPy9rlVSkHpgGxRR.jpg"
+            },
+            {
+              "name": "吉娜·瑪隆",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/kGwV9iLmfUxJ6a73ehr0QvAnc8C.jpg"
+            },
+            {
+              "name": "諾曼·李杜斯",
+              "char": "",
+              "photo": "https://image.tmdb.org/t/p/w500/ozHPdO5jAt7ozzdZUgyRAMNPSDW.jpg"
+            },
+            {
+              "name": "Jacki Weaver",
+              "char": "Ella-Rose",
+              "photo": "https://image.tmdb.org/t/p/w500/zalCqZnNQMKseFmwQwOlLrl3w2P.jpg"
+            },
+            {
+              "name": "Anna Deavere Smith",
+              "char": "Cora",
+              "photo": "https://image.tmdb.org/t/p/w500/1LJYoLzI26BBm4pmOJk4UT9vABt.jpg"
+            },
+            {
+              "name": "Kevin B. London",
+              "char": "Victor Vale",
+              "photo": null
+            },
+            {
+              "name": "Rebekah Wiggins",
+              "char": "Emily",
+              "photo": "https://image.tmdb.org/t/p/w500/bvdfj5BCIhLss2QWmoTX8KNEmPx.jpg"
+            },
+            {
+              "name": "Justin Peach",
+              "char": "Darius Balhor",
+              "photo": "https://image.tmdb.org/t/p/w500/v7cz0claZfRhTgGCsLx84wwHth1.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Mark Heyman",
+              "job": "Director"
+            },
+            {
+              "name": "Mark Heyman",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "Pendulum",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1380163?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1408207,
+        "titleZh": "西元0年",
+        "titleEn": "Zero A.D.: The Birth of Christ",
+        "releaseDate": "2026-12-31",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-31",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+        "voteAverage": "7.7",
+        "genre": [
+          "劇情",
+          "驚悚"
+        ],
+        "duration": 115,
+        "synopsis": "殘暴多疑的希律王聽聞預言，將有一位改變歷史的嬰孩降生，未來將奪走他的王位。為了保住權力，希律王下令屠殺伯利恆所有的男嬰。年輕的瑪利亞與約瑟只能帶著剛出生的孩子逃亡，在希律王的血腥追殺下，守護這個被寄予救世希望的生命……",
+        "imdb": "6.0",
+        "rt": "41%",
+        "mc": "28",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 2074,
+            "lastChanged": "2026-12-18T13:52:43.254906+08:00"
+          },
+          "rt": {
+            "source": "mdblist",
+            "votes": 39,
+            "lastChanged": "2026-12-31T01:17:45.453677+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 4,
+            "lastChanged": "2026-12-13T21:50:14.889384+08:00"
+          }
+        },
+        "trailerKey": "8BFaauXtKB0",
+        "cast": [
+          {
+            "name": "Deva Cassel",
+            "char": "Mary",
+            "photo": "https://image.tmdb.org/t/p/w500/h7ZrTLkgZKbo4bHqtTWEE0vvFmR.jpg"
+          },
+          {
+            "name": "Jamie Ward",
+            "char": "Joseph",
+            "photo": "https://image.tmdb.org/t/p/w500/pQU2FMStrAkV7Eh3NxwgUs2ApQ9.jpg"
+          },
+          {
+            "name": "吉姆·卡維佐",
+            "char": "King Herod",
+            "photo": "https://image.tmdb.org/t/p/w500/3dwavYsGYA6zzzipfdLIHbudIZW.jpg"
+          },
+          {
+            "name": "山姆·沃辛頓",
+            "char": "Antipater",
+            "photo": "https://image.tmdb.org/t/p/w500/vM1WIfYQ1HUBtlVPwB9Hp9fLcn8.jpg"
+          },
+          {
+            "name": "班曼德森",
+            "char": "Nahash",
+            "photo": "https://image.tmdb.org/t/p/w500/uRB2ufOpCNun8G1LPsZJPnfhavb.jpg"
+          },
+          {
+            "name": "Gael García Bernal",
+            "char": "Joachim",
+            "photo": "https://image.tmdb.org/t/p/w500/7uEO29wtdyY9bjt2JN43gVpE6vt.jpg"
+          },
+          {
+            "name": "James Oliver Wheatley",
+            "char": "Dismas",
+            "photo": "https://image.tmdb.org/t/p/w500/9h2uhnNzfQZEPKkFR0vDNGZnurU.jpg"
+          },
+          {
+            "name": "Yahya Mahayni",
+            "char": "Mordecai",
+            "photo": "https://image.tmdb.org/t/p/w500/kC4BC6BI3eR1Cn73tatConv28l.jpg"
+          },
+          {
+            "name": "Marco Khan",
+            "char": "Melchior / Astrologer",
+            "photo": "https://image.tmdb.org/t/p/w500/mZhRtwJinLGh7a6R0qcwK7sBeEs.jpg"
+          },
+          {
+            "name": "Valentina Kamenova",
+            "char": "Mother",
+            "photo": null
+          },
+          {
+            "name": "Akin Gazi",
+            "char": "General Baruch",
+            "photo": "https://image.tmdb.org/t/p/w500/c0syqzuQ8cD56VcnLhbew8cS3EX.jpg"
+          },
+          {
+            "name": "Luca  Riemma",
+            "char": "Gaspar, King of india / The Scholar",
+            "photo": "https://image.tmdb.org/t/p/w500/2FeDDk1LWCBtIsqVkRCCpJB23pp.jpg"
+          },
+          {
+            "name": "Sophie Sloan",
+            "char": "Young Mary",
+            "photo": "https://image.tmdb.org/t/p/w500/orJhg6oQ4h2qdBSTaKSwdEvD4xa.jpg"
+          },
+          {
+            "name": "Aïssam Bouali",
+            "char": "Ezekiel",
+            "photo": "https://image.tmdb.org/t/p/w500/bUsUqtF4tjXDMytMggMAx5xUJvv.jpg"
+          },
+          {
+            "name": "Mayssae El Halla",
+            "char": "Rachel",
+            "photo": null
+          },
+          {
+            "name": "David Harewood",
+            "char": "Balthazar",
+            "photo": "https://image.tmdb.org/t/p/w500/kjWRYwRGQco0C4p2iIh2RV86fi7.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Alejandro Monteverde",
+            "job": "Director"
+          },
+          {
+            "name": "Alejandro Monteverde",
+            "job": "Writer"
+          },
+          {
+            "name": "Rod Barr",
+            "job": "Writer"
+          }
+        ],
+        "budget": 17500000,
+        "revenue": 23108453,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "Zero A.D.: The Birth of Christ",
+        "platforms": [],
+        "popularity": 20.6265,
+        "imdbId": "tt34491649",
+        "countries": [
+          "United States",
+          "Morocco"
+        ],
+        "detail": {
+          "duration": 115,
+          "genres": [
+            "劇情",
+            "驚悚"
+          ],
+          "synopsis": "殘暴多疑的希律王聽聞預言，將有一位改變歷史的嬰孩降生，未來將奪走他的王位。為了保住權力，希律王下令屠殺伯利恆所有的男嬰。年輕的瑪利亞與約瑟只能帶著剛出生的孩子逃亡，在希律王的血腥追殺下，守護這個被寄予救世希望的生命……",
+          "poster": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
+          "voteAverage": "7.7",
+          "trailerKey": "8BFaauXtKB0",
+          "imdbId": "tt34491649",
+          "countries": [
+            "United States",
+            "Morocco"
+          ],
+          "cast": [
+            {
+              "name": "Deva Cassel",
+              "char": "Mary",
+              "photo": "https://image.tmdb.org/t/p/w500/h7ZrTLkgZKbo4bHqtTWEE0vvFmR.jpg"
+            },
+            {
+              "name": "Jamie Ward",
+              "char": "Joseph",
+              "photo": "https://image.tmdb.org/t/p/w500/pQU2FMStrAkV7Eh3NxwgUs2ApQ9.jpg"
+            },
+            {
+              "name": "吉姆·卡維佐",
+              "char": "King Herod",
+              "photo": "https://image.tmdb.org/t/p/w500/3dwavYsGYA6zzzipfdLIHbudIZW.jpg"
+            },
+            {
+              "name": "山姆·沃辛頓",
+              "char": "Antipater",
+              "photo": "https://image.tmdb.org/t/p/w500/vM1WIfYQ1HUBtlVPwB9Hp9fLcn8.jpg"
+            },
+            {
+              "name": "班曼德森",
+              "char": "Nahash",
+              "photo": "https://image.tmdb.org/t/p/w500/uRB2ufOpCNun8G1LPsZJPnfhavb.jpg"
+            },
+            {
+              "name": "Gael García Bernal",
+              "char": "Joachim",
+              "photo": "https://image.tmdb.org/t/p/w500/7uEO29wtdyY9bjt2JN43gVpE6vt.jpg"
+            },
+            {
+              "name": "James Oliver Wheatley",
+              "char": "Dismas",
+              "photo": "https://image.tmdb.org/t/p/w500/9h2uhnNzfQZEPKkFR0vDNGZnurU.jpg"
+            },
+            {
+              "name": "Yahya Mahayni",
+              "char": "Mordecai",
+              "photo": "https://image.tmdb.org/t/p/w500/kC4BC6BI3eR1Cn73tatConv28l.jpg"
+            },
+            {
+              "name": "Marco Khan",
+              "char": "Melchior / Astrologer",
+              "photo": "https://image.tmdb.org/t/p/w500/mZhRtwJinLGh7a6R0qcwK7sBeEs.jpg"
+            },
+            {
+              "name": "Valentina Kamenova",
+              "char": "Mother",
+              "photo": null
+            },
+            {
+              "name": "Akin Gazi",
+              "char": "General Baruch",
+              "photo": "https://image.tmdb.org/t/p/w500/c0syqzuQ8cD56VcnLhbew8cS3EX.jpg"
+            },
+            {
+              "name": "Luca  Riemma",
+              "char": "Gaspar, King of india / The Scholar",
+              "photo": "https://image.tmdb.org/t/p/w500/2FeDDk1LWCBtIsqVkRCCpJB23pp.jpg"
+            },
+            {
+              "name": "Sophie Sloan",
+              "char": "Young Mary",
+              "photo": "https://image.tmdb.org/t/p/w500/orJhg6oQ4h2qdBSTaKSwdEvD4xa.jpg"
+            },
+            {
+              "name": "Aïssam Bouali",
+              "char": "Ezekiel",
+              "photo": "https://image.tmdb.org/t/p/w500/bUsUqtF4tjXDMytMggMAx5xUJvv.jpg"
+            },
+            {
+              "name": "Mayssae El Halla",
+              "char": "Rachel",
+              "photo": null
+            },
+            {
+              "name": "David Harewood",
+              "char": "Balthazar",
+              "photo": "https://image.tmdb.org/t/p/w500/kjWRYwRGQco0C4p2iIh2RV86fi7.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Alejandro Monteverde",
+              "job": "Director"
+            },
+            {
+              "name": "Alejandro Monteverde",
+              "job": "Writer"
+            },
+            {
+              "name": "Rod Barr",
+              "job": "Writer"
+            }
+          ],
+          "budget": 17500000,
+          "revenue": 23108453,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "Zero A.D.: The Birth of Christ",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1408207?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1432474,
+        "titleZh": "年輕歲月",
+        "titleEn": "Nimrods",
+        "releaseDate": "2026-12-31",
+        "releaseYear": "2025",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-31",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/ufBKyM0rab7PnHVYNCoJtEl5eLh.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/xZBJj34pgaFCvAEoesIKDxVq3oe.jpg",
+        "voteAverage": "6.5",
+        "genre": [
+          "喜劇",
+          "音樂"
+        ],
+        "duration": 107,
+        "synopsis": "",
+        "imdb": "7.0",
+        "rt": "72%",
+        "mc": "55",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 1188,
+            "lastChanged": "2026-11-28T16:22:44.093274+08:00"
+          },
+          "rt": {
+            "source": "mdblist",
+            "votes": 72,
+            "lastChanged": "2026-11-28T16:22:44.093274+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 11,
+            "lastChanged": "2026-11-28T16:22:44.093274+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "梅森·泰晤士",
+            "char": "Tommy",
+            "photo": "https://image.tmdb.org/t/p/w500/SfoR8rDtlacuxAHa3mRUfHChEf.jpg"
+          },
+          {
+            "name": "Kylr Coffman",
+            "char": "Fred",
+            "photo": "https://image.tmdb.org/t/p/w500/yJByP7Umju2FjCY16ePt9wRRPTZ.jpg"
+          },
+          {
+            "name": "萊恩·福斯特",
+            "char": "Chad",
+            "photo": "https://image.tmdb.org/t/p/w500/kTGCcDGNMrsUM53k3pQ8LymE6pe.jpg"
+          },
+          {
+            "name": "珍娜·費舍",
+            "char": "Jodi",
+            "photo": "https://image.tmdb.org/t/p/w500/qaWWHqpRg8PmM7vChUCv6k6C2Bg.jpg"
+          },
+          {
+            "name": "麥肯娜·葛瑞絲",
+            "char": "Olivia",
+            "photo": "https://image.tmdb.org/t/p/w500/liUIubLxm7uaClq1ASwDOx0mwnq.jpg"
+          },
+          {
+            "name": "Angela Kinsey",
+            "char": "Wilma",
+            "photo": "https://image.tmdb.org/t/p/w500/qHFidnMcFqUWdMFyjmXufBlYckd.jpg"
+          },
+          {
+            "name": "Keen Ruffalo",
+            "char": "Wayne",
+            "photo": "https://image.tmdb.org/t/p/w500/un5mysGvVychAs3Z2Dkls39dwYA.jpg"
+          },
+          {
+            "name": "Ignacio Diaz-Silverio",
+            "char": "Keith",
+            "photo": "https://image.tmdb.org/t/p/w500/ccNZXbW6Grb7ugr7JOkJfCZFekx.jpg"
+          },
+          {
+            "name": "Billie Joe Armstrong",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/upYUoLOi7xypknbNQmYVbLCekM4.jpg"
+          },
+          {
+            "name": "Mike Dirnt",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/vIj8aqgzA07mpaev4kNYDCGJD3H.jpg"
+          },
+          {
+            "name": "Tré Cool",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/20HZWqKtW8r6Yo8i76yZOPYrEg8.jpg"
+          },
+          {
+            "name": "Harper Marie Kirk",
+            "char": "Cassidy",
+            "photo": null
+          },
+          {
+            "name": "弗雷德·阿米森",
+            "char": "Jim",
+            "photo": "https://image.tmdb.org/t/p/w500/rhPN8Zx6nrtNiQN2JwPkJ3ZFJ9z.jpg"
+          },
+          {
+            "name": "鮑比·李",
+            "char": "Otis",
+            "photo": "https://image.tmdb.org/t/p/w500/90TyhVb7OfyHPmj3ZVX6hEjHGlD.jpg"
+          },
+          {
+            "name": "Jolene Blalock",
+            "char": "Deb",
+            "photo": "https://image.tmdb.org/t/p/w500/yiinZvN39DQU0SyfrOadbEXogAi.jpg"
+          },
+          {
+            "name": "Barbara Sandlin",
+            "char": "Teacher",
+            "photo": "https://image.tmdb.org/t/p/w500/5PUMbJQ3j0xlWGdSURCA7TNXQJn.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Lee Kirk",
+            "job": "Director"
+          },
+          {
+            "name": "Lee Kirk",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 1295050,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "Nimrods",
+        "platforms": [],
+        "popularity": 6.4839,
+        "imdbId": "tt34895535",
+        "countries": [
+          "United States"
+        ],
+        "detail": {
+          "duration": 107,
+          "genres": [
+            "喜劇",
+            "音樂"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/ufBKyM0rab7PnHVYNCoJtEl5eLh.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/xZBJj34pgaFCvAEoesIKDxVq3oe.jpg",
+          "voteAverage": "6.5",
+          "trailerKey": null,
+          "imdbId": "tt34895535",
+          "countries": [
+            "United States"
+          ],
+          "cast": [
+            {
+              "name": "梅森·泰晤士",
+              "char": "Tommy",
+              "photo": "https://image.tmdb.org/t/p/w500/SfoR8rDtlacuxAHa3mRUfHChEf.jpg"
+            },
+            {
+              "name": "Kylr Coffman",
+              "char": "Fred",
+              "photo": "https://image.tmdb.org/t/p/w500/yJByP7Umju2FjCY16ePt9wRRPTZ.jpg"
+            },
+            {
+              "name": "萊恩·福斯特",
+              "char": "Chad",
+              "photo": "https://image.tmdb.org/t/p/w500/kTGCcDGNMrsUM53k3pQ8LymE6pe.jpg"
+            },
+            {
+              "name": "珍娜·費舍",
+              "char": "Jodi",
+              "photo": "https://image.tmdb.org/t/p/w500/qaWWHqpRg8PmM7vChUCv6k6C2Bg.jpg"
+            },
+            {
+              "name": "麥肯娜·葛瑞絲",
+              "char": "Olivia",
+              "photo": "https://image.tmdb.org/t/p/w500/liUIubLxm7uaClq1ASwDOx0mwnq.jpg"
+            },
+            {
+              "name": "Angela Kinsey",
+              "char": "Wilma",
+              "photo": "https://image.tmdb.org/t/p/w500/qHFidnMcFqUWdMFyjmXufBlYckd.jpg"
+            },
+            {
+              "name": "Keen Ruffalo",
+              "char": "Wayne",
+              "photo": "https://image.tmdb.org/t/p/w500/un5mysGvVychAs3Z2Dkls39dwYA.jpg"
+            },
+            {
+              "name": "Ignacio Diaz-Silverio",
+              "char": "Keith",
+              "photo": "https://image.tmdb.org/t/p/w500/ccNZXbW6Grb7ugr7JOkJfCZFekx.jpg"
+            },
+            {
+              "name": "Billie Joe Armstrong",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/upYUoLOi7xypknbNQmYVbLCekM4.jpg"
+            },
+            {
+              "name": "Mike Dirnt",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/vIj8aqgzA07mpaev4kNYDCGJD3H.jpg"
+            },
+            {
+              "name": "Tré Cool",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/20HZWqKtW8r6Yo8i76yZOPYrEg8.jpg"
+            },
+            {
+              "name": "Harper Marie Kirk",
+              "char": "Cassidy",
+              "photo": null
+            },
+            {
+              "name": "弗雷德·阿米森",
+              "char": "Jim",
+              "photo": "https://image.tmdb.org/t/p/w500/rhPN8Zx6nrtNiQN2JwPkJ3ZFJ9z.jpg"
+            },
+            {
+              "name": "鮑比·李",
+              "char": "Otis",
+              "photo": "https://image.tmdb.org/t/p/w500/90TyhVb7OfyHPmj3ZVX6hEjHGlD.jpg"
+            },
+            {
+              "name": "Jolene Blalock",
+              "char": "Deb",
+              "photo": "https://image.tmdb.org/t/p/w500/yiinZvN39DQU0SyfrOadbEXogAi.jpg"
+            },
+            {
+              "name": "Barbara Sandlin",
+              "char": "Teacher",
+              "photo": "https://image.tmdb.org/t/p/w500/5PUMbJQ3j0xlWGdSURCA7TNXQJn.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Lee Kirk",
+              "job": "Director"
+            },
+            {
+              "name": "Lee Kirk",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 1295050,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "Nimrods",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1432474?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1585239,
+        "titleZh": "跑趴男孩",
+        "titleEn": "Club Kid",
+        "releaseDate": "2026-12-31",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-31",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/jZ1ZSkPDYhdgBZzQzqcFQ7lVjq9.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+        "voteAverage": "7.7",
+        "genre": [
+          "劇情",
+          "喜劇"
+        ],
+        "duration": 122,
+        "synopsis": "落魄的夜店咖彼得成天流連夜店、渾渾噩噩度日，直到一名素未謀面、年僅10歲的兒子艾羅，因母親驟逝而意外闖入他的人生，讓彼得被迫扛起成為父親的責任。隨著艾羅逐漸融入彼得混亂卻有趣的派對生活，兩人也磨合出麻吉般的父子情誼；然而，成人世界的殘酷現實接踵而至，彼得過去荒唐的生活方式，隨時可能讓這個得來不易的「家」瞬間瓦解，他能否告別耍酷的跑趴人生一夜長大？",
+        "imdb": "8.1",
+        "rt": "98%",
+        "mc": "81",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 427,
+            "lastChanged": "2026-11-28T16:22:44.093274+08:00"
+          },
+          "rt": {
+            "source": "mdblist",
+            "votes": 190,
+            "lastChanged": "2026-11-28T16:22:44.093274+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 37,
+            "lastChanged": "2026-11-28T16:22:44.093274+08:00"
+          }
+        },
+        "trailerKey": "RBWqEYXP4zQ",
+        "cast": [
+          {
+            "name": "Jordan Firstman",
+            "char": "Peter Green",
+            "photo": "https://image.tmdb.org/t/p/w500/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg"
+          },
+          {
+            "name": "Reggie Absolom",
+            "char": "Arlo Baker",
+            "photo": "https://image.tmdb.org/t/p/w500/yoNpZ3DsIpZmUooqcJmw7pCnspY.jpg"
+          },
+          {
+            "name": "卡拉·迪瓦伊",
+            "char": "Sophie",
+            "photo": "https://image.tmdb.org/t/p/w500/c4tJZGeygZf0tX2VCyOqzxICijb.jpg"
+          },
+          {
+            "name": "Diego Calva",
+            "char": "Oscar",
+            "photo": "https://image.tmdb.org/t/p/w500/6JrirYMMyt7xuWICSvROipsMjOm.jpg"
+          },
+          {
+            "name": "凡妮莎·珍·寇比",
+            "char": "Edison",
+            "photo": "https://image.tmdb.org/t/p/w500/hXJmhnsi6JwtlTLASj8mUMFzYdW.jpg"
+          },
+          {
+            "name": "Colleen Camp",
+            "char": "Evelyn",
+            "photo": "https://image.tmdb.org/t/p/w500/dGFq8Svh1oBRW9oRLbWfq6x9WAW.jpg"
+          },
+          {
+            "name": "Vicki Pepperdine",
+            "char": "Lydia Chestworth",
+            "photo": "https://image.tmdb.org/t/p/w500/yjB62bE4jH1KtAKDMjlicd27Em2.jpg"
+          },
+          {
+            "name": "Nigil Whyte",
+            "char": "Devon",
+            "photo": "https://image.tmdb.org/t/p/w500/hzoKJzP3gIEhuFIbtDqRYKze0jW.jpg"
+          },
+          {
+            "name": "Eldar İsgəndərov",
+            "char": "Nicky",
+            "photo": "https://image.tmdb.org/t/p/w500/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg"
+          },
+          {
+            "name": "Saturn Risin9",
+            "char": "Saffron",
+            "photo": "https://image.tmdb.org/t/p/w500/dN8FoFvDRwLBMYOog2n4jdtperV.jpg"
+          },
+          {
+            "name": "Miss Benny",
+            "char": "Almi",
+            "photo": "https://image.tmdb.org/t/p/w500/jLOnurv8aatAFGNrVHORFubfrud.jpg"
+          },
+          {
+            "name": "Alaska Riley",
+            "char": "Hanna",
+            "photo": null
+          },
+          {
+            "name": "Jamil Zraikat",
+            "char": "Taxi Driver",
+            "photo": null
+          },
+          {
+            "name": "Travis Jackson",
+            "char": "Carter",
+            "photo": null
+          },
+          {
+            "name": "Ben Hannon Hubley",
+            "char": "Gay 2",
+            "photo": null
+          },
+          {
+            "name": "Michael Cuby",
+            "char": "Gay 3",
+            "photo": null
+          }
+        ],
+        "crew": [
+          {
+            "name": "Jordan Firstman",
+            "job": "Director"
+          },
+          {
+            "name": "Jordan Firstman",
+            "job": "Writer"
+          }
+        ],
+        "budget": 5000000,
+        "revenue": 14657857,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "Club Kid",
+        "platforms": [],
+        "popularity": 57.7523,
+        "imdbId": "tt38058097",
+        "countries": [
+          "United States"
+        ],
+        "detail": {
+          "duration": 122,
+          "genres": [
+            "劇情",
+            "喜劇"
+          ],
+          "synopsis": "落魄的夜店咖彼得成天流連夜店、渾渾噩噩度日，直到一名素未謀面、年僅10歲的兒子艾羅，因母親驟逝而意外闖入他的人生，讓彼得被迫扛起成為父親的責任。隨著艾羅逐漸融入彼得混亂卻有趣的派對生活，兩人也磨合出麻吉般的父子情誼；然而，成人世界的殘酷現實接踵而至，彼得過去荒唐的生活方式，隨時可能讓這個得來不易的「家」瞬間瓦解，他能否告別耍酷的跑趴人生一夜長大？",
+          "poster": "https://image.tmdb.org/t/p/w500/jZ1ZSkPDYhdgBZzQzqcFQ7lVjq9.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+          "voteAverage": "7.7",
+          "trailerKey": "RBWqEYXP4zQ",
+          "imdbId": "tt38058097",
+          "countries": [
+            "United States"
+          ],
+          "cast": [
+            {
+              "name": "Jordan Firstman",
+              "char": "Peter Green",
+              "photo": "https://image.tmdb.org/t/p/w500/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg"
+            },
+            {
+              "name": "Reggie Absolom",
+              "char": "Arlo Baker",
+              "photo": "https://image.tmdb.org/t/p/w500/yoNpZ3DsIpZmUooqcJmw7pCnspY.jpg"
+            },
+            {
+              "name": "卡拉·迪瓦伊",
+              "char": "Sophie",
+              "photo": "https://image.tmdb.org/t/p/w500/c4tJZGeygZf0tX2VCyOqzxICijb.jpg"
+            },
+            {
+              "name": "Diego Calva",
+              "char": "Oscar",
+              "photo": "https://image.tmdb.org/t/p/w500/6JrirYMMyt7xuWICSvROipsMjOm.jpg"
+            },
+            {
+              "name": "凡妮莎·珍·寇比",
+              "char": "Edison",
+              "photo": "https://image.tmdb.org/t/p/w500/hXJmhnsi6JwtlTLASj8mUMFzYdW.jpg"
+            },
+            {
+              "name": "Colleen Camp",
+              "char": "Evelyn",
+              "photo": "https://image.tmdb.org/t/p/w500/dGFq8Svh1oBRW9oRLbWfq6x9WAW.jpg"
+            },
+            {
+              "name": "Vicki Pepperdine",
+              "char": "Lydia Chestworth",
+              "photo": "https://image.tmdb.org/t/p/w500/yjB62bE4jH1KtAKDMjlicd27Em2.jpg"
+            },
+            {
+              "name": "Nigil Whyte",
+              "char": "Devon",
+              "photo": "https://image.tmdb.org/t/p/w500/hzoKJzP3gIEhuFIbtDqRYKze0jW.jpg"
+            },
+            {
+              "name": "Eldar İsgəndərov",
+              "char": "Nicky",
+              "photo": "https://image.tmdb.org/t/p/w500/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg"
+            },
+            {
+              "name": "Saturn Risin9",
+              "char": "Saffron",
+              "photo": "https://image.tmdb.org/t/p/w500/dN8FoFvDRwLBMYOog2n4jdtperV.jpg"
+            },
+            {
+              "name": "Miss Benny",
+              "char": "Almi",
+              "photo": "https://image.tmdb.org/t/p/w500/jLOnurv8aatAFGNrVHORFubfrud.jpg"
+            },
+            {
+              "name": "Alaska Riley",
+              "char": "Hanna",
+              "photo": null
+            },
+            {
+              "name": "Jamil Zraikat",
+              "char": "Taxi Driver",
+              "photo": null
+            },
+            {
+              "name": "Travis Jackson",
+              "char": "Carter",
+              "photo": null
+            },
+            {
+              "name": "Ben Hannon Hubley",
+              "char": "Gay 2",
+              "photo": null
+            },
+            {
+              "name": "Michael Cuby",
+              "char": "Gay 3",
+              "photo": null
+            }
+          ],
+          "crew": [
+            {
+              "name": "Jordan Firstman",
+              "job": "Director"
+            },
+            {
+              "name": "Jordan Firstman",
+              "job": "Writer"
+            }
+          ],
+          "budget": 5000000,
+          "revenue": 14657857,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "Club Kid",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1585239?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1706689,
+        "titleZh": "正義女聲",
+        "titleEn": "ファーストボイス ー私たちの逆転裁判ー",
+        "releaseDate": "2026-12-31",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-31",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/s0BNmv4jtWp2XClygvzGqPQ0TQp.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/a864R5XeUQSNqKUKrxoKTpGyT6Y.jpg",
+        "voteAverage": "8.0",
+        "genre": [
+          "劇情",
+          "歷史",
+          "犯罪"
+        ],
+        "duration": 105,
+        "synopsis": "",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "綾瀨遙",
+            "char": "Michiko Asahi",
+            "photo": "https://image.tmdb.org/t/p/w500/j5DGQOyChUPYX7pHByeWDkKhVnY.jpg"
+          },
+          {
+            "name": "ファーストサマーウイカ",
+            "char": "Megumi Uehara",
+            "photo": "https://image.tmdb.org/t/p/w500/6JbE5qMb6xbWKj6EdZqeUOD3jof.jpg"
+          },
+          {
+            "name": "松本穂香",
+            "char": "Shiori Fujino",
+            "photo": "https://image.tmdb.org/t/p/w500/59lOMtNzEXaRmHbLyiJNrkocdtU.jpg"
+          },
+          {
+            "name": "峯村リエ",
+            "char": "Ayame Kawashima",
+            "photo": "https://image.tmdb.org/t/p/w500/1TB9VzsdRrvfUz3kZpOIRvQwc2i.jpg"
+          },
+          {
+            "name": "山田真歩",
+            "char": "Reiko Yagi",
+            "photo": "https://image.tmdb.org/t/p/w500/oDHXLA6wsJRBWwQrRGM062p3ThU.jpg"
+          },
+          {
+            "name": "木村多江",
+            "char": "Yuriko Miyamoto",
+            "photo": "https://image.tmdb.org/t/p/w500/nENSbtdlmj8uJAiXsEnDdoT4uNR.jpg"
+          },
+          {
+            "name": "工藤阿須加",
+            "char": "Takanori Komatsu",
+            "photo": "https://image.tmdb.org/t/p/w500/w5Jy8kaDzIRxt5MdMkXxjRhN77X.jpg"
+          },
+          {
+            "name": "水川かたまり",
+            "char": "Hiroto Sawaguchi",
+            "photo": "https://image.tmdb.org/t/p/w500/hnvD4W4vSsrIYCYUigj9uf7p385.jpg"
+          },
+          {
+            "name": "鈴鹿央士",
+            "char": "Takashi Yoshii",
+            "photo": "https://image.tmdb.org/t/p/w500/k5hKLBwSvxcwfSxetS4uo60Knx.jpg"
+          },
+          {
+            "name": "迫田孝也",
+            "char": "Shuichiro Asahi",
+            "photo": "https://image.tmdb.org/t/p/w500/hxhZazaimDEdlZHnGdnV5rONeFM.jpg"
+          },
+          {
+            "name": "筒井道隆",
+            "char": "Keiji Takanashi",
+            "photo": "https://image.tmdb.org/t/p/w500/pufgt0lPJBUYr2AiMFXbFRh9nEj.jpg"
+          },
+          {
+            "name": "酒向芳",
+            "char": "Hideharu Sakakibara",
+            "photo": "https://image.tmdb.org/t/p/w500/fQIKHNb8OvBd9Au0ombAjvzfHqO.jpg"
+          },
+          {
+            "name": "青野竜平",
+            "char": "Reporter",
+            "photo": "https://image.tmdb.org/t/p/w500/sS224Uik0GLwsvhvtnl8XPFAqR0.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "前田哲",
+            "job": "Director"
+          },
+          {
+            "name": "橋本裕志",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "ファーストボイス ー私たちの逆転裁判ー",
+        "platforms": [],
+        "popularity": 1.6236,
+        "imdbId": null,
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 105,
+          "genres": [
+            "劇情",
+            "歷史",
+            "犯罪"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/s0BNmv4jtWp2XClygvzGqPQ0TQp.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/a864R5XeUQSNqKUKrxoKTpGyT6Y.jpg",
+          "voteAverage": "8.0",
+          "trailerKey": null,
+          "imdbId": null,
+          "countries": [
+            "Japan"
+          ],
+          "cast": [
+            {
+              "name": "綾瀨遙",
+              "char": "Michiko Asahi",
+              "photo": "https://image.tmdb.org/t/p/w500/j5DGQOyChUPYX7pHByeWDkKhVnY.jpg"
+            },
+            {
+              "name": "ファーストサマーウイカ",
+              "char": "Megumi Uehara",
+              "photo": "https://image.tmdb.org/t/p/w500/6JbE5qMb6xbWKj6EdZqeUOD3jof.jpg"
+            },
+            {
+              "name": "松本穂香",
+              "char": "Shiori Fujino",
+              "photo": "https://image.tmdb.org/t/p/w500/59lOMtNzEXaRmHbLyiJNrkocdtU.jpg"
+            },
+            {
+              "name": "峯村リエ",
+              "char": "Ayame Kawashima",
+              "photo": "https://image.tmdb.org/t/p/w500/1TB9VzsdRrvfUz3kZpOIRvQwc2i.jpg"
+            },
+            {
+              "name": "山田真歩",
+              "char": "Reiko Yagi",
+              "photo": "https://image.tmdb.org/t/p/w500/oDHXLA6wsJRBWwQrRGM062p3ThU.jpg"
+            },
+            {
+              "name": "木村多江",
+              "char": "Yuriko Miyamoto",
+              "photo": "https://image.tmdb.org/t/p/w500/nENSbtdlmj8uJAiXsEnDdoT4uNR.jpg"
+            },
+            {
+              "name": "工藤阿須加",
+              "char": "Takanori Komatsu",
+              "photo": "https://image.tmdb.org/t/p/w500/w5Jy8kaDzIRxt5MdMkXxjRhN77X.jpg"
+            },
+            {
+              "name": "水川かたまり",
+              "char": "Hiroto Sawaguchi",
+              "photo": "https://image.tmdb.org/t/p/w500/hnvD4W4vSsrIYCYUigj9uf7p385.jpg"
+            },
+            {
+              "name": "鈴鹿央士",
+              "char": "Takashi Yoshii",
+              "photo": "https://image.tmdb.org/t/p/w500/k5hKLBwSvxcwfSxetS4uo60Knx.jpg"
+            },
+            {
+              "name": "迫田孝也",
+              "char": "Shuichiro Asahi",
+              "photo": "https://image.tmdb.org/t/p/w500/hxhZazaimDEdlZHnGdnV5rONeFM.jpg"
+            },
+            {
+              "name": "筒井道隆",
+              "char": "Keiji Takanashi",
+              "photo": "https://image.tmdb.org/t/p/w500/pufgt0lPJBUYr2AiMFXbFRh9nEj.jpg"
+            },
+            {
+              "name": "酒向芳",
+              "char": "Hideharu Sakakibara",
+              "photo": "https://image.tmdb.org/t/p/w500/fQIKHNb8OvBd9Au0ombAjvzfHqO.jpg"
+            },
+            {
+              "name": "青野竜平",
+              "char": "Reporter",
+              "photo": "https://image.tmdb.org/t/p/w500/sS224Uik0GLwsvhvtnl8XPFAqR0.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "前田哲",
+              "job": "Director"
+            },
+            {
+              "name": "橋本裕志",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "ファーストボイス ー私たちの逆転裁判ー",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1706689?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1858633,
+        "titleZh": "五月天 5525 大電影：昨日重現",
+        "titleEn": "五月天 5525 大電影：昨日重現",
+        "releaseDate": "2026-12-31",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-31",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/bGbDAIwv1zQU6hV4saxA1Yli73J.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/8z19g73ooAqwhujX0YGzx5aSIc2.jpg",
+        "voteAverage": "",
+        "genre": [
+          "紀錄",
+          "音樂"
+        ],
+        "duration": 106,
+        "synopsis": "《五月天5525大電影：昨日重現》從首張專輯的那一天出發，穿越時間、陪伴與共同成長的生命歷程，將5525世界巡迴162場、超過790萬人次共同參與的感動，重新帶回大銀幕。",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "阿信",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/63obg7oEoEy0EZbxLcjwHUFYEBY.jpg"
+          },
+          {
+            "name": "Monster Wen",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/o2NbQ0mCe4Pz8HdVBcWc0rLHXhT.jpg"
+          },
+          {
+            "name": "Shih Chin-Hang",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/28HZiysTPkZYqLP69LZjcCJ7Qlh.jpg"
+          },
+          {
+            "name": "Masa Yen-Shen Tsai",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/yZvU4MVdWOchAeYnrujnJ7hkhkp.jpg"
+          },
+          {
+            "name": "Liu Kuan-Yu",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/3FupkJquhDKZgufrUD9IFP9xOvL.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "魏奕旻",
+            "job": "Director"
+          },
+          {
+            "name": "張天城",
+            "job": "Director"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "zh",
+        "origTitle": "五月天 5525 大電影：昨日重現",
+        "platforms": [],
+        "popularity": 1.9514,
+        "imdbId": null,
+        "countries": [
+          "Taiwan"
+        ],
+        "detail": {
+          "duration": 106,
+          "genres": [
+            "紀錄",
+            "音樂"
+          ],
+          "synopsis": "《五月天5525大電影：昨日重現》從首張專輯的那一天出發，穿越時間、陪伴與共同成長的生命歷程，將5525世界巡迴162場、超過790萬人次共同參與的感動，重新帶回大銀幕。",
+          "poster": "https://image.tmdb.org/t/p/w500/bGbDAIwv1zQU6hV4saxA1Yli73J.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/8z19g73ooAqwhujX0YGzx5aSIc2.jpg",
+          "voteAverage": "",
+          "trailerKey": null,
+          "imdbId": null,
+          "countries": [
+            "Taiwan"
+          ],
+          "cast": [
+            {
+              "name": "阿信",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/63obg7oEoEy0EZbxLcjwHUFYEBY.jpg"
+            },
+            {
+              "name": "Monster Wen",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/o2NbQ0mCe4Pz8HdVBcWc0rLHXhT.jpg"
+            },
+            {
+              "name": "Shih Chin-Hang",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/28HZiysTPkZYqLP69LZjcCJ7Qlh.jpg"
+            },
+            {
+              "name": "Masa Yen-Shen Tsai",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/yZvU4MVdWOchAeYnrujnJ7hkhkp.jpg"
+            },
+            {
+              "name": "Liu Kuan-Yu",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/3FupkJquhDKZgufrUD9IFP9xOvL.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "魏奕旻",
+              "job": "Director"
+            },
+            {
+              "name": "張天城",
+              "job": "Director"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "zh",
+          "origTitle": "五月天 5525 大電影：昨日重現",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1858633?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
       {
         "id": 1467188,
         "titleZh": "104歲哲代奶奶：一個人生活",
@@ -2383,11 +4019,11 @@
         "crew": [
           {
             "name": "Alberto Vázquez",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "Alberto Vázquez",
-            "job": "Writer"
+            "job": "Director"
           },
           {
             "name": "F. Xavier Manuel",
@@ -2506,11 +4142,11 @@
           "crew": [
             {
               "name": "Alberto Vázquez",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "Alberto Vázquez",
-              "job": "Writer"
+              "job": "Director"
             },
             {
               "name": "F. Xavier Manuel",
@@ -2660,15 +4296,15 @@
         "crew": [
           {
             "name": "大島渚",
-            "job": "Director"
-          },
-          {
-            "name": "大島渚",
             "job": "Screenplay"
           },
           {
             "name": "Paul Mayersberg",
             "job": "Screenplay"
+          },
+          {
+            "name": "大島渚",
+            "job": "Director"
           }
         ],
         "budget": 0,
@@ -2796,15 +4432,15 @@
           "crew": [
             {
               "name": "大島渚",
-              "job": "Director"
-            },
-            {
-              "name": "大島渚",
               "job": "Screenplay"
             },
             {
               "name": "Paul Mayersberg",
               "job": "Screenplay"
+            },
+            {
+              "name": "大島渚",
+              "job": "Director"
             }
           ],
           "budget": 0,
@@ -3421,7 +5057,7 @@
         "origLang": "fr",
         "origTitle": "La Baleine et le musicien",
         "platforms": [],
-        "popularity": 0.2902,
+        "popularity": 0.3627,
         "imdbId": "tt35618773",
         "countries": [
           "France"
@@ -6039,7 +7675,7 @@
         "origLang": "ja",
         "origTitle": "M.I.S.S.I.O.N. 歌劇な潜入捜査官",
         "platforms": [],
-        "popularity": 1.7013,
+        "popularity": 2.3729,
         "imdbId": "tt46023662",
         "countries": [
           "Japan"
@@ -6257,7 +7893,7 @@
             "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
           }
         ],
-        "popularity": 4.9566,
+        "popularity": 4.4363,
         "imdbId": "tt0283283",
         "countries": [
           "Taiwan",
@@ -6512,7 +8148,7 @@
             "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
           }
         ],
-        "popularity": 4.335,
+        "popularity": 3.7946,
         "imdbId": "tt0156587",
         "countries": [
           "Taiwan"
@@ -6660,8 +8296,7 @@
         "voteAverage": "7.0",
         "genre": [
           "動作",
-          "喜劇",
-          "奇幻"
+          "喜劇"
         ],
         "duration": 110,
         "synopsis": "被困在一座即將崩塌的紐澤西購物中心，與北極失去聯繫的聖誕老人，必須在商城遭殘暴犯罪首領及其手下佔領之際，親自出手，以猛烈暴力伸張正義。",
@@ -6797,8 +8432,7 @@
           "duration": 110,
           "genres": [
             "動作",
-            "喜劇",
-            "奇幻"
+            "喜劇"
           ],
           "synopsis": "被困在一座即將崩塌的紐澤西購物中心，與北極失去聯繫的聖誕老人，必須在商城遭殘暴犯罪首領及其手下佔領之際，親自出手，以猛烈暴力伸張正義。",
           "poster": "https://image.tmdb.org/t/p/w500/p1AjuGor48im2ZAtcxI6RkrZNBD.jpg",
@@ -6934,7 +8568,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/Y1wom3j2NMVufXNWsgpfN0kvpi.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-        "voteAverage": "7.0",
+        "voteAverage": "7.1",
         "genre": [
           "動畫",
           "奇幻",
@@ -7049,11 +8683,11 @@
         ],
         "crew": [
           {
-            "name": "Erica Rivinoja",
+            "name": "Alessandro Carloni",
             "job": "Screenplay"
           },
           {
-            "name": "Alessandro Carloni",
+            "name": "Erica Rivinoja",
             "job": "Screenplay"
           },
           {
@@ -7067,7 +8701,7 @@
         "origLang": "en",
         "origTitle": "The Cat in the Hat",
         "platforms": [],
-        "popularity": 62.647,
+        "popularity": 53.9465,
         "imdbId": "tt2321555",
         "countries": [
           "United Kingdom",
@@ -7085,7 +8719,7 @@
           "synopsis": "延續蘇斯博士奇妙又異想天開的傳統，兒童名著《戴帽子的貓》首次以動畫長片的形式躍上大銀幕，這是一場史詩般的瘋狂冒險旅程，充滿創意點子、惡作劇與奇幻魔法。戴帽子的貓接下了迄今最艱鉅的任務：為蓋比和賽巴斯汀這對姊弟加油打氣。對這位闖禍精來說，這可能是他證明自己的最後機會……否則他就會失去他的魔法帽！",
           "poster": "https://image.tmdb.org/t/p/w500/Y1wom3j2NMVufXNWsgpfN0kvpi.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/9QkFzfMS35nj21MMzqmLkfQq55a.jpg",
-          "voteAverage": "7.0",
+          "voteAverage": "7.1",
           "trailerKey": "L8j4Xmx7Nvs",
           "imdbId": "tt2321555",
           "countries": [
@@ -7176,11 +8810,11 @@
           ],
           "crew": [
             {
-              "name": "Erica Rivinoja",
+              "name": "Alessandro Carloni",
               "job": "Screenplay"
             },
             {
-              "name": "Alessandro Carloni",
+              "name": "Erica Rivinoja",
               "job": "Screenplay"
             },
             {
@@ -7711,7 +9345,7 @@
         "origLang": "zh",
         "origTitle": "日光",
         "platforms": [],
-        "popularity": 0.8301,
+        "popularity": 0.7997,
         "imdbId": "tt39673991",
         "countries": [
           "Taiwan",
@@ -9079,11 +10713,11 @@
         "crew": [
           {
             "name": "満仲勧",
-            "job": "Screenplay"
+            "job": "Director"
           },
           {
             "name": "満仲勧",
-            "job": "Director"
+            "job": "Screenplay"
           }
         ],
         "budget": 5000000,
@@ -9210,11 +10844,11 @@
           "crew": [
             {
               "name": "満仲勧",
-              "job": "Screenplay"
+              "job": "Director"
             },
             {
               "name": "満仲勧",
-              "job": "Director"
+              "job": "Screenplay"
             }
           ],
           "budget": 5000000,
@@ -9943,7 +11577,12 @@
         "status": "Released",
         "origLang": "en",
         "origTitle": "The Devils",
-        "platforms": [],
+        "platforms": [
+          {
+            "name": "Apple TV Store",
+            "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+          }
+        ],
         "popularity": 9.2153,
         "imdbId": "tt0066993",
         "countries": [
@@ -10062,7 +11701,12 @@
           "status": "Released",
           "origLang": "en",
           "origTitle": "The Devils",
-          "platforms": []
+          "platforms": [
+            {
+              "name": "Apple TV Store",
+              "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
+            }
+          ]
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/31767?language=zh-TW",
         "atmoviesId": "",
@@ -10585,7 +12229,7 @@
         "origLang": "en",
         "origTitle": "Everybody Digs Bill Evans",
         "platforms": [],
-        "popularity": 2.0323,
+        "popularity": 1.8435,
         "imdbId": "tt34347792",
         "countries": [
           "Ireland",
@@ -10728,7 +12372,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/wWwKURKR0fCav2tnoDfmsPZlmEM.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-        "voteAverage": "6.9",
+        "voteAverage": "6.8",
         "genre": [
           "喜劇",
           "愛情"
@@ -10854,7 +12498,7 @@
         "origLang": "en",
         "origTitle": "Focker In-Law",
         "platforms": [],
-        "popularity": 42.8078,
+        "popularity": 80.5156,
         "imdbId": "tt34966140",
         "countries": [
           "United States"
@@ -10868,7 +12512,7 @@
           "synopsis": "當年為了討好岳父而鬧出不少笑話的貴格，如今成了過度保護兒子的爸爸。兒子亨利帶著女友奧莉薇亞回家替傑克慶祝 80 歲生日，並透露求婚打算。奧莉薇亞不僅迅速融入大家庭、獲得傑克賞識，更讓貴格起疑並試圖揭穿她，進而引爆一連串家庭鬧劇。",
           "poster": "https://image.tmdb.org/t/p/w500/wWwKURKR0fCav2tnoDfmsPZlmEM.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/nubnNXuMArUhiDW1nUevGsG65x9.jpg",
-          "voteAverage": "6.9",
+          "voteAverage": "6.8",
           "trailerKey": "ouOu_Xyh6GE",
           "imdbId": "tt34966140",
           "countries": [
@@ -11583,7 +13227,7 @@
         "origLang": "en",
         "origTitle": "The Hunger Games: Sunrise on the Reaping",
         "platforms": [],
-        "popularity": 226.8212,
+        "popularity": 265.5556,
         "imdbId": "tt32558705",
         "countries": [
           "United States",
@@ -12211,7 +13855,7 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 217,
+            "votes": 220,
             "lastChanged": "2026-12-20T20:48:56.374079+08:00"
           },
           "mc": {
@@ -13543,16 +15187,16 @@
         ],
         "crew": [
           {
-            "name": "Barbara Miller",
-            "job": "Director"
-          },
-          {
-            "name": "Barbara Miller",
+            "name": "Manuel Bauer",
             "job": "Writer"
           },
           {
             "name": "Philip Delaquis",
             "job": "Director"
+          },
+          {
+            "name": "Philip Delaquis",
+            "job": "Writer"
           }
         ],
         "budget": 0,
@@ -13561,7 +15205,7 @@
         "origLang": "en",
         "origTitle": "Wisdom of Happiness",
         "platforms": [],
-        "popularity": 1.4817,
+        "popularity": 1.4716,
         "imdbId": "tt33055004",
         "countries": [
           "United States",
@@ -13591,16 +15235,16 @@
           ],
           "crew": [
             {
-              "name": "Barbara Miller",
-              "job": "Director"
-            },
-            {
-              "name": "Barbara Miller",
+              "name": "Manuel Bauer",
               "job": "Writer"
             },
             {
               "name": "Philip Delaquis",
               "job": "Director"
+            },
+            {
+              "name": "Philip Delaquis",
+              "job": "Writer"
             }
           ],
           "budget": 0,
@@ -15238,7 +16882,7 @@
             "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
           }
         ],
-        "popularity": 6.1234,
+        "popularity": 5.5687,
         "imdbId": "tt1776196",
         "countries": [
           "Japan"
@@ -15636,1642 +17280,6 @@
     ],
     "soon": [
       {
-        "id": 1300926,
-        "titleZh": "憤怒鳥玩電影3：全家總動員",
-        "titleEn": "The Angry Birds Movie 3",
-        "releaseDate": "2026-12-31",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-31",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/r0s6CNO3IbIeGEyJwzuRdySc71d.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-        "voteAverage": "6.9",
-        "genre": [
-          "冒險",
-          "動畫",
-          "喜劇",
-          "家庭",
-          "科幻"
-        ],
-        "duration": 96,
-        "synopsis": "一隻憤怒鳥將面對他到目前為止最大的挑戰，那就是當一個奶爸……同時還要拯救世界！.",
-        "imdb": "",
-        "rt": "28%",
-        "mc": "43",
-        "ratingMeta": {
-          "rt": {
-            "source": "mdblist",
-            "votes": 29,
-            "lastChanged": "2026-12-30T01:31:10.657340+08:00"
-          },
-          "mc": {
-            "source": "mdblist",
-            "votes": 9,
-            "lastChanged": "2026-12-23T18:49:43.714543+08:00"
-          }
-        },
-        "trailerKey": "2pMPBMZGo14",
-        "cast": [
-          {
-            "name": "傑森·蘇戴西斯",
-            "char": "Red (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/uuacnP9DOHMsmj8FhBi0cWWDgrn.jpg"
-          },
-          {
-            "name": "喬許·蓋德",
-            "char": "Chuck (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
-          },
-          {
-            "name": "瑞秋·布魯",
-            "char": "Silver (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
-          },
-          {
-            "name": "愛瑪·梅耶斯",
-            "char": "June (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/v1Y8RP39135ZOary9M4MbkrCAdn.jpg"
-          },
-          {
-            "name": "沃克·斯克堡",
-            "char": "Glider (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg"
-          },
-          {
-            "name": "Danny McBride",
-            "char": "Bomb (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg"
-          },
-          {
-            "name": "Marcello Hernández",
-            "char": "Kurt (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
-          },
-          {
-            "name": "提姆·羅賓森",
-            "char": "Porkchop (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
-          },
-          {
-            "name": "安娜·凱赫卡特",
-            "char": "Noelle (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/fdWbljGWJ0T9ViOYB3BohnArM16.jpg"
-          },
-          {
-            "name": "麥崔伊·拉曼克莉希南",
-            "char": "Ava (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/sLOiWUGC9nKIYCetNvC00Razztc.jpg"
-          },
-          {
-            "name": "Nikki Glaser",
-            "char": "Greta Winger (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/zF2UyqN6000VpUkgXVnM9JHuAhW.jpg"
-          },
-          {
-            "name": "Psalm West",
-            "char": "Olly (voice)",
-            "photo": null
-          },
-          {
-            "name": "Jimmy Donaldson",
-            "char": "Kenny Trotter (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/xB7yokhM69xmaUcNvw3CnE3rXGz.jpg"
-          },
-          {
-            "name": "Salish Matter",
-            "char": "Gemini (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/zXY0z0G2An4v2pkWvpw0oEM37MZ.jpg"
-          },
-          {
-            "name": "薩姆·理查森",
-            "char": "Dean Somberg (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/hUN7IIbegvL7aSqQI5KRWoqqJLm.jpg"
-          },
-          {
-            "name": "James Austin Johnson",
-            "char": "Fuzzy (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/cLflkCIg1ZbfZLbIltNWk4izrhT.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "John Rice",
-            "job": "Director"
-          },
-          {
-            "name": "Thurop Van Orman",
-            "job": "Screenplay"
-          }
-        ],
-        "budget": 63000000,
-        "revenue": 26000000,
-        "status": "Released",
-        "origLang": "en",
-        "origTitle": "The Angry Birds Movie 3",
-        "platforms": [],
-        "popularity": 50.2493,
-        "imdbId": "tt32557122",
-        "countries": [
-          "Finland",
-          "Japan",
-          "United States",
-          "India",
-          "Hong Kong SAR China",
-          "United Kingdom"
-        ],
-        "detail": {
-          "duration": 96,
-          "genres": [
-            "冒險",
-            "動畫",
-            "喜劇",
-            "家庭",
-            "科幻"
-          ],
-          "synopsis": "一隻憤怒鳥將面對他到目前為止最大的挑戰，那就是當一個奶爸……同時還要拯救世界！.",
-          "poster": "https://image.tmdb.org/t/p/w500/r0s6CNO3IbIeGEyJwzuRdySc71d.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-          "voteAverage": "6.9",
-          "trailerKey": "2pMPBMZGo14",
-          "imdbId": "tt32557122",
-          "countries": [
-            "Finland",
-            "Japan",
-            "United States",
-            "India",
-            "Hong Kong SAR China",
-            "United Kingdom"
-          ],
-          "cast": [
-            {
-              "name": "傑森·蘇戴西斯",
-              "char": "Red (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/uuacnP9DOHMsmj8FhBi0cWWDgrn.jpg"
-            },
-            {
-              "name": "喬許·蓋德",
-              "char": "Chuck (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg"
-            },
-            {
-              "name": "瑞秋·布魯",
-              "char": "Silver (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg"
-            },
-            {
-              "name": "愛瑪·梅耶斯",
-              "char": "June (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/v1Y8RP39135ZOary9M4MbkrCAdn.jpg"
-            },
-            {
-              "name": "沃克·斯克堡",
-              "char": "Glider (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg"
-            },
-            {
-              "name": "Danny McBride",
-              "char": "Bomb (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg"
-            },
-            {
-              "name": "Marcello Hernández",
-              "char": "Kurt (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg"
-            },
-            {
-              "name": "提姆·羅賓森",
-              "char": "Porkchop (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/tS0CF1hO6sUd6GGdBnz5lkHpeaG.jpg"
-            },
-            {
-              "name": "安娜·凱赫卡特",
-              "char": "Noelle (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/fdWbljGWJ0T9ViOYB3BohnArM16.jpg"
-            },
-            {
-              "name": "麥崔伊·拉曼克莉希南",
-              "char": "Ava (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/sLOiWUGC9nKIYCetNvC00Razztc.jpg"
-            },
-            {
-              "name": "Nikki Glaser",
-              "char": "Greta Winger (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/zF2UyqN6000VpUkgXVnM9JHuAhW.jpg"
-            },
-            {
-              "name": "Psalm West",
-              "char": "Olly (voice)",
-              "photo": null
-            },
-            {
-              "name": "Jimmy Donaldson",
-              "char": "Kenny Trotter (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/xB7yokhM69xmaUcNvw3CnE3rXGz.jpg"
-            },
-            {
-              "name": "Salish Matter",
-              "char": "Gemini (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/zXY0z0G2An4v2pkWvpw0oEM37MZ.jpg"
-            },
-            {
-              "name": "薩姆·理查森",
-              "char": "Dean Somberg (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/hUN7IIbegvL7aSqQI5KRWoqqJLm.jpg"
-            },
-            {
-              "name": "James Austin Johnson",
-              "char": "Fuzzy (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/cLflkCIg1ZbfZLbIltNWk4izrhT.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "John Rice",
-              "job": "Director"
-            },
-            {
-              "name": "Thurop Van Orman",
-              "job": "Screenplay"
-            }
-          ],
-          "budget": 63000000,
-          "revenue": 26000000,
-          "status": "Released",
-          "origLang": "en",
-          "origTitle": "The Angry Birds Movie 3",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1300926?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1380163,
-        "titleZh": "擺佈",
-        "titleEn": "Pendulum",
-        "releaseDate": "2026-12-31",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-31",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/yggL7p4cgn17xd1CWbXClFAysQE.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/zD8AaOuVE0YCXixuTztxsWnIGfM.jpg",
-        "voteAverage": "10.0",
-        "genre": [
-          "懸疑",
-          "恐怖",
-          "驚悚"
-        ],
-        "duration": 109,
-        "synopsis": "派崔克與妻子艾比蓋兒在經歷一場創傷後，來到新墨西哥州一處與世隔絕的新時代靈修營療傷。艾比蓋兒逐漸被神祕的靈修領袖艾拉羅絲吸引，派崔克卻越來越多疑、恐懼。他究竟是眼看著妻子被邪教奪走，還是自己快要失去理智？派崔克必須在一切太遲之前，分辨什麼才是真實的……",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": "Ei5XiQ5SO2g",
-        "cast": [
-          {
-            "name": "喬瑟夫·高登-李維",
-            "char": "Patrick",
-            "photo": "https://image.tmdb.org/t/p/w500/dhv9f3AaozOjpvjAwVzOWlmmT2V.jpg"
-          },
-          {
-            "name": "菲比·迪諾佛",
-            "char": "Abigail",
-            "photo": "https://image.tmdb.org/t/p/w500/cviluUTn94TaPy9rlVSkHpgGxRR.jpg"
-          },
-          {
-            "name": "吉娜·瑪隆",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/kGwV9iLmfUxJ6a73ehr0QvAnc8C.jpg"
-          },
-          {
-            "name": "諾曼·李杜斯",
-            "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/ozHPdO5jAt7ozzdZUgyRAMNPSDW.jpg"
-          },
-          {
-            "name": "Jacki Weaver",
-            "char": "Ella-Rose",
-            "photo": "https://image.tmdb.org/t/p/w500/zalCqZnNQMKseFmwQwOlLrl3w2P.jpg"
-          },
-          {
-            "name": "Anna Deavere Smith",
-            "char": "Cora",
-            "photo": "https://image.tmdb.org/t/p/w500/1LJYoLzI26BBm4pmOJk4UT9vABt.jpg"
-          },
-          {
-            "name": "Kevin B. London",
-            "char": "Victor Vale",
-            "photo": null
-          },
-          {
-            "name": "Rebekah Wiggins",
-            "char": "Emily",
-            "photo": "https://image.tmdb.org/t/p/w500/bvdfj5BCIhLss2QWmoTX8KNEmPx.jpg"
-          },
-          {
-            "name": "Justin Peach",
-            "char": "Darius Balhor",
-            "photo": "https://image.tmdb.org/t/p/w500/v7cz0claZfRhTgGCsLx84wwHth1.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "Mark Heyman",
-            "job": "Director"
-          },
-          {
-            "name": "Mark Heyman",
-            "job": "Writer"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "en",
-        "origTitle": "Pendulum",
-        "platforms": [],
-        "popularity": 6.3326,
-        "imdbId": "tt34378250",
-        "countries": [
-          "United States"
-        ],
-        "detail": {
-          "duration": 109,
-          "genres": [
-            "懸疑",
-            "恐怖",
-            "驚悚"
-          ],
-          "synopsis": "派崔克與妻子艾比蓋兒在經歷一場創傷後，來到新墨西哥州一處與世隔絕的新時代靈修營療傷。艾比蓋兒逐漸被神祕的靈修領袖艾拉羅絲吸引，派崔克卻越來越多疑、恐懼。他究竟是眼看著妻子被邪教奪走，還是自己快要失去理智？派崔克必須在一切太遲之前，分辨什麼才是真實的……",
-          "poster": "https://image.tmdb.org/t/p/w500/yggL7p4cgn17xd1CWbXClFAysQE.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/zD8AaOuVE0YCXixuTztxsWnIGfM.jpg",
-          "voteAverage": "10.0",
-          "trailerKey": "Ei5XiQ5SO2g",
-          "imdbId": "tt34378250",
-          "countries": [
-            "United States"
-          ],
-          "cast": [
-            {
-              "name": "喬瑟夫·高登-李維",
-              "char": "Patrick",
-              "photo": "https://image.tmdb.org/t/p/w500/dhv9f3AaozOjpvjAwVzOWlmmT2V.jpg"
-            },
-            {
-              "name": "菲比·迪諾佛",
-              "char": "Abigail",
-              "photo": "https://image.tmdb.org/t/p/w500/cviluUTn94TaPy9rlVSkHpgGxRR.jpg"
-            },
-            {
-              "name": "吉娜·瑪隆",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/kGwV9iLmfUxJ6a73ehr0QvAnc8C.jpg"
-            },
-            {
-              "name": "諾曼·李杜斯",
-              "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/ozHPdO5jAt7ozzdZUgyRAMNPSDW.jpg"
-            },
-            {
-              "name": "Jacki Weaver",
-              "char": "Ella-Rose",
-              "photo": "https://image.tmdb.org/t/p/w500/zalCqZnNQMKseFmwQwOlLrl3w2P.jpg"
-            },
-            {
-              "name": "Anna Deavere Smith",
-              "char": "Cora",
-              "photo": "https://image.tmdb.org/t/p/w500/1LJYoLzI26BBm4pmOJk4UT9vABt.jpg"
-            },
-            {
-              "name": "Kevin B. London",
-              "char": "Victor Vale",
-              "photo": null
-            },
-            {
-              "name": "Rebekah Wiggins",
-              "char": "Emily",
-              "photo": "https://image.tmdb.org/t/p/w500/bvdfj5BCIhLss2QWmoTX8KNEmPx.jpg"
-            },
-            {
-              "name": "Justin Peach",
-              "char": "Darius Balhor",
-              "photo": "https://image.tmdb.org/t/p/w500/v7cz0claZfRhTgGCsLx84wwHth1.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "Mark Heyman",
-              "job": "Director"
-            },
-            {
-              "name": "Mark Heyman",
-              "job": "Writer"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "en",
-          "origTitle": "Pendulum",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1380163?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1408207,
-        "titleZh": "西元0年",
-        "titleEn": "Zero A.D.: The Birth of Christ",
-        "releaseDate": "2026-12-31",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-31",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
-        "voteAverage": "7.7",
-        "genre": [
-          "劇情",
-          "驚悚"
-        ],
-        "duration": 115,
-        "synopsis": "殘暴多疑的希律王聽聞預言，將有一位改變歷史的嬰孩降生，未來將奪走他的王位。為了保住權力，希律王下令屠殺伯利恆所有的男嬰。年輕的瑪利亞與約瑟只能帶著剛出生的孩子逃亡，在希律王的血腥追殺下，守護這個被寄予救世希望的生命……",
-        "imdb": "6.0",
-        "rt": "42%",
-        "mc": "28",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 2074,
-            "lastChanged": "2026-12-18T13:52:43.254906+08:00"
-          },
-          "rt": {
-            "source": "mdblist",
-            "votes": 38,
-            "lastChanged": "2026-12-24T09:50:24.927059+08:00"
-          },
-          "mc": {
-            "source": "mdblist",
-            "votes": 4,
-            "lastChanged": "2026-12-13T21:50:14.889384+08:00"
-          }
-        },
-        "trailerKey": "8BFaauXtKB0",
-        "cast": [
-          {
-            "name": "Deva Cassel",
-            "char": "Mary",
-            "photo": "https://image.tmdb.org/t/p/w500/h7ZrTLkgZKbo4bHqtTWEE0vvFmR.jpg"
-          },
-          {
-            "name": "Jamie Ward",
-            "char": "Joseph",
-            "photo": "https://image.tmdb.org/t/p/w500/pQU2FMStrAkV7Eh3NxwgUs2ApQ9.jpg"
-          },
-          {
-            "name": "吉姆·卡維佐",
-            "char": "King Herod",
-            "photo": "https://image.tmdb.org/t/p/w500/3dwavYsGYA6zzzipfdLIHbudIZW.jpg"
-          },
-          {
-            "name": "山姆·沃辛頓",
-            "char": "Antipater",
-            "photo": "https://image.tmdb.org/t/p/w500/vM1WIfYQ1HUBtlVPwB9Hp9fLcn8.jpg"
-          },
-          {
-            "name": "班曼德森",
-            "char": "Nahash",
-            "photo": "https://image.tmdb.org/t/p/w500/uRB2ufOpCNun8G1LPsZJPnfhavb.jpg"
-          },
-          {
-            "name": "Gael García Bernal",
-            "char": "Joachim",
-            "photo": "https://image.tmdb.org/t/p/w500/7uEO29wtdyY9bjt2JN43gVpE6vt.jpg"
-          },
-          {
-            "name": "James Oliver Wheatley",
-            "char": "Dismas",
-            "photo": "https://image.tmdb.org/t/p/w500/9h2uhnNzfQZEPKkFR0vDNGZnurU.jpg"
-          },
-          {
-            "name": "Yahya Mahayni",
-            "char": "Mordecai",
-            "photo": "https://image.tmdb.org/t/p/w500/kC4BC6BI3eR1Cn73tatConv28l.jpg"
-          },
-          {
-            "name": "Marco Khan",
-            "char": "Melchior / Astrologer",
-            "photo": "https://image.tmdb.org/t/p/w500/mZhRtwJinLGh7a6R0qcwK7sBeEs.jpg"
-          },
-          {
-            "name": "Valentina Kamenova",
-            "char": "Mother",
-            "photo": null
-          },
-          {
-            "name": "Akin Gazi",
-            "char": "General Baruch",
-            "photo": "https://image.tmdb.org/t/p/w500/c0syqzuQ8cD56VcnLhbew8cS3EX.jpg"
-          },
-          {
-            "name": "Luca  Riemma",
-            "char": "Gaspar, King of india / The Scholar",
-            "photo": "https://image.tmdb.org/t/p/w500/2FeDDk1LWCBtIsqVkRCCpJB23pp.jpg"
-          },
-          {
-            "name": "Sophie Sloan",
-            "char": "Young Mary",
-            "photo": "https://image.tmdb.org/t/p/w500/orJhg6oQ4h2qdBSTaKSwdEvD4xa.jpg"
-          },
-          {
-            "name": "Aïssam Bouali",
-            "char": "Ezekiel",
-            "photo": "https://image.tmdb.org/t/p/w500/bUsUqtF4tjXDMytMggMAx5xUJvv.jpg"
-          },
-          {
-            "name": "Mayssae El Halla",
-            "char": "Rachel",
-            "photo": null
-          },
-          {
-            "name": "David Harewood",
-            "char": "Balthazar",
-            "photo": "https://image.tmdb.org/t/p/w500/kjWRYwRGQco0C4p2iIh2RV86fi7.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "Alejandro Monteverde",
-            "job": "Director"
-          },
-          {
-            "name": "Alejandro Monteverde",
-            "job": "Writer"
-          },
-          {
-            "name": "Rod Barr",
-            "job": "Writer"
-          }
-        ],
-        "budget": 17500000,
-        "revenue": 23108453,
-        "status": "Released",
-        "origLang": "en",
-        "origTitle": "Zero A.D.: The Birth of Christ",
-        "platforms": [],
-        "popularity": 20.6265,
-        "imdbId": "tt34491649",
-        "countries": [
-          "United States",
-          "Morocco"
-        ],
-        "detail": {
-          "duration": 115,
-          "genres": [
-            "劇情",
-            "驚悚"
-          ],
-          "synopsis": "殘暴多疑的希律王聽聞預言，將有一位改變歷史的嬰孩降生，未來將奪走他的王位。為了保住權力，希律王下令屠殺伯利恆所有的男嬰。年輕的瑪利亞與約瑟只能帶著剛出生的孩子逃亡，在希律王的血腥追殺下，守護這個被寄予救世希望的生命……",
-          "poster": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/mH4RXqdkpOzdV3730HDfssPUQvb.jpg",
-          "voteAverage": "7.7",
-          "trailerKey": "8BFaauXtKB0",
-          "imdbId": "tt34491649",
-          "countries": [
-            "United States",
-            "Morocco"
-          ],
-          "cast": [
-            {
-              "name": "Deva Cassel",
-              "char": "Mary",
-              "photo": "https://image.tmdb.org/t/p/w500/h7ZrTLkgZKbo4bHqtTWEE0vvFmR.jpg"
-            },
-            {
-              "name": "Jamie Ward",
-              "char": "Joseph",
-              "photo": "https://image.tmdb.org/t/p/w500/pQU2FMStrAkV7Eh3NxwgUs2ApQ9.jpg"
-            },
-            {
-              "name": "吉姆·卡維佐",
-              "char": "King Herod",
-              "photo": "https://image.tmdb.org/t/p/w500/3dwavYsGYA6zzzipfdLIHbudIZW.jpg"
-            },
-            {
-              "name": "山姆·沃辛頓",
-              "char": "Antipater",
-              "photo": "https://image.tmdb.org/t/p/w500/vM1WIfYQ1HUBtlVPwB9Hp9fLcn8.jpg"
-            },
-            {
-              "name": "班曼德森",
-              "char": "Nahash",
-              "photo": "https://image.tmdb.org/t/p/w500/uRB2ufOpCNun8G1LPsZJPnfhavb.jpg"
-            },
-            {
-              "name": "Gael García Bernal",
-              "char": "Joachim",
-              "photo": "https://image.tmdb.org/t/p/w500/7uEO29wtdyY9bjt2JN43gVpE6vt.jpg"
-            },
-            {
-              "name": "James Oliver Wheatley",
-              "char": "Dismas",
-              "photo": "https://image.tmdb.org/t/p/w500/9h2uhnNzfQZEPKkFR0vDNGZnurU.jpg"
-            },
-            {
-              "name": "Yahya Mahayni",
-              "char": "Mordecai",
-              "photo": "https://image.tmdb.org/t/p/w500/kC4BC6BI3eR1Cn73tatConv28l.jpg"
-            },
-            {
-              "name": "Marco Khan",
-              "char": "Melchior / Astrologer",
-              "photo": "https://image.tmdb.org/t/p/w500/mZhRtwJinLGh7a6R0qcwK7sBeEs.jpg"
-            },
-            {
-              "name": "Valentina Kamenova",
-              "char": "Mother",
-              "photo": null
-            },
-            {
-              "name": "Akin Gazi",
-              "char": "General Baruch",
-              "photo": "https://image.tmdb.org/t/p/w500/c0syqzuQ8cD56VcnLhbew8cS3EX.jpg"
-            },
-            {
-              "name": "Luca  Riemma",
-              "char": "Gaspar, King of india / The Scholar",
-              "photo": "https://image.tmdb.org/t/p/w500/2FeDDk1LWCBtIsqVkRCCpJB23pp.jpg"
-            },
-            {
-              "name": "Sophie Sloan",
-              "char": "Young Mary",
-              "photo": "https://image.tmdb.org/t/p/w500/orJhg6oQ4h2qdBSTaKSwdEvD4xa.jpg"
-            },
-            {
-              "name": "Aïssam Bouali",
-              "char": "Ezekiel",
-              "photo": "https://image.tmdb.org/t/p/w500/bUsUqtF4tjXDMytMggMAx5xUJvv.jpg"
-            },
-            {
-              "name": "Mayssae El Halla",
-              "char": "Rachel",
-              "photo": null
-            },
-            {
-              "name": "David Harewood",
-              "char": "Balthazar",
-              "photo": "https://image.tmdb.org/t/p/w500/kjWRYwRGQco0C4p2iIh2RV86fi7.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "Alejandro Monteverde",
-              "job": "Director"
-            },
-            {
-              "name": "Alejandro Monteverde",
-              "job": "Writer"
-            },
-            {
-              "name": "Rod Barr",
-              "job": "Writer"
-            }
-          ],
-          "budget": 17500000,
-          "revenue": 23108453,
-          "status": "Released",
-          "origLang": "en",
-          "origTitle": "Zero A.D.: The Birth of Christ",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1408207?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1432474,
-        "titleZh": "年輕歲月",
-        "titleEn": "Nimrods",
-        "releaseDate": "2026-12-31",
-        "releaseYear": "2025",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-31",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/ufBKyM0rab7PnHVYNCoJtEl5eLh.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/xZBJj34pgaFCvAEoesIKDxVq3oe.jpg",
-        "voteAverage": "6.5",
-        "genre": [
-          "喜劇",
-          "音樂"
-        ],
-        "duration": 107,
-        "synopsis": "",
-        "imdb": "7.0",
-        "rt": "72%",
-        "mc": "55",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 1188,
-            "lastChanged": "2026-11-28T16:22:44.093274+08:00"
-          },
-          "rt": {
-            "source": "mdblist",
-            "votes": 72,
-            "lastChanged": "2026-11-28T16:22:44.093274+08:00"
-          },
-          "mc": {
-            "source": "mdblist",
-            "votes": 11,
-            "lastChanged": "2026-11-28T16:22:44.093274+08:00"
-          }
-        },
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "梅森·泰晤士",
-            "char": "Tommy",
-            "photo": "https://image.tmdb.org/t/p/w500/SfoR8rDtlacuxAHa3mRUfHChEf.jpg"
-          },
-          {
-            "name": "Kylr Coffman",
-            "char": "Fred",
-            "photo": "https://image.tmdb.org/t/p/w500/yJByP7Umju2FjCY16ePt9wRRPTZ.jpg"
-          },
-          {
-            "name": "萊恩·福斯特",
-            "char": "Chad",
-            "photo": "https://image.tmdb.org/t/p/w500/kTGCcDGNMrsUM53k3pQ8LymE6pe.jpg"
-          },
-          {
-            "name": "珍娜·費舍",
-            "char": "Jodi",
-            "photo": "https://image.tmdb.org/t/p/w500/qaWWHqpRg8PmM7vChUCv6k6C2Bg.jpg"
-          },
-          {
-            "name": "麥肯娜·葛瑞絲",
-            "char": "Olivia",
-            "photo": "https://image.tmdb.org/t/p/w500/liUIubLxm7uaClq1ASwDOx0mwnq.jpg"
-          },
-          {
-            "name": "Angela Kinsey",
-            "char": "Wilma",
-            "photo": "https://image.tmdb.org/t/p/w500/qHFidnMcFqUWdMFyjmXufBlYckd.jpg"
-          },
-          {
-            "name": "Keen Ruffalo",
-            "char": "Wayne",
-            "photo": "https://image.tmdb.org/t/p/w500/un5mysGvVychAs3Z2Dkls39dwYA.jpg"
-          },
-          {
-            "name": "Ignacio Diaz-Silverio",
-            "char": "Keith",
-            "photo": "https://image.tmdb.org/t/p/w500/ccNZXbW6Grb7ugr7JOkJfCZFekx.jpg"
-          },
-          {
-            "name": "Billie Joe Armstrong",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/upYUoLOi7xypknbNQmYVbLCekM4.jpg"
-          },
-          {
-            "name": "Mike Dirnt",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/vIj8aqgzA07mpaev4kNYDCGJD3H.jpg"
-          },
-          {
-            "name": "Tré Cool",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/20HZWqKtW8r6Yo8i76yZOPYrEg8.jpg"
-          },
-          {
-            "name": "Harper Marie Kirk",
-            "char": "Cassidy",
-            "photo": null
-          },
-          {
-            "name": "弗雷德·阿米森",
-            "char": "Jim",
-            "photo": "https://image.tmdb.org/t/p/w500/rhPN8Zx6nrtNiQN2JwPkJ3ZFJ9z.jpg"
-          },
-          {
-            "name": "鮑比·李",
-            "char": "Otis",
-            "photo": "https://image.tmdb.org/t/p/w500/90TyhVb7OfyHPmj3ZVX6hEjHGlD.jpg"
-          },
-          {
-            "name": "Jolene Blalock",
-            "char": "Deb",
-            "photo": "https://image.tmdb.org/t/p/w500/yiinZvN39DQU0SyfrOadbEXogAi.jpg"
-          },
-          {
-            "name": "Barbara Sandlin",
-            "char": "Teacher",
-            "photo": "https://image.tmdb.org/t/p/w500/5PUMbJQ3j0xlWGdSURCA7TNXQJn.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "Lee Kirk",
-            "job": "Director"
-          },
-          {
-            "name": "Lee Kirk",
-            "job": "Screenplay"
-          }
-        ],
-        "budget": 0,
-        "revenue": 1295050,
-        "status": "Released",
-        "origLang": "en",
-        "origTitle": "Nimrods",
-        "platforms": [],
-        "popularity": 6.4067,
-        "imdbId": "tt34895535",
-        "countries": [
-          "United States"
-        ],
-        "detail": {
-          "duration": 107,
-          "genres": [
-            "喜劇",
-            "音樂"
-          ],
-          "synopsis": "",
-          "poster": "https://image.tmdb.org/t/p/w500/ufBKyM0rab7PnHVYNCoJtEl5eLh.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/xZBJj34pgaFCvAEoesIKDxVq3oe.jpg",
-          "voteAverage": "6.5",
-          "trailerKey": null,
-          "imdbId": "tt34895535",
-          "countries": [
-            "United States"
-          ],
-          "cast": [
-            {
-              "name": "梅森·泰晤士",
-              "char": "Tommy",
-              "photo": "https://image.tmdb.org/t/p/w500/SfoR8rDtlacuxAHa3mRUfHChEf.jpg"
-            },
-            {
-              "name": "Kylr Coffman",
-              "char": "Fred",
-              "photo": "https://image.tmdb.org/t/p/w500/yJByP7Umju2FjCY16ePt9wRRPTZ.jpg"
-            },
-            {
-              "name": "萊恩·福斯特",
-              "char": "Chad",
-              "photo": "https://image.tmdb.org/t/p/w500/kTGCcDGNMrsUM53k3pQ8LymE6pe.jpg"
-            },
-            {
-              "name": "珍娜·費舍",
-              "char": "Jodi",
-              "photo": "https://image.tmdb.org/t/p/w500/qaWWHqpRg8PmM7vChUCv6k6C2Bg.jpg"
-            },
-            {
-              "name": "麥肯娜·葛瑞絲",
-              "char": "Olivia",
-              "photo": "https://image.tmdb.org/t/p/w500/liUIubLxm7uaClq1ASwDOx0mwnq.jpg"
-            },
-            {
-              "name": "Angela Kinsey",
-              "char": "Wilma",
-              "photo": "https://image.tmdb.org/t/p/w500/qHFidnMcFqUWdMFyjmXufBlYckd.jpg"
-            },
-            {
-              "name": "Keen Ruffalo",
-              "char": "Wayne",
-              "photo": "https://image.tmdb.org/t/p/w500/un5mysGvVychAs3Z2Dkls39dwYA.jpg"
-            },
-            {
-              "name": "Ignacio Diaz-Silverio",
-              "char": "Keith",
-              "photo": "https://image.tmdb.org/t/p/w500/ccNZXbW6Grb7ugr7JOkJfCZFekx.jpg"
-            },
-            {
-              "name": "Billie Joe Armstrong",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/upYUoLOi7xypknbNQmYVbLCekM4.jpg"
-            },
-            {
-              "name": "Mike Dirnt",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/vIj8aqgzA07mpaev4kNYDCGJD3H.jpg"
-            },
-            {
-              "name": "Tré Cool",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/20HZWqKtW8r6Yo8i76yZOPYrEg8.jpg"
-            },
-            {
-              "name": "Harper Marie Kirk",
-              "char": "Cassidy",
-              "photo": null
-            },
-            {
-              "name": "弗雷德·阿米森",
-              "char": "Jim",
-              "photo": "https://image.tmdb.org/t/p/w500/rhPN8Zx6nrtNiQN2JwPkJ3ZFJ9z.jpg"
-            },
-            {
-              "name": "鮑比·李",
-              "char": "Otis",
-              "photo": "https://image.tmdb.org/t/p/w500/90TyhVb7OfyHPmj3ZVX6hEjHGlD.jpg"
-            },
-            {
-              "name": "Jolene Blalock",
-              "char": "Deb",
-              "photo": "https://image.tmdb.org/t/p/w500/yiinZvN39DQU0SyfrOadbEXogAi.jpg"
-            },
-            {
-              "name": "Barbara Sandlin",
-              "char": "Teacher",
-              "photo": "https://image.tmdb.org/t/p/w500/5PUMbJQ3j0xlWGdSURCA7TNXQJn.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "Lee Kirk",
-              "job": "Director"
-            },
-            {
-              "name": "Lee Kirk",
-              "job": "Screenplay"
-            }
-          ],
-          "budget": 0,
-          "revenue": 1295050,
-          "status": "Released",
-          "origLang": "en",
-          "origTitle": "Nimrods",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1432474?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1585239,
-        "titleZh": "跑趴男孩",
-        "titleEn": "Club Kid",
-        "releaseDate": "2026-12-31",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-31",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/jZ1ZSkPDYhdgBZzQzqcFQ7lVjq9.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
-        "voteAverage": "7.7",
-        "genre": [
-          "劇情",
-          "喜劇"
-        ],
-        "duration": 122,
-        "synopsis": "落魄的夜店咖彼得成天流連夜店、渾渾噩噩度日，直到一名素未謀面、年僅10歲的兒子艾羅，因母親驟逝而意外闖入他的人生，讓彼得被迫扛起成為父親的責任。隨著艾羅逐漸融入彼得混亂卻有趣的派對生活，兩人也磨合出麻吉般的父子情誼；然而，成人世界的殘酷現實接踵而至，彼得過去荒唐的生活方式，隨時可能讓這個得來不易的「家」瞬間瓦解，他能否告別耍酷的跑趴人生一夜長大？",
-        "imdb": "8.1",
-        "rt": "98%",
-        "mc": "81",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 427,
-            "lastChanged": "2026-11-28T16:22:44.093274+08:00"
-          },
-          "rt": {
-            "source": "mdblist",
-            "votes": 190,
-            "lastChanged": "2026-11-28T16:22:44.093274+08:00"
-          },
-          "mc": {
-            "source": "mdblist",
-            "votes": 37,
-            "lastChanged": "2026-11-28T16:22:44.093274+08:00"
-          }
-        },
-        "trailerKey": "RBWqEYXP4zQ",
-        "cast": [
-          {
-            "name": "Jordan Firstman",
-            "char": "Peter Green",
-            "photo": "https://image.tmdb.org/t/p/w500/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg"
-          },
-          {
-            "name": "Reggie Absolom",
-            "char": "Arlo Baker",
-            "photo": "https://image.tmdb.org/t/p/w500/yoNpZ3DsIpZmUooqcJmw7pCnspY.jpg"
-          },
-          {
-            "name": "卡拉·迪瓦伊",
-            "char": "Sophie",
-            "photo": "https://image.tmdb.org/t/p/w500/c4tJZGeygZf0tX2VCyOqzxICijb.jpg"
-          },
-          {
-            "name": "Diego Calva",
-            "char": "Oscar",
-            "photo": "https://image.tmdb.org/t/p/w500/6JrirYMMyt7xuWICSvROipsMjOm.jpg"
-          },
-          {
-            "name": "凡妮莎·珍·寇比",
-            "char": "Edison",
-            "photo": "https://image.tmdb.org/t/p/w500/hXJmhnsi6JwtlTLASj8mUMFzYdW.jpg"
-          },
-          {
-            "name": "Colleen Camp",
-            "char": "Evelyn",
-            "photo": "https://image.tmdb.org/t/p/w500/dGFq8Svh1oBRW9oRLbWfq6x9WAW.jpg"
-          },
-          {
-            "name": "Vicki Pepperdine",
-            "char": "Lydia Chestworth",
-            "photo": "https://image.tmdb.org/t/p/w500/yjB62bE4jH1KtAKDMjlicd27Em2.jpg"
-          },
-          {
-            "name": "Nigil Whyte",
-            "char": "Devon",
-            "photo": "https://image.tmdb.org/t/p/w500/hzoKJzP3gIEhuFIbtDqRYKze0jW.jpg"
-          },
-          {
-            "name": "Eldar İsgəndərov",
-            "char": "Nicky",
-            "photo": "https://image.tmdb.org/t/p/w500/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg"
-          },
-          {
-            "name": "Saturn Risin9",
-            "char": "Saffron",
-            "photo": "https://image.tmdb.org/t/p/w500/dN8FoFvDRwLBMYOog2n4jdtperV.jpg"
-          },
-          {
-            "name": "Miss Benny",
-            "char": "Almi",
-            "photo": "https://image.tmdb.org/t/p/w500/jLOnurv8aatAFGNrVHORFubfrud.jpg"
-          },
-          {
-            "name": "Alaska Riley",
-            "char": "Hanna",
-            "photo": null
-          },
-          {
-            "name": "Jamil Zraikat",
-            "char": "Taxi Driver",
-            "photo": null
-          },
-          {
-            "name": "Travis Jackson",
-            "char": "Carter",
-            "photo": null
-          },
-          {
-            "name": "Ben Hannon Hubley",
-            "char": "Gay 2",
-            "photo": null
-          },
-          {
-            "name": "Michael Cuby",
-            "char": "Gay 3",
-            "photo": null
-          }
-        ],
-        "crew": [
-          {
-            "name": "Jordan Firstman",
-            "job": "Director"
-          },
-          {
-            "name": "Jordan Firstman",
-            "job": "Writer"
-          }
-        ],
-        "budget": 5000000,
-        "revenue": 14657857,
-        "status": "Released",
-        "origLang": "en",
-        "origTitle": "Club Kid",
-        "platforms": [],
-        "popularity": 57.7523,
-        "imdbId": "tt38058097",
-        "countries": [
-          "United States"
-        ],
-        "detail": {
-          "duration": 122,
-          "genres": [
-            "劇情",
-            "喜劇"
-          ],
-          "synopsis": "落魄的夜店咖彼得成天流連夜店、渾渾噩噩度日，直到一名素未謀面、年僅10歲的兒子艾羅，因母親驟逝而意外闖入他的人生，讓彼得被迫扛起成為父親的責任。隨著艾羅逐漸融入彼得混亂卻有趣的派對生活，兩人也磨合出麻吉般的父子情誼；然而，成人世界的殘酷現實接踵而至，彼得過去荒唐的生活方式，隨時可能讓這個得來不易的「家」瞬間瓦解，他能否告別耍酷的跑趴人生一夜長大？",
-          "poster": "https://image.tmdb.org/t/p/w500/jZ1ZSkPDYhdgBZzQzqcFQ7lVjq9.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
-          "voteAverage": "7.7",
-          "trailerKey": "RBWqEYXP4zQ",
-          "imdbId": "tt38058097",
-          "countries": [
-            "United States"
-          ],
-          "cast": [
-            {
-              "name": "Jordan Firstman",
-              "char": "Peter Green",
-              "photo": "https://image.tmdb.org/t/p/w500/9uC8hzZ5MmaJb0sSsOXsMWLmvrM.jpg"
-            },
-            {
-              "name": "Reggie Absolom",
-              "char": "Arlo Baker",
-              "photo": "https://image.tmdb.org/t/p/w500/yoNpZ3DsIpZmUooqcJmw7pCnspY.jpg"
-            },
-            {
-              "name": "卡拉·迪瓦伊",
-              "char": "Sophie",
-              "photo": "https://image.tmdb.org/t/p/w500/c4tJZGeygZf0tX2VCyOqzxICijb.jpg"
-            },
-            {
-              "name": "Diego Calva",
-              "char": "Oscar",
-              "photo": "https://image.tmdb.org/t/p/w500/6JrirYMMyt7xuWICSvROipsMjOm.jpg"
-            },
-            {
-              "name": "凡妮莎·珍·寇比",
-              "char": "Edison",
-              "photo": "https://image.tmdb.org/t/p/w500/hXJmhnsi6JwtlTLASj8mUMFzYdW.jpg"
-            },
-            {
-              "name": "Colleen Camp",
-              "char": "Evelyn",
-              "photo": "https://image.tmdb.org/t/p/w500/dGFq8Svh1oBRW9oRLbWfq6x9WAW.jpg"
-            },
-            {
-              "name": "Vicki Pepperdine",
-              "char": "Lydia Chestworth",
-              "photo": "https://image.tmdb.org/t/p/w500/yjB62bE4jH1KtAKDMjlicd27Em2.jpg"
-            },
-            {
-              "name": "Nigil Whyte",
-              "char": "Devon",
-              "photo": "https://image.tmdb.org/t/p/w500/hzoKJzP3gIEhuFIbtDqRYKze0jW.jpg"
-            },
-            {
-              "name": "Eldar İsgəndərov",
-              "char": "Nicky",
-              "photo": "https://image.tmdb.org/t/p/w500/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg"
-            },
-            {
-              "name": "Saturn Risin9",
-              "char": "Saffron",
-              "photo": "https://image.tmdb.org/t/p/w500/dN8FoFvDRwLBMYOog2n4jdtperV.jpg"
-            },
-            {
-              "name": "Miss Benny",
-              "char": "Almi",
-              "photo": "https://image.tmdb.org/t/p/w500/jLOnurv8aatAFGNrVHORFubfrud.jpg"
-            },
-            {
-              "name": "Alaska Riley",
-              "char": "Hanna",
-              "photo": null
-            },
-            {
-              "name": "Jamil Zraikat",
-              "char": "Taxi Driver",
-              "photo": null
-            },
-            {
-              "name": "Travis Jackson",
-              "char": "Carter",
-              "photo": null
-            },
-            {
-              "name": "Ben Hannon Hubley",
-              "char": "Gay 2",
-              "photo": null
-            },
-            {
-              "name": "Michael Cuby",
-              "char": "Gay 3",
-              "photo": null
-            }
-          ],
-          "crew": [
-            {
-              "name": "Jordan Firstman",
-              "job": "Director"
-            },
-            {
-              "name": "Jordan Firstman",
-              "job": "Writer"
-            }
-          ],
-          "budget": 5000000,
-          "revenue": 14657857,
-          "status": "Released",
-          "origLang": "en",
-          "origTitle": "Club Kid",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1585239?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1706689,
-        "titleZh": "正義女聲",
-        "titleEn": "ファーストボイス ー私たちの逆転裁判ー",
-        "releaseDate": "2026-12-31",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-31",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/s0BNmv4jtWp2XClygvzGqPQ0TQp.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/a864R5XeUQSNqKUKrxoKTpGyT6Y.jpg",
-        "voteAverage": "8.0",
-        "genre": [
-          "劇情",
-          "歷史",
-          "犯罪"
-        ],
-        "duration": 105,
-        "synopsis": "",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "綾瀨遙",
-            "char": "Michiko Asahi",
-            "photo": "https://image.tmdb.org/t/p/w500/j5DGQOyChUPYX7pHByeWDkKhVnY.jpg"
-          },
-          {
-            "name": "ファーストサマーウイカ",
-            "char": "Megumi Uehara",
-            "photo": "https://image.tmdb.org/t/p/w500/6JbE5qMb6xbWKj6EdZqeUOD3jof.jpg"
-          },
-          {
-            "name": "松本穂香",
-            "char": "Shiori Fujino",
-            "photo": "https://image.tmdb.org/t/p/w500/59lOMtNzEXaRmHbLyiJNrkocdtU.jpg"
-          },
-          {
-            "name": "峯村リエ",
-            "char": "Ayame Kawashima",
-            "photo": "https://image.tmdb.org/t/p/w500/1TB9VzsdRrvfUz3kZpOIRvQwc2i.jpg"
-          },
-          {
-            "name": "山田真歩",
-            "char": "Reiko Yagi",
-            "photo": "https://image.tmdb.org/t/p/w500/oDHXLA6wsJRBWwQrRGM062p3ThU.jpg"
-          },
-          {
-            "name": "木村多江",
-            "char": "Yuriko Miyamoto",
-            "photo": "https://image.tmdb.org/t/p/w500/nENSbtdlmj8uJAiXsEnDdoT4uNR.jpg"
-          },
-          {
-            "name": "工藤阿須加",
-            "char": "Takanori Komatsu",
-            "photo": "https://image.tmdb.org/t/p/w500/w5Jy8kaDzIRxt5MdMkXxjRhN77X.jpg"
-          },
-          {
-            "name": "水川かたまり",
-            "char": "Hiroto Sawaguchi",
-            "photo": "https://image.tmdb.org/t/p/w500/hnvD4W4vSsrIYCYUigj9uf7p385.jpg"
-          },
-          {
-            "name": "鈴鹿央士",
-            "char": "Takashi Yoshii",
-            "photo": "https://image.tmdb.org/t/p/w500/k5hKLBwSvxcwfSxetS4uo60Knx.jpg"
-          },
-          {
-            "name": "迫田孝也",
-            "char": "Shuichiro Asahi",
-            "photo": "https://image.tmdb.org/t/p/w500/hxhZazaimDEdlZHnGdnV5rONeFM.jpg"
-          },
-          {
-            "name": "筒井道隆",
-            "char": "Keiji Takanashi",
-            "photo": "https://image.tmdb.org/t/p/w500/pufgt0lPJBUYr2AiMFXbFRh9nEj.jpg"
-          },
-          {
-            "name": "酒向芳",
-            "char": "Hideharu Sakakibara",
-            "photo": "https://image.tmdb.org/t/p/w500/fQIKHNb8OvBd9Au0ombAjvzfHqO.jpg"
-          },
-          {
-            "name": "青野竜平",
-            "char": "Reporter",
-            "photo": "https://image.tmdb.org/t/p/w500/sS224Uik0GLwsvhvtnl8XPFAqR0.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "前田哲",
-            "job": "Director"
-          },
-          {
-            "name": "橋本裕志",
-            "job": "Screenplay"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "ファーストボイス ー私たちの逆転裁判ー",
-        "platforms": [],
-        "popularity": 1.6236,
-        "imdbId": null,
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 105,
-          "genres": [
-            "劇情",
-            "歷史",
-            "犯罪"
-          ],
-          "synopsis": "",
-          "poster": "https://image.tmdb.org/t/p/w500/s0BNmv4jtWp2XClygvzGqPQ0TQp.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/a864R5XeUQSNqKUKrxoKTpGyT6Y.jpg",
-          "voteAverage": "8.0",
-          "trailerKey": null,
-          "imdbId": null,
-          "countries": [
-            "Japan"
-          ],
-          "cast": [
-            {
-              "name": "綾瀨遙",
-              "char": "Michiko Asahi",
-              "photo": "https://image.tmdb.org/t/p/w500/j5DGQOyChUPYX7pHByeWDkKhVnY.jpg"
-            },
-            {
-              "name": "ファーストサマーウイカ",
-              "char": "Megumi Uehara",
-              "photo": "https://image.tmdb.org/t/p/w500/6JbE5qMb6xbWKj6EdZqeUOD3jof.jpg"
-            },
-            {
-              "name": "松本穂香",
-              "char": "Shiori Fujino",
-              "photo": "https://image.tmdb.org/t/p/w500/59lOMtNzEXaRmHbLyiJNrkocdtU.jpg"
-            },
-            {
-              "name": "峯村リエ",
-              "char": "Ayame Kawashima",
-              "photo": "https://image.tmdb.org/t/p/w500/1TB9VzsdRrvfUz3kZpOIRvQwc2i.jpg"
-            },
-            {
-              "name": "山田真歩",
-              "char": "Reiko Yagi",
-              "photo": "https://image.tmdb.org/t/p/w500/oDHXLA6wsJRBWwQrRGM062p3ThU.jpg"
-            },
-            {
-              "name": "木村多江",
-              "char": "Yuriko Miyamoto",
-              "photo": "https://image.tmdb.org/t/p/w500/nENSbtdlmj8uJAiXsEnDdoT4uNR.jpg"
-            },
-            {
-              "name": "工藤阿須加",
-              "char": "Takanori Komatsu",
-              "photo": "https://image.tmdb.org/t/p/w500/w5Jy8kaDzIRxt5MdMkXxjRhN77X.jpg"
-            },
-            {
-              "name": "水川かたまり",
-              "char": "Hiroto Sawaguchi",
-              "photo": "https://image.tmdb.org/t/p/w500/hnvD4W4vSsrIYCYUigj9uf7p385.jpg"
-            },
-            {
-              "name": "鈴鹿央士",
-              "char": "Takashi Yoshii",
-              "photo": "https://image.tmdb.org/t/p/w500/k5hKLBwSvxcwfSxetS4uo60Knx.jpg"
-            },
-            {
-              "name": "迫田孝也",
-              "char": "Shuichiro Asahi",
-              "photo": "https://image.tmdb.org/t/p/w500/hxhZazaimDEdlZHnGdnV5rONeFM.jpg"
-            },
-            {
-              "name": "筒井道隆",
-              "char": "Keiji Takanashi",
-              "photo": "https://image.tmdb.org/t/p/w500/pufgt0lPJBUYr2AiMFXbFRh9nEj.jpg"
-            },
-            {
-              "name": "酒向芳",
-              "char": "Hideharu Sakakibara",
-              "photo": "https://image.tmdb.org/t/p/w500/fQIKHNb8OvBd9Au0ombAjvzfHqO.jpg"
-            },
-            {
-              "name": "青野竜平",
-              "char": "Reporter",
-              "photo": "https://image.tmdb.org/t/p/w500/sS224Uik0GLwsvhvtnl8XPFAqR0.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "前田哲",
-              "job": "Director"
-            },
-            {
-              "name": "橋本裕志",
-              "job": "Screenplay"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "ファーストボイス ー私たちの逆転裁判ー",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1706689?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1858633,
-        "titleZh": "五月天 5525 大電影：昨日重現",
-        "titleEn": "五月天 5525 大電影：昨日重現",
-        "releaseDate": "2026-12-31",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-31",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/bGbDAIwv1zQU6hV4saxA1Yli73J.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/8z19g73ooAqwhujX0YGzx5aSIc2.jpg",
-        "voteAverage": "",
-        "genre": [
-          "紀錄",
-          "音樂"
-        ],
-        "duration": 106,
-        "synopsis": "《五月天5525大電影：昨日重現》從首張專輯的那一天出發，穿越時間、陪伴與共同成長的生命歷程，將5525世界巡迴162場、超過790萬人次共同參與的感動，重新帶回大銀幕。",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "阿信",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/63obg7oEoEy0EZbxLcjwHUFYEBY.jpg"
-          },
-          {
-            "name": "Monster Wen",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/o2NbQ0mCe4Pz8HdVBcWc0rLHXhT.jpg"
-          },
-          {
-            "name": "Shih Chin-Hang",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/28HZiysTPkZYqLP69LZjcCJ7Qlh.jpg"
-          },
-          {
-            "name": "Masa Yen-Shen Tsai",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/yZvU4MVdWOchAeYnrujnJ7hkhkp.jpg"
-          },
-          {
-            "name": "Liu Kuan-Yu",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/3FupkJquhDKZgufrUD9IFP9xOvL.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "魏奕旻",
-            "job": "Director"
-          },
-          {
-            "name": "張天城",
-            "job": "Director"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "zh",
-        "origTitle": "五月天 5525 大電影：昨日重現",
-        "platforms": [],
-        "popularity": 1.9514,
-        "imdbId": null,
-        "countries": [
-          "Taiwan"
-        ],
-        "detail": {
-          "duration": 106,
-          "genres": [
-            "紀錄",
-            "音樂"
-          ],
-          "synopsis": "《五月天5525大電影：昨日重現》從首張專輯的那一天出發，穿越時間、陪伴與共同成長的生命歷程，將5525世界巡迴162場、超過790萬人次共同參與的感動，重新帶回大銀幕。",
-          "poster": "https://image.tmdb.org/t/p/w500/bGbDAIwv1zQU6hV4saxA1Yli73J.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/8z19g73ooAqwhujX0YGzx5aSIc2.jpg",
-          "voteAverage": "",
-          "trailerKey": null,
-          "imdbId": null,
-          "countries": [
-            "Taiwan"
-          ],
-          "cast": [
-            {
-              "name": "阿信",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/63obg7oEoEy0EZbxLcjwHUFYEBY.jpg"
-            },
-            {
-              "name": "Monster Wen",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/o2NbQ0mCe4Pz8HdVBcWc0rLHXhT.jpg"
-            },
-            {
-              "name": "Shih Chin-Hang",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/28HZiysTPkZYqLP69LZjcCJ7Qlh.jpg"
-            },
-            {
-              "name": "Masa Yen-Shen Tsai",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/yZvU4MVdWOchAeYnrujnJ7hkhkp.jpg"
-            },
-            {
-              "name": "Liu Kuan-Yu",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/3FupkJquhDKZgufrUD9IFP9xOvL.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "魏奕旻",
-              "job": "Director"
-            },
-            {
-              "name": "張天城",
-              "job": "Director"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "zh",
-          "origTitle": "五月天 5525 大電影：昨日重現",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1858633?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
         "id": 26280,
         "titleZh": "聽媽媽的話",
         "titleEn": "J'ai tué ma mère",
@@ -17611,7 +17619,7 @@
           {
             "name": "強·柏恩瑟",
             "char": "Frank Castle / Punisher",
-            "photo": "https://image.tmdb.org/t/p/w500/aSH27tGD4PJoCO54RQnARSSSIQy.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/iair2HP4SDBVYNL0YOniyIq4UsZ.jpg"
           },
           {
             "name": "馬克·魯法洛",
@@ -17697,7 +17705,7 @@
             "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
           }
         ],
-        "popularity": 245.411,
+        "popularity": 254.0426,
         "imdbId": "tt22084616",
         "countries": [
           "United States"
@@ -17747,7 +17755,7 @@
             {
               "name": "強·柏恩瑟",
               "char": "Frank Castle / Punisher",
-              "photo": "https://image.tmdb.org/t/p/w500/aSH27tGD4PJoCO54RQnARSSSIQy.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/iair2HP4SDBVYNL0YOniyIq4UsZ.jpg"
             },
             {
               "name": "馬克·魯法洛",
@@ -17964,7 +17972,7 @@
         ],
         "crew": [
           {
-            "name": "Nitesh Tiwari",
+            "name": "नितेश तिवारी",
             "job": "Director"
           },
           {
@@ -17972,7 +17980,7 @@
             "job": "Screenplay"
           },
           {
-            "name": "Nitesh Tiwari",
+            "name": "नितेश तिवारी",
             "job": "Screenplay"
           }
         ],
@@ -18089,7 +18097,7 @@
           ],
           "crew": [
             {
-              "name": "Nitesh Tiwari",
+              "name": "नितेश तिवारी",
               "job": "Director"
             },
             {
@@ -18097,7 +18105,7 @@
               "job": "Screenplay"
             },
             {
-              "name": "Nitesh Tiwari",
+              "name": "नितेश तिवारी",
               "job": "Screenplay"
             }
           ],
@@ -18144,7 +18152,7 @@
         "ratingMeta": {
           "rt": {
             "source": "mdblist",
-            "votes": 288,
+            "votes": 290,
             "lastChanged": "2026-12-09T07:47:00.503620+08:00"
           },
           "mc": {
@@ -18755,11 +18763,11 @@
         ],
         "crew": [
           {
-            "name": "ภาคภูมิ วงษ์จินดา",
+            "name": "Chalit Krileadmongkon",
             "job": "Director"
           },
           {
-            "name": "Chalit Krileadmongkon",
+            "name": "ภาคภูมิ วงษ์จินดา",
             "job": "Director"
           },
           {
@@ -18878,11 +18886,11 @@
           ],
           "crew": [
             {
-              "name": "ภาคภูมิ วงษ์จินดา",
+              "name": "Chalit Krileadmongkon",
               "job": "Director"
             },
             {
-              "name": "Chalit Krileadmongkon",
+              "name": "ภาคภูมิ วงษ์จินดา",
               "job": "Director"
             },
             {
@@ -19020,16 +19028,16 @@
         ],
         "crew": [
           {
-            "name": "Enis Köstepen",
+            "name": "伊爾凱爾·恰塔克",
+            "job": "Director"
+          },
+          {
+            "name": "伊爾凱爾·恰塔克",
             "job": "Writer"
           },
           {
             "name": "Ayda Meryem Çatak",
             "job": "Writer"
-          },
-          {
-            "name": "伊爾凱爾·恰塔克",
-            "job": "Director"
           }
         ],
         "budget": 0,
@@ -19145,16 +19153,16 @@
           ],
           "crew": [
             {
-              "name": "Enis Köstepen",
+              "name": "伊爾凱爾·恰塔克",
+              "job": "Director"
+            },
+            {
+              "name": "伊爾凱爾·恰塔克",
               "job": "Writer"
             },
             {
               "name": "Ayda Meryem Çatak",
               "job": "Writer"
-            },
-            {
-              "name": "伊爾凱爾·恰塔克",
-              "job": "Director"
             }
           ],
           "budget": 0,
@@ -21232,7 +21240,7 @@
         "rt": "",
         "mc": "",
         "ratingMeta": {},
-        "trailerKey": null,
+        "trailerKey": "BIFVL7ujQnI",
         "cast": [
           {
             "name": "裴秀智",
@@ -21340,7 +21348,7 @@
           "poster": "https://image.tmdb.org/t/p/w500/oujBpMDvIG1sF2kvtblSd0ds96S.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/i4dxI5YmktpgEGxdaCuUZSmFPv9.jpg",
           "voteAverage": "",
-          "trailerKey": null,
+          "trailerKey": "BIFVL7ujQnI",
           "imdbId": "tt38518505",
           "countries": [
             "South Korea"
@@ -21460,7 +21468,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/txpUjdjSYkNvolXnTssbXpmMzAM.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
-        "voteAverage": "7.2",
+        "voteAverage": "7.3",
         "genre": [
           "音樂",
           "喜劇",
@@ -21597,7 +21605,7 @@
           "synopsis": "家庭主婦夢娜面臨空巢期，過著平淡到近乎隱形的生活，連丈夫都不再正眼看她。她在一次心血來潮下，報名了劇場的試鏡，卻意外拿下一個角色。在嚴厲又自負的導演傑瑞百般刁難下，原本害羞內向的夢娜竟一頭栽進「方法演技」：搬進破舊旅館體驗角色人生、在排練時用角色名稱呼所有人；她甚至為了捍衛角色的「藝術完整性」，不惜與導演全面開戰。隨著首演之夜逼近，戲裡戲外的界線逐漸崩解，夢娜究竟能不能順利站上屬於自己的舞台？",
           "poster": "https://image.tmdb.org/t/p/w500/txpUjdjSYkNvolXnTssbXpmMzAM.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
-          "voteAverage": "7.2",
+          "voteAverage": "7.3",
           "trailerKey": "LNmBxfByrTs",
           "imdbId": "tt34718200",
           "countries": [
@@ -22253,7 +22261,7 @@
         "twReleaseDateVerified": true,
         "poster": "https://image.tmdb.org/t/p/w500/fjXq34c2MouNDcDho4ShEZveuj5.jpg",
         "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/uXQLt59CtUOBUI2Sqti74eiv14i.jpg",
         "voteAverage": "7.8",
         "genre": [
           "恐怖",
@@ -22369,7 +22377,7 @@
         "origLang": "th",
         "origTitle": "คุณยายวรนาฏ",
         "platforms": [],
-        "popularity": 64.2253,
+        "popularity": 70.7423,
         "imdbId": "tt36948856",
         "countries": [
           "Thailand"
@@ -22383,7 +22391,7 @@
           ],
           "synopsis": "消失數十年的85歲姨婆，意外再次現身於上流家族的豪宅門口，她美艷深邃的臉龐、白皙緊緻的肌膚，加上姣好曼妙的身材，外貌竟宛如30歲的年輕女子，驚人逆齡狀態令全家人震驚不已。當她強勢寄住家中，手臂上神祕的蜈蚣刺青也讓人越看越不安，隨後家中怪事不斷，一股難以名狀的邪惡力量正逐步啃噬著整個家族……",
           "poster": "https://image.tmdb.org/t/p/w500/fjXq34c2MouNDcDho4ShEZveuj5.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/hLVFiEzMDsYk6CW5kpPE1T7f4WL.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/uXQLt59CtUOBUI2Sqti74eiv14i.jpg",
           "voteAverage": "7.8",
           "trailerKey": null,
           "imdbId": "tt36948856",
@@ -23892,11 +23900,11 @@
         ],
         "crew": [
           {
-            "name": "Leong Siew-hong",
+            "name": "王逸鈴",
             "job": "Writer"
           },
           {
-            "name": "王逸鈴",
+            "name": "Leong Siew-hong",
             "job": "Writer"
           },
           {
@@ -23956,11 +23964,11 @@
           ],
           "crew": [
             {
-              "name": "Leong Siew-hong",
+              "name": "王逸鈴",
               "job": "Writer"
             },
             {
-              "name": "王逸鈴",
+              "name": "Leong Siew-hong",
               "job": "Writer"
             },
             {
@@ -24581,11 +24589,11 @@
         "crew": [
           {
             "name": "Markus Schleinzer",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "Markus Schleinzer",
-            "job": "Writer"
+            "job": "Director"
           },
           {
             "name": "Alexander Brom",
@@ -24704,11 +24712,11 @@
           "crew": [
             {
               "name": "Markus Schleinzer",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "Markus Schleinzer",
-              "job": "Writer"
+              "job": "Director"
             },
             {
               "name": "Alexander Brom",
@@ -24867,12 +24875,12 @@
           }
         ],
         "budget": 72000000,
-        "revenue": 120101763,
+        "revenue": 124384945,
         "status": "Released",
         "origLang": "en",
         "origTitle": "Coyote vs. Acme",
         "platforms": [],
-        "popularity": 42.8626,
+        "popularity": 44.4287,
         "imdbId": "tt1756855",
         "countries": [
           "United States"
@@ -24987,7 +24995,7 @@
             }
           ],
           "budget": 72000000,
-          "revenue": 120101763,
+          "revenue": 124384945,
           "status": "Released",
           "origLang": "en",
           "origTitle": "Coyote vs. Acme",
@@ -26001,7 +26009,7 @@
         "origLang": "es",
         "origTitle": "Un poeta",
         "platforms": [],
-        "popularity": 2.3953,
+        "popularity": 2.4979,
         "imdbId": "tt36544524",
         "countries": [
           "Colombia",
@@ -28443,7 +28451,7 @@
         "twReleaseDateVerified": true,
         "poster": "https://image.tmdb.org/t/p/w500/5T2UuYXXvope5stKWCUAG89ZeGy.jpg",
         "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/tWUizVQOYarekT6JRqPtQogIY3s.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/glgG9e7D8Dt2lgacRivTNXXXpQl.jpg",
         "voteAverage": "",
         "genre": [
           "愛情",
@@ -28554,7 +28562,7 @@
           ],
           "synopsis": "泰特高登是個低調遁世的建築師，他搬到沿海小鎮，準備完成他最新的作品。不久他遇見一名迷人的年輕女子，她使他走出封閉的世界，卻也讓他捲入籠罩著全鎮的致命謎團中。",
           "poster": "https://image.tmdb.org/t/p/w500/5T2UuYXXvope5stKWCUAG89ZeGy.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/tWUizVQOYarekT6JRqPtQogIY3s.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/glgG9e7D8Dt2lgacRivTNXXXpQl.jpg",
           "voteAverage": "",
           "trailerKey": "OsmhRxPJjF8",
           "imdbId": "tt35621542",
@@ -30445,7 +30453,7 @@
         "origLang": "zh",
         "origTitle": "天亮前的戀愛",
         "platforms": [],
-        "popularity": 0.5944,
+        "popularity": 0.4902,
         "imdbId": null,
         "countries": [
           "Taiwan",
@@ -31032,7 +31040,7 @@
         "origLang": "en",
         "origTitle": "The Nightingale",
         "platforms": [],
-        "popularity": 5.2756,
+        "popularity": 5.2959,
         "imdbId": "tt4540534",
         "countries": [
           "United States"
@@ -31414,7 +31422,7 @@
         "rt": "",
         "mc": "",
         "ratingMeta": {},
-        "trailerKey": null,
+        "trailerKey": "e820dvYD09k",
         "cast": [
           {
             "name": "李柏翰",
@@ -31478,7 +31486,7 @@
           "poster": "https://image.tmdb.org/t/p/w500/bzRNSZF7GRXVNIgWnSwQIsu27t3.jpg",
           "backdrop": null,
           "voteAverage": "",
-          "trailerKey": null,
+          "trailerKey": "e820dvYD09k",
           "imdbId": "tt51595085",
           "countries": [
             "Taiwan"
