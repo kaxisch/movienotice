@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T01:17:45.453677+08:00",
+  "generated_at": "2026-12-31T01:24:54.964364+08:00",
   "source": "api.themoviedb.org",
   "summary": {
     "now_count": 77,
-    "soon_count": 68
+    "soon_count": 69
   },
   "movies": {
     "now": [
@@ -1948,6 +1948,523 @@
         "sourceBucket": "tmdb"
       },
       {
+        "id": 123851,
+        "titleZh": "二十支煙",
+        "titleEn": "Twenty Cigarettes",
+        "releaseDate": "2026-12-24",
+        "releaseYear": "2011",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-24",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/6AsiM2I7inDRob7r0cRAxoYhmwv.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/jFrNfv8W0NhhDrNZ0W5OqNYC4fZ.jpg",
+        "voteAverage": "3.0",
+        "genre": [
+          "紀錄"
+        ],
+        "duration": 99,
+        "synopsis": "",
+        "imdb": "6.0",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 111,
+            "lastChanged": "2026-12-30T15:10:25.588875+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "Sompot Chidgasornpongse",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/43OD6Hxf6xLhnwMGxwign7f2xwb.jpg"
+          },
+          {
+            "name": "Francesca Sloane",
+            "char": "Self",
+            "photo": null
+          },
+          {
+            "name": "Thom Andersen",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/AgqAplydKlWWIpQgJd8lZSvV2u3.jpg"
+          },
+          {
+            "name": "Stefan Pascher",
+            "char": "Self",
+            "photo": null
+          },
+          {
+            "name": "Blake Derrington",
+            "char": "Self",
+            "photo": null
+          },
+          {
+            "name": "Norma Turner",
+            "char": "Self",
+            "photo": null
+          },
+          {
+            "name": "Fabian Euresti",
+            "char": "Self",
+            "photo": null
+          },
+          {
+            "name": "Sharon Lockhart",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/4Mjd7zbpBzuV7JPgCCu10Bf9pqM.jpg"
+          },
+          {
+            "name": "Dick Hebdige",
+            "char": "Self",
+            "photo": null
+          },
+          {
+            "name": "Hye Sung Moon",
+            "char": "Self",
+            "photo": null
+          },
+          {
+            "name": "Dave Crane",
+            "char": "Self",
+            "photo": null
+          },
+          {
+            "name": "Janet Jenkins",
+            "char": "Self",
+            "photo": null
+          },
+          {
+            "name": "Tanya Barber",
+            "char": "Self",
+            "photo": null
+          },
+          {
+            "name": "Kelman Duran",
+            "char": "Self",
+            "photo": null
+          },
+          {
+            "name": "Suzan Pitt",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/70FI6t5nrgHj9Ury9W1KeWCjVJx.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "James Benning",
+            "job": "Director"
+          },
+          {
+            "name": "James Benning",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "en",
+        "origTitle": "Twenty Cigarettes",
+        "platforms": [],
+        "popularity": 0.1593,
+        "imdbId": "tt1832510",
+        "countries": [
+          "United States"
+        ],
+        "detail": {
+          "duration": 99,
+          "genres": [
+            "紀錄"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/6AsiM2I7inDRob7r0cRAxoYhmwv.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/jFrNfv8W0NhhDrNZ0W5OqNYC4fZ.jpg",
+          "voteAverage": "3.0",
+          "trailerKey": null,
+          "imdbId": "tt1832510",
+          "countries": [
+            "United States"
+          ],
+          "cast": [
+            {
+              "name": "Sompot Chidgasornpongse",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/43OD6Hxf6xLhnwMGxwign7f2xwb.jpg"
+            },
+            {
+              "name": "Francesca Sloane",
+              "char": "Self",
+              "photo": null
+            },
+            {
+              "name": "Thom Andersen",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/AgqAplydKlWWIpQgJd8lZSvV2u3.jpg"
+            },
+            {
+              "name": "Stefan Pascher",
+              "char": "Self",
+              "photo": null
+            },
+            {
+              "name": "Blake Derrington",
+              "char": "Self",
+              "photo": null
+            },
+            {
+              "name": "Norma Turner",
+              "char": "Self",
+              "photo": null
+            },
+            {
+              "name": "Fabian Euresti",
+              "char": "Self",
+              "photo": null
+            },
+            {
+              "name": "Sharon Lockhart",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/4Mjd7zbpBzuV7JPgCCu10Bf9pqM.jpg"
+            },
+            {
+              "name": "Dick Hebdige",
+              "char": "Self",
+              "photo": null
+            },
+            {
+              "name": "Hye Sung Moon",
+              "char": "Self",
+              "photo": null
+            },
+            {
+              "name": "Dave Crane",
+              "char": "Self",
+              "photo": null
+            },
+            {
+              "name": "Janet Jenkins",
+              "char": "Self",
+              "photo": null
+            },
+            {
+              "name": "Tanya Barber",
+              "char": "Self",
+              "photo": null
+            },
+            {
+              "name": "Kelman Duran",
+              "char": "Self",
+              "photo": null
+            },
+            {
+              "name": "Suzan Pitt",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/70FI6t5nrgHj9Ury9W1KeWCjVJx.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "James Benning",
+              "job": "Director"
+            },
+            {
+              "name": "James Benning",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "en",
+          "origTitle": "Twenty Cigarettes",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/123851?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1061771,
+        "titleZh": "鼠門秀",
+        "titleEn": "Decorado",
+        "releaseDate": "2026-12-24",
+        "releaseYear": "2025",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-24",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/zycRusha7tRe4s3N9ZTAr53Tfn2.jpg",
+        "voteAverage": "6.8",
+        "genre": [
+          "動畫",
+          "喜劇",
+          "奇幻"
+        ],
+        "duration": 95,
+        "synopsis": "長期失業的阿諾頹廢終日，覺得這世界越看越不對勁。他懷疑周遭一切其實全是精心編排的假象，自己的人生也只是被操弄的爛戲一場，而幕後黑手鐵定是那勢力無孔不入的巨無霸財團！他不禁揣想，醫生叮囑他日日服用的精神藥物，是否根本是迷魂維穩用的藍藥丸？在嚴禁擅闖的死亡森林外頭，會不會存在著自由和真相？橫豎已被社會鐵拳砸到血肉模糊，阿諾決心展開逃亡，看看發瘋的究竟是他，還是這該死的鬼地方。",
+        "imdb": "",
+        "rt": "89%",
+        "mc": "70",
+        "ratingMeta": {
+          "rt": {
+            "source": "mdblist",
+            "votes": 28,
+            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 5,
+            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "Asier Hormaza",
+            "char": "Arnold (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/lPrRAuFRZpiHlXuYhxYF26BiDAE.jpg"
+          },
+          {
+            "name": "Aintzane Gamiz",
+            "char": "María (voice)",
+            "photo": null
+          },
+          {
+            "name": "Kandido Uranga",
+            "char": "Búho Gigante / Ermitaño (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/wbI5XwwzaqxcxctuqNMHG3Qecmr.jpg"
+          },
+          {
+            "name": "Mikel Garmendia",
+            "char": "Capataz/Gato Carcelero 1/Setita 1/Voz Off (voice)",
+            "photo": null
+          },
+          {
+            "name": "José Felipe Auzmendi",
+            "char": "Carlos/Demonio/Médico/Policía 4 (voice)",
+            "photo": null
+          },
+          {
+            "name": "Ander Vildosola",
+            "char": "Fantasma Ramiro/Paloma Mensajera/Ramiro (voice)",
+            "photo": null
+          },
+          {
+            "name": "Nagore Irizar",
+            "char": "Gatita/Hurona/Jenny/Sara/Setita 2 (voice)",
+            "photo": null
+          },
+          {
+            "name": "Arkaitz Gartziandia",
+            "char": "Gato Carcelero 2/Policía 2/Señor Hurón (voice)",
+            "photo": null
+          },
+          {
+            "name": "Marga Altolaguirre",
+            "char": "Gertrudis/Madre de María/Paloma/Pippo/Señora Cerdo/Señora Gato/Señora Osezno/Sirena (voice)",
+            "photo": null
+          },
+          {
+            "name": "Iñaki Beraetxe",
+            "char": "Gregorio (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/6gpmLxIUOm3IGqdc7Me3abza5j0.jpg"
+          },
+          {
+            "name": "Aintzane Crujeiras",
+            "char": "Hada Depresión/Setita 3 (voice)",
+            "photo": null
+          },
+          {
+            "name": "Ramón Zalakain",
+            "char": "Jefe Seta (voice)",
+            "photo": null
+          },
+          {
+            "name": "Ana Lemos",
+            "char": "Micaela (voice) (as Ana Lemos Correa)",
+            "photo": null
+          },
+          {
+            "name": "Joseba Sacristán",
+            "char": "Narrador/Policía 3/Preso Cerdo/Señor Cerdo/Señor Osezno (voice) (as Joseba Sakistrán)",
+            "photo": null
+          },
+          {
+            "name": "Alberto Vázquez",
+            "char": "Pato Roni (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/juyy2VQPF7dPIbLlg29xLyzTFRg.jpg"
+          },
+          {
+            "name": "Xabier Yabar",
+            "char": "Policía 1 (voice)",
+            "photo": null
+          }
+        ],
+        "crew": [
+          {
+            "name": "Alberto Vázquez",
+            "job": "Writer"
+          },
+          {
+            "name": "Alberto Vázquez",
+            "job": "Director"
+          },
+          {
+            "name": "F. Xavier Manuel",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "es",
+        "origTitle": "Decorado",
+        "platforms": [],
+        "popularity": 1.6028,
+        "imdbId": "tt26923383",
+        "countries": [
+          "Spain"
+        ],
+        "detail": {
+          "duration": 95,
+          "genres": [
+            "動畫",
+            "喜劇",
+            "奇幻"
+          ],
+          "synopsis": "長期失業的阿諾頹廢終日，覺得這世界越看越不對勁。他懷疑周遭一切其實全是精心編排的假象，自己的人生也只是被操弄的爛戲一場，而幕後黑手鐵定是那勢力無孔不入的巨無霸財團！他不禁揣想，醫生叮囑他日日服用的精神藥物，是否根本是迷魂維穩用的藍藥丸？在嚴禁擅闖的死亡森林外頭，會不會存在著自由和真相？橫豎已被社會鐵拳砸到血肉模糊，阿諾決心展開逃亡，看看發瘋的究竟是他，還是這該死的鬼地方。",
+          "poster": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/zycRusha7tRe4s3N9ZTAr53Tfn2.jpg",
+          "voteAverage": "6.8",
+          "trailerKey": null,
+          "imdbId": "tt26923383",
+          "countries": [
+            "Spain"
+          ],
+          "cast": [
+            {
+              "name": "Asier Hormaza",
+              "char": "Arnold (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/lPrRAuFRZpiHlXuYhxYF26BiDAE.jpg"
+            },
+            {
+              "name": "Aintzane Gamiz",
+              "char": "María (voice)",
+              "photo": null
+            },
+            {
+              "name": "Kandido Uranga",
+              "char": "Búho Gigante / Ermitaño (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/wbI5XwwzaqxcxctuqNMHG3Qecmr.jpg"
+            },
+            {
+              "name": "Mikel Garmendia",
+              "char": "Capataz/Gato Carcelero 1/Setita 1/Voz Off (voice)",
+              "photo": null
+            },
+            {
+              "name": "José Felipe Auzmendi",
+              "char": "Carlos/Demonio/Médico/Policía 4 (voice)",
+              "photo": null
+            },
+            {
+              "name": "Ander Vildosola",
+              "char": "Fantasma Ramiro/Paloma Mensajera/Ramiro (voice)",
+              "photo": null
+            },
+            {
+              "name": "Nagore Irizar",
+              "char": "Gatita/Hurona/Jenny/Sara/Setita 2 (voice)",
+              "photo": null
+            },
+            {
+              "name": "Arkaitz Gartziandia",
+              "char": "Gato Carcelero 2/Policía 2/Señor Hurón (voice)",
+              "photo": null
+            },
+            {
+              "name": "Marga Altolaguirre",
+              "char": "Gertrudis/Madre de María/Paloma/Pippo/Señora Cerdo/Señora Gato/Señora Osezno/Sirena (voice)",
+              "photo": null
+            },
+            {
+              "name": "Iñaki Beraetxe",
+              "char": "Gregorio (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/6gpmLxIUOm3IGqdc7Me3abza5j0.jpg"
+            },
+            {
+              "name": "Aintzane Crujeiras",
+              "char": "Hada Depresión/Setita 3 (voice)",
+              "photo": null
+            },
+            {
+              "name": "Ramón Zalakain",
+              "char": "Jefe Seta (voice)",
+              "photo": null
+            },
+            {
+              "name": "Ana Lemos",
+              "char": "Micaela (voice) (as Ana Lemos Correa)",
+              "photo": null
+            },
+            {
+              "name": "Joseba Sacristán",
+              "char": "Narrador/Policía 3/Preso Cerdo/Señor Cerdo/Señor Osezno (voice) (as Joseba Sakistrán)",
+              "photo": null
+            },
+            {
+              "name": "Alberto Vázquez",
+              "char": "Pato Roni (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/juyy2VQPF7dPIbLlg29xLyzTFRg.jpg"
+            },
+            {
+              "name": "Xabier Yabar",
+              "char": "Policía 1 (voice)",
+              "photo": null
+            }
+          ],
+          "crew": [
+            {
+              "name": "Alberto Vázquez",
+              "job": "Writer"
+            },
+            {
+              "name": "Alberto Vázquez",
+              "job": "Director"
+            },
+            {
+              "name": "F. Xavier Manuel",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "es",
+          "origTitle": "Decorado",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1061771?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
         "id": 72592,
         "titleZh": "蜂蜜幸運草",
         "titleEn": "ハチミツとクローバー",
@@ -3649,523 +4166,6 @@
         "sourceBucket": "tmdb"
       },
       {
-        "id": 123851,
-        "titleZh": "二十支煙",
-        "titleEn": "Twenty Cigarettes",
-        "releaseDate": "2026-12-24",
-        "releaseYear": "2011",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-24",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/6AsiM2I7inDRob7r0cRAxoYhmwv.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/jFrNfv8W0NhhDrNZ0W5OqNYC4fZ.jpg",
-        "voteAverage": "3.0",
-        "genre": [
-          "紀錄"
-        ],
-        "duration": 99,
-        "synopsis": "",
-        "imdb": "6.0",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 111,
-            "lastChanged": "2026-12-30T15:10:25.588875+08:00"
-          }
-        },
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "Sompot Chidgasornpongse",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/43OD6Hxf6xLhnwMGxwign7f2xwb.jpg"
-          },
-          {
-            "name": "Francesca Sloane",
-            "char": "Self",
-            "photo": null
-          },
-          {
-            "name": "Thom Andersen",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/AgqAplydKlWWIpQgJd8lZSvV2u3.jpg"
-          },
-          {
-            "name": "Stefan Pascher",
-            "char": "Self",
-            "photo": null
-          },
-          {
-            "name": "Blake Derrington",
-            "char": "Self",
-            "photo": null
-          },
-          {
-            "name": "Norma Turner",
-            "char": "Self",
-            "photo": null
-          },
-          {
-            "name": "Fabian Euresti",
-            "char": "Self",
-            "photo": null
-          },
-          {
-            "name": "Sharon Lockhart",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/4Mjd7zbpBzuV7JPgCCu10Bf9pqM.jpg"
-          },
-          {
-            "name": "Dick Hebdige",
-            "char": "Self",
-            "photo": null
-          },
-          {
-            "name": "Hye Sung Moon",
-            "char": "Self",
-            "photo": null
-          },
-          {
-            "name": "Dave Crane",
-            "char": "Self",
-            "photo": null
-          },
-          {
-            "name": "Janet Jenkins",
-            "char": "Self",
-            "photo": null
-          },
-          {
-            "name": "Tanya Barber",
-            "char": "Self",
-            "photo": null
-          },
-          {
-            "name": "Kelman Duran",
-            "char": "Self",
-            "photo": null
-          },
-          {
-            "name": "Suzan Pitt",
-            "char": "Self",
-            "photo": "https://image.tmdb.org/t/p/w500/70FI6t5nrgHj9Ury9W1KeWCjVJx.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "James Benning",
-            "job": "Director"
-          },
-          {
-            "name": "James Benning",
-            "job": "Writer"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "en",
-        "origTitle": "Twenty Cigarettes",
-        "platforms": [],
-        "popularity": 0.1593,
-        "imdbId": "tt1832510",
-        "countries": [
-          "United States"
-        ],
-        "detail": {
-          "duration": 99,
-          "genres": [
-            "紀錄"
-          ],
-          "synopsis": "",
-          "poster": "https://image.tmdb.org/t/p/w500/6AsiM2I7inDRob7r0cRAxoYhmwv.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/jFrNfv8W0NhhDrNZ0W5OqNYC4fZ.jpg",
-          "voteAverage": "3.0",
-          "trailerKey": null,
-          "imdbId": "tt1832510",
-          "countries": [
-            "United States"
-          ],
-          "cast": [
-            {
-              "name": "Sompot Chidgasornpongse",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/43OD6Hxf6xLhnwMGxwign7f2xwb.jpg"
-            },
-            {
-              "name": "Francesca Sloane",
-              "char": "Self",
-              "photo": null
-            },
-            {
-              "name": "Thom Andersen",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/AgqAplydKlWWIpQgJd8lZSvV2u3.jpg"
-            },
-            {
-              "name": "Stefan Pascher",
-              "char": "Self",
-              "photo": null
-            },
-            {
-              "name": "Blake Derrington",
-              "char": "Self",
-              "photo": null
-            },
-            {
-              "name": "Norma Turner",
-              "char": "Self",
-              "photo": null
-            },
-            {
-              "name": "Fabian Euresti",
-              "char": "Self",
-              "photo": null
-            },
-            {
-              "name": "Sharon Lockhart",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/4Mjd7zbpBzuV7JPgCCu10Bf9pqM.jpg"
-            },
-            {
-              "name": "Dick Hebdige",
-              "char": "Self",
-              "photo": null
-            },
-            {
-              "name": "Hye Sung Moon",
-              "char": "Self",
-              "photo": null
-            },
-            {
-              "name": "Dave Crane",
-              "char": "Self",
-              "photo": null
-            },
-            {
-              "name": "Janet Jenkins",
-              "char": "Self",
-              "photo": null
-            },
-            {
-              "name": "Tanya Barber",
-              "char": "Self",
-              "photo": null
-            },
-            {
-              "name": "Kelman Duran",
-              "char": "Self",
-              "photo": null
-            },
-            {
-              "name": "Suzan Pitt",
-              "char": "Self",
-              "photo": "https://image.tmdb.org/t/p/w500/70FI6t5nrgHj9Ury9W1KeWCjVJx.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "James Benning",
-              "job": "Director"
-            },
-            {
-              "name": "James Benning",
-              "job": "Writer"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "en",
-          "origTitle": "Twenty Cigarettes",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/123851?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1061771,
-        "titleZh": "鼠門秀",
-        "titleEn": "Decorado",
-        "releaseDate": "2026-12-24",
-        "releaseYear": "2025",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-24",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/zycRusha7tRe4s3N9ZTAr53Tfn2.jpg",
-        "voteAverage": "6.8",
-        "genre": [
-          "動畫",
-          "喜劇",
-          "奇幻"
-        ],
-        "duration": 95,
-        "synopsis": "長期失業的阿諾頹廢終日，覺得這世界越看越不對勁。他懷疑周遭一切其實全是精心編排的假象，自己的人生也只是被操弄的爛戲一場，而幕後黑手鐵定是那勢力無孔不入的巨無霸財團！他不禁揣想，醫生叮囑他日日服用的精神藥物，是否根本是迷魂維穩用的藍藥丸？在嚴禁擅闖的死亡森林外頭，會不會存在著自由和真相？橫豎已被社會鐵拳砸到血肉模糊，阿諾決心展開逃亡，看看發瘋的究竟是他，還是這該死的鬼地方。",
-        "imdb": "",
-        "rt": "89%",
-        "mc": "70",
-        "ratingMeta": {
-          "rt": {
-            "source": "mdblist",
-            "votes": 28,
-            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
-          },
-          "mc": {
-            "source": "mdblist",
-            "votes": 5,
-            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
-          }
-        },
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "Asier Hormaza",
-            "char": "Arnold (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/lPrRAuFRZpiHlXuYhxYF26BiDAE.jpg"
-          },
-          {
-            "name": "Aintzane Gamiz",
-            "char": "María (voice)",
-            "photo": null
-          },
-          {
-            "name": "Kandido Uranga",
-            "char": "Búho Gigante / Ermitaño (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/wbI5XwwzaqxcxctuqNMHG3Qecmr.jpg"
-          },
-          {
-            "name": "Mikel Garmendia",
-            "char": "Capataz/Gato Carcelero 1/Setita 1/Voz Off (voice)",
-            "photo": null
-          },
-          {
-            "name": "José Felipe Auzmendi",
-            "char": "Carlos/Demonio/Médico/Policía 4 (voice)",
-            "photo": null
-          },
-          {
-            "name": "Ander Vildosola",
-            "char": "Fantasma Ramiro/Paloma Mensajera/Ramiro (voice)",
-            "photo": null
-          },
-          {
-            "name": "Nagore Irizar",
-            "char": "Gatita/Hurona/Jenny/Sara/Setita 2 (voice)",
-            "photo": null
-          },
-          {
-            "name": "Arkaitz Gartziandia",
-            "char": "Gato Carcelero 2/Policía 2/Señor Hurón (voice)",
-            "photo": null
-          },
-          {
-            "name": "Marga Altolaguirre",
-            "char": "Gertrudis/Madre de María/Paloma/Pippo/Señora Cerdo/Señora Gato/Señora Osezno/Sirena (voice)",
-            "photo": null
-          },
-          {
-            "name": "Iñaki Beraetxe",
-            "char": "Gregorio (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/6gpmLxIUOm3IGqdc7Me3abza5j0.jpg"
-          },
-          {
-            "name": "Aintzane Crujeiras",
-            "char": "Hada Depresión/Setita 3 (voice)",
-            "photo": null
-          },
-          {
-            "name": "Ramón Zalakain",
-            "char": "Jefe Seta (voice)",
-            "photo": null
-          },
-          {
-            "name": "Ana Lemos",
-            "char": "Micaela (voice) (as Ana Lemos Correa)",
-            "photo": null
-          },
-          {
-            "name": "Joseba Sacristán",
-            "char": "Narrador/Policía 3/Preso Cerdo/Señor Cerdo/Señor Osezno (voice) (as Joseba Sakistrán)",
-            "photo": null
-          },
-          {
-            "name": "Alberto Vázquez",
-            "char": "Pato Roni (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/juyy2VQPF7dPIbLlg29xLyzTFRg.jpg"
-          },
-          {
-            "name": "Xabier Yabar",
-            "char": "Policía 1 (voice)",
-            "photo": null
-          }
-        ],
-        "crew": [
-          {
-            "name": "Alberto Vázquez",
-            "job": "Writer"
-          },
-          {
-            "name": "Alberto Vázquez",
-            "job": "Director"
-          },
-          {
-            "name": "F. Xavier Manuel",
-            "job": "Writer"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "es",
-        "origTitle": "Decorado",
-        "platforms": [],
-        "popularity": 1.6028,
-        "imdbId": "tt26923383",
-        "countries": [
-          "Spain"
-        ],
-        "detail": {
-          "duration": 95,
-          "genres": [
-            "動畫",
-            "喜劇",
-            "奇幻"
-          ],
-          "synopsis": "長期失業的阿諾頹廢終日，覺得這世界越看越不對勁。他懷疑周遭一切其實全是精心編排的假象，自己的人生也只是被操弄的爛戲一場，而幕後黑手鐵定是那勢力無孔不入的巨無霸財團！他不禁揣想，醫生叮囑他日日服用的精神藥物，是否根本是迷魂維穩用的藍藥丸？在嚴禁擅闖的死亡森林外頭，會不會存在著自由和真相？橫豎已被社會鐵拳砸到血肉模糊，阿諾決心展開逃亡，看看發瘋的究竟是他，還是這該死的鬼地方。",
-          "poster": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/zycRusha7tRe4s3N9ZTAr53Tfn2.jpg",
-          "voteAverage": "6.8",
-          "trailerKey": null,
-          "imdbId": "tt26923383",
-          "countries": [
-            "Spain"
-          ],
-          "cast": [
-            {
-              "name": "Asier Hormaza",
-              "char": "Arnold (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/lPrRAuFRZpiHlXuYhxYF26BiDAE.jpg"
-            },
-            {
-              "name": "Aintzane Gamiz",
-              "char": "María (voice)",
-              "photo": null
-            },
-            {
-              "name": "Kandido Uranga",
-              "char": "Búho Gigante / Ermitaño (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/wbI5XwwzaqxcxctuqNMHG3Qecmr.jpg"
-            },
-            {
-              "name": "Mikel Garmendia",
-              "char": "Capataz/Gato Carcelero 1/Setita 1/Voz Off (voice)",
-              "photo": null
-            },
-            {
-              "name": "José Felipe Auzmendi",
-              "char": "Carlos/Demonio/Médico/Policía 4 (voice)",
-              "photo": null
-            },
-            {
-              "name": "Ander Vildosola",
-              "char": "Fantasma Ramiro/Paloma Mensajera/Ramiro (voice)",
-              "photo": null
-            },
-            {
-              "name": "Nagore Irizar",
-              "char": "Gatita/Hurona/Jenny/Sara/Setita 2 (voice)",
-              "photo": null
-            },
-            {
-              "name": "Arkaitz Gartziandia",
-              "char": "Gato Carcelero 2/Policía 2/Señor Hurón (voice)",
-              "photo": null
-            },
-            {
-              "name": "Marga Altolaguirre",
-              "char": "Gertrudis/Madre de María/Paloma/Pippo/Señora Cerdo/Señora Gato/Señora Osezno/Sirena (voice)",
-              "photo": null
-            },
-            {
-              "name": "Iñaki Beraetxe",
-              "char": "Gregorio (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/6gpmLxIUOm3IGqdc7Me3abza5j0.jpg"
-            },
-            {
-              "name": "Aintzane Crujeiras",
-              "char": "Hada Depresión/Setita 3 (voice)",
-              "photo": null
-            },
-            {
-              "name": "Ramón Zalakain",
-              "char": "Jefe Seta (voice)",
-              "photo": null
-            },
-            {
-              "name": "Ana Lemos",
-              "char": "Micaela (voice) (as Ana Lemos Correa)",
-              "photo": null
-            },
-            {
-              "name": "Joseba Sacristán",
-              "char": "Narrador/Policía 3/Preso Cerdo/Señor Cerdo/Señor Osezno (voice) (as Joseba Sakistrán)",
-              "photo": null
-            },
-            {
-              "name": "Alberto Vázquez",
-              "char": "Pato Roni (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/juyy2VQPF7dPIbLlg29xLyzTFRg.jpg"
-            },
-            {
-              "name": "Xabier Yabar",
-              "char": "Policía 1 (voice)",
-              "photo": null
-            }
-          ],
-          "crew": [
-            {
-              "name": "Alberto Vázquez",
-              "job": "Writer"
-            },
-            {
-              "name": "Alberto Vázquez",
-              "job": "Director"
-            },
-            {
-              "name": "F. Xavier Manuel",
-              "job": "Writer"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "es",
-          "origTitle": "Decorado",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1061771?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
         "id": 11948,
         "titleZh": "俘虜",
         "titleEn": "戦場のメリークリスマス",
@@ -4460,6 +4460,85 @@
           ]
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/11948?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1603976,
+        "titleZh": "看見幻貓又何妨",
+        "titleEn": "猫が見えたら",
+        "releaseDate": "2026-12-18",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-18",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/3EOp0JvMEkkLs1sgQM8GeD3dFEx.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/zPUlRan6jFUcHhO77ySHlBY2LeH.jpg",
+        "voteAverage": "",
+        "genre": [
+          "動畫"
+        ],
+        "duration": 35,
+        "synopsis": "當世界不再相信你所看見的一切，陪伴是否也會成為一種病症？少年直樹始終與已逝的愛貓相伴，然而在母親眼中，那只是揮之不去的幻覺。住院治療後，藥物讓幻覺逐漸消失，他也得以出院，卻失去了生命中最後的情感依靠。作品以平靜而細膩的敘事，描繪孤獨、創傷與陪伴之間難以言說的依存關係，在精神治療與情感依附之間，重新思索「治癒」的意義——當痛苦被消除的同時，也帶走了支撐生命的情感寄託，這樣的痊癒，究竟是否真的是一種救贖？",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [],
+        "crew": [
+          {
+            "name": "Atsushi Wada",
+            "job": "Director"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "ja",
+        "origTitle": "猫が見えたら",
+        "platforms": [],
+        "popularity": 0.2789,
+        "imdbId": null,
+        "countries": [
+          "Japan"
+        ],
+        "detail": {
+          "duration": 35,
+          "genres": [
+            "動畫"
+          ],
+          "synopsis": "當世界不再相信你所看見的一切，陪伴是否也會成為一種病症？少年直樹始終與已逝的愛貓相伴，然而在母親眼中，那只是揮之不去的幻覺。住院治療後，藥物讓幻覺逐漸消失，他也得以出院，卻失去了生命中最後的情感依靠。作品以平靜而細膩的敘事，描繪孤獨、創傷與陪伴之間難以言說的依存關係，在精神治療與情感依附之間，重新思索「治癒」的意義——當痛苦被消除的同時，也帶走了支撐生命的情感寄託，這樣的痊癒，究竟是否真的是一種救贖？",
+          "poster": "https://image.tmdb.org/t/p/w500/3EOp0JvMEkkLs1sgQM8GeD3dFEx.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/zPUlRan6jFUcHhO77ySHlBY2LeH.jpg",
+          "voteAverage": "",
+          "trailerKey": null,
+          "imdbId": null,
+          "countries": [
+            "Japan"
+          ],
+          "cast": [],
+          "crew": [
+            {
+              "name": "Atsushi Wada",
+              "job": "Director"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "ja",
+          "origTitle": "猫が見えたら",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1603976?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
@@ -5482,85 +5561,6 @@
           "platforms": []
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/1591402?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1603976,
-        "titleZh": "看見幻貓又何妨",
-        "titleEn": "猫が見えたら",
-        "releaseDate": "2026-12-18",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-18",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/3EOp0JvMEkkLs1sgQM8GeD3dFEx.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/zPUlRan6jFUcHhO77ySHlBY2LeH.jpg",
-        "voteAverage": "",
-        "genre": [
-          "動畫"
-        ],
-        "duration": 35,
-        "synopsis": "當世界不再相信你所看見的一切，陪伴是否也會成為一種病症？少年直樹始終與已逝的愛貓相伴，然而在母親眼中，那只是揮之不去的幻覺。住院治療後，藥物讓幻覺逐漸消失，他也得以出院，卻失去了生命中最後的情感依靠。作品以平靜而細膩的敘事，描繪孤獨、創傷與陪伴之間難以言說的依存關係，在精神治療與情感依附之間，重新思索「治癒」的意義——當痛苦被消除的同時，也帶走了支撐生命的情感寄託，這樣的痊癒，究竟是否真的是一種救贖？",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": null,
-        "cast": [],
-        "crew": [
-          {
-            "name": "Atsushi Wada",
-            "job": "Director"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "猫が見えたら",
-        "platforms": [],
-        "popularity": 0.2789,
-        "imdbId": null,
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 35,
-          "genres": [
-            "動畫"
-          ],
-          "synopsis": "當世界不再相信你所看見的一切，陪伴是否也會成為一種病症？少年直樹始終與已逝的愛貓相伴，然而在母親眼中，那只是揮之不去的幻覺。住院治療後，藥物讓幻覺逐漸消失，他也得以出院，卻失去了生命中最後的情感依靠。作品以平靜而細膩的敘事，描繪孤獨、創傷與陪伴之間難以言說的依存關係，在精神治療與情感依附之間，重新思索「治癒」的意義——當痛苦被消除的同時，也帶走了支撐生命的情感寄託，這樣的痊癒，究竟是否真的是一種救贖？",
-          "poster": "https://image.tmdb.org/t/p/w500/3EOp0JvMEkkLs1sgQM8GeD3dFEx.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/zPUlRan6jFUcHhO77ySHlBY2LeH.jpg",
-          "voteAverage": "",
-          "trailerKey": null,
-          "imdbId": null,
-          "countries": [
-            "Japan"
-          ],
-          "cast": [],
-          "crew": [
-            {
-              "name": "Atsushi Wada",
-              "job": "Director"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "猫が見えたら",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1603976?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
@@ -25002,6 +25002,271 @@
           "platforms": []
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/1204680?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1418308,
+        "titleZh": "鬼桌遊",
+        "titleEn": "กล่องผีสุ่มวิญญาณ",
+        "releaseDate": "2027-01-22",
+        "releaseYear": "2026",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-01-22",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/xVjDFOKoZuPOv1m4Z7NJpQ1gbfF.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/nGbiKpQ4O9TQV9hpathwAEh18V4.jpg",
+        "voteAverage": "6.6",
+        "genre": [
+          "恐怖",
+          "驚悚"
+        ],
+        "duration": 125,
+        "synopsis": "",
+        "imdb": "6.6",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 44,
+            "lastChanged": "2026-12-31T01:24:54.964364+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "ปาณิสรา ริกุลสุรกาน",
+            "char": "Bell",
+            "photo": "https://image.tmdb.org/t/p/w500/nCHebfzLMs229F5wOxl2WU4OIys.jpg"
+          },
+          {
+            "name": "วิน สกุลแสงประภา",
+            "char": "Ben",
+            "photo": "https://image.tmdb.org/t/p/w500/zqHDX9EoQFNeo9Ol9yjKWPwfDsg.jpg"
+          },
+          {
+            "name": "นีนนารา บุญนิธิไพสิฐ",
+            "char": "Priktai",
+            "photo": "https://image.tmdb.org/t/p/w500/hsS7lnO9Upj0HPdGKXl5wO1IVRd.jpg"
+          },
+          {
+            "name": "Pawat Ketsrisakda",
+            "char": "Ton",
+            "photo": "https://image.tmdb.org/t/p/w500/JJqUXSRCeqaf2RIJI5vqxiIcBr.jpg"
+          },
+          {
+            "name": "Nattawat Sumploy",
+            "char": "Jod",
+            "photo": "https://image.tmdb.org/t/p/w500/agxM7KGg4DWvBPb5Ap5old8jcVH.jpg"
+          },
+          {
+            "name": "Panjai Sirisuwan",
+            "char": "Tanee Ghost",
+            "photo": null
+          },
+          {
+            "name": "Chayanon Thirakod",
+            "char": "Gong Goi Ghost",
+            "photo": null
+          },
+          {
+            "name": "Manita Chobchuen",
+            "char": "Takien Ghost",
+            "photo": "https://image.tmdb.org/t/p/w500/qm4r0udVT5dZzaHbu0fiqB7M3Vs.jpg"
+          },
+          {
+            "name": "Wisuthan Pongpanid",
+            "char": "Headless Ghost",
+            "photo": null
+          },
+          {
+            "name": "องอาจ เจียมเจริญพรกุล",
+            "char": "Sergeant Pao",
+            "photo": "https://image.tmdb.org/t/p/w500/i3e4IuDngcByoViRZ8HMwNMNdRw.jpg"
+          },
+          {
+            "name": "นที งามแนวพรม",
+            "char": "Sergeant Suar",
+            "photo": "https://image.tmdb.org/t/p/w500/fjLxvt87L1TK3FfWZlWjKcvPISe.jpg"
+          },
+          {
+            "name": "Somnuek Sriruenruang",
+            "char": "Duty Officer",
+            "photo": null
+          },
+          {
+            "name": "Thassathorn Ritthidech",
+            "char": "Novice",
+            "photo": null
+          },
+          {
+            "name": "Juree Jareonsup",
+            "char": "Au",
+            "photo": null
+          },
+          {
+            "name": "สนธิ รวงผึ้งทอง",
+            "char": "Priktai's Dad",
+            "photo": null
+          },
+          {
+            "name": "Nutpaphat Klungsuwan",
+            "char": "Priktai's Mom",
+            "photo": "https://image.tmdb.org/t/p/w500/oXoR73xW4iZAg61RiSqAQVA5k1N.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "ชนาธิป วงศ์พลตรี",
+            "job": "Director"
+          },
+          {
+            "name": "ภูวนิตย์ ผลดี",
+            "job": "Screenplay"
+          },
+          {
+            "name": "Pitinunt Panikabut",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "th",
+        "origTitle": "กล่องผีสุ่มวิญญาณ",
+        "platforms": [],
+        "popularity": 2.1346,
+        "imdbId": "tt40791399",
+        "countries": [
+          "Thailand"
+        ],
+        "detail": {
+          "duration": 125,
+          "genres": [
+            "恐怖",
+            "驚悚"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/xVjDFOKoZuPOv1m4Z7NJpQ1gbfF.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/nGbiKpQ4O9TQV9hpathwAEh18V4.jpg",
+          "voteAverage": "6.6",
+          "trailerKey": null,
+          "imdbId": "tt40791399",
+          "countries": [
+            "Thailand"
+          ],
+          "cast": [
+            {
+              "name": "ปาณิสรา ริกุลสุรกาน",
+              "char": "Bell",
+              "photo": "https://image.tmdb.org/t/p/w500/nCHebfzLMs229F5wOxl2WU4OIys.jpg"
+            },
+            {
+              "name": "วิน สกุลแสงประภา",
+              "char": "Ben",
+              "photo": "https://image.tmdb.org/t/p/w500/zqHDX9EoQFNeo9Ol9yjKWPwfDsg.jpg"
+            },
+            {
+              "name": "นีนนารา บุญนิธิไพสิฐ",
+              "char": "Priktai",
+              "photo": "https://image.tmdb.org/t/p/w500/hsS7lnO9Upj0HPdGKXl5wO1IVRd.jpg"
+            },
+            {
+              "name": "Pawat Ketsrisakda",
+              "char": "Ton",
+              "photo": "https://image.tmdb.org/t/p/w500/JJqUXSRCeqaf2RIJI5vqxiIcBr.jpg"
+            },
+            {
+              "name": "Nattawat Sumploy",
+              "char": "Jod",
+              "photo": "https://image.tmdb.org/t/p/w500/agxM7KGg4DWvBPb5Ap5old8jcVH.jpg"
+            },
+            {
+              "name": "Panjai Sirisuwan",
+              "char": "Tanee Ghost",
+              "photo": null
+            },
+            {
+              "name": "Chayanon Thirakod",
+              "char": "Gong Goi Ghost",
+              "photo": null
+            },
+            {
+              "name": "Manita Chobchuen",
+              "char": "Takien Ghost",
+              "photo": "https://image.tmdb.org/t/p/w500/qm4r0udVT5dZzaHbu0fiqB7M3Vs.jpg"
+            },
+            {
+              "name": "Wisuthan Pongpanid",
+              "char": "Headless Ghost",
+              "photo": null
+            },
+            {
+              "name": "องอาจ เจียมเจริญพรกุล",
+              "char": "Sergeant Pao",
+              "photo": "https://image.tmdb.org/t/p/w500/i3e4IuDngcByoViRZ8HMwNMNdRw.jpg"
+            },
+            {
+              "name": "นที งามแนวพรม",
+              "char": "Sergeant Suar",
+              "photo": "https://image.tmdb.org/t/p/w500/fjLxvt87L1TK3FfWZlWjKcvPISe.jpg"
+            },
+            {
+              "name": "Somnuek Sriruenruang",
+              "char": "Duty Officer",
+              "photo": null
+            },
+            {
+              "name": "Thassathorn Ritthidech",
+              "char": "Novice",
+              "photo": null
+            },
+            {
+              "name": "Juree Jareonsup",
+              "char": "Au",
+              "photo": null
+            },
+            {
+              "name": "สนธิ รวงผึ้งทอง",
+              "char": "Priktai's Dad",
+              "photo": null
+            },
+            {
+              "name": "Nutpaphat Klungsuwan",
+              "char": "Priktai's Mom",
+              "photo": "https://image.tmdb.org/t/p/w500/oXoR73xW4iZAg61RiSqAQVA5k1N.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "ชนาธิป วงศ์พลตรี",
+              "job": "Director"
+            },
+            {
+              "name": "ภูวนิตย์ ผลดี",
+              "job": "Screenplay"
+            },
+            {
+              "name": "Pitinunt Panikabut",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "th",
+          "origTitle": "กล่องผีสุ่มวิญญาณ",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1418308?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
