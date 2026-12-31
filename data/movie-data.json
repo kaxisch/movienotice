@@ -1,12 +1,277 @@
 {
-  "generated_at": "2026-12-31T15:13:13.745710+08:00",
+  "generated_at": "2027-01-01T01:31:00.587269+08:00",
   "source": "api.themoviedb.org",
   "summary": {
-    "now_count": 77,
-    "soon_count": 69
+    "now_count": 78,
+    "soon_count": 68
   },
   "movies": {
     "now": [
+      {
+        "id": 26280,
+        "titleZh": "聽媽媽的話",
+        "titleEn": "J'ai tué ma mère",
+        "releaseDate": "2027-01-01",
+        "releaseYear": "2009",
+        "isRerelease": true,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-01-01",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/5Qz5YnQPrEkdwNxAiKG1GiPtiqc.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/72G2cjD0sVmpkQqFkSmADUz0g5s.jpg",
+        "voteAverage": "7.4",
+        "genre": [
+          "劇情"
+        ],
+        "duration": 100,
+        "synopsis": "",
+        "imdb": "7.4",
+        "rt": "87%",
+        "mc": "77",
+        "ratingMeta": {
+          "imdb": {
+            "source": "omdb",
+            "votes": 32868,
+            "lastChanged": "2026-12-27T01:51:43.901027+08:00"
+          },
+          "rt": {
+            "source": "mdblist",
+            "votes": 23,
+            "lastChanged": "2026-12-27T01:51:43.901027+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 9,
+            "lastChanged": "2026-12-27T01:51:43.901027+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "Anne Dorval",
+            "char": "Chantale Lemming",
+            "photo": "https://image.tmdb.org/t/p/w500/qepLsxlg2p5qai1y2bwI2zUM5iz.jpg"
+          },
+          {
+            "name": "Xavier Dolan",
+            "char": "Hubert Minel",
+            "photo": "https://image.tmdb.org/t/p/w500/dfZnAEiwGjUkymUHf4zl6vR4uSp.jpg"
+          },
+          {
+            "name": "弗朗索瓦·阿諾德",
+            "char": "Antonin Rimbaud",
+            "photo": "https://image.tmdb.org/t/p/w500/2aPDGUGRcrBYmrQLc8AklEqp7xI.jpg"
+          },
+          {
+            "name": "Suzanne Clément",
+            "char": "Julie Cloutier",
+            "photo": "https://image.tmdb.org/t/p/w500/e0mxmpWuRxT2PfIi8BAPvLU2P2t.jpg"
+          },
+          {
+            "name": "Patricia Tulasne",
+            "char": "Hélène Rimbaud",
+            "photo": "https://image.tmdb.org/t/p/w500/2j11ix8yvoINGGfho4U5C96U4C0.jpg"
+          },
+          {
+            "name": "Niels Schneider",
+            "char": "Eric",
+            "photo": "https://image.tmdb.org/t/p/w500/59eN44ZM3dFznpmB4mh28KxDqHz.jpg"
+          },
+          {
+            "name": "Monique Spaziani",
+            "char": "Denise",
+            "photo": "https://image.tmdb.org/t/p/w500/cYJTsDaFH9Ipl9Lhu9uRhsbcSs1.jpg"
+          },
+          {
+            "name": "Pierre Chagnon",
+            "char": "Richard Minel",
+            "photo": "https://image.tmdb.org/t/p/w500/iqdvHnF92IvhLfiT7ZcKpYiK5u8.jpg"
+          },
+          {
+            "name": "Justin Caron",
+            "char": "Young Hubert",
+            "photo": null
+          },
+          {
+            "name": "Benoît Gouin",
+            "char": "Boarding School Principal",
+            "photo": "https://image.tmdb.org/t/p/w500/gk9ATIRu5EeMoK0VYNK7TOS7XDc.jpg"
+          },
+          {
+            "name": "Johanne-Marie Tremblay",
+            "char": "Boarding School Teacher",
+            "photo": "https://image.tmdb.org/t/p/w500/vjaIzsYH7qxImdpEO65hBVr3MpZ.jpg"
+          },
+          {
+            "name": "Hugolin Chevrette",
+            "char": "Student Fighter #1",
+            "photo": "https://image.tmdb.org/t/p/w500/qnLFyt88G5MLxskXlhLTNUvHH8C.jpg"
+          },
+          {
+            "name": "Francis Ducharme",
+            "char": "Student Fighter #2",
+            "photo": "https://image.tmdb.org/t/p/w500/qyhHHcFPz7SSMWC2Qno2WTMo035.jpg"
+          },
+          {
+            "name": "Pascale Audrey",
+            "char": "Art Professor",
+            "photo": "https://image.tmdb.org/t/p/w500/j2OQTOfUZV17EgdA2dSPXbshnje.jpg"
+          },
+          {
+            "name": "Émile Mailhiot",
+            "char": "Classroom Student #1",
+            "photo": "https://image.tmdb.org/t/p/w500/uCy1QKgYyWviHdsheu1ohO7oL0y.jpg"
+          },
+          {
+            "name": "Laurent-Christophe De Ruelle",
+            "char": "Classroom Student #2",
+            "photo": "https://image.tmdb.org/t/p/w500/xbuypD7N5bYRKa1OAQNfK5bnrmC.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Xavier Dolan",
+            "job": "Director"
+          },
+          {
+            "name": "Xavier Dolan",
+            "job": "Screenplay"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "fr",
+        "origTitle": "J'ai tué ma mère",
+        "platforms": [],
+        "popularity": 2.9585,
+        "imdbId": "tt1424797",
+        "countries": [
+          "Canada"
+        ],
+        "detail": {
+          "duration": 100,
+          "genres": [
+            "劇情"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/5Qz5YnQPrEkdwNxAiKG1GiPtiqc.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/72G2cjD0sVmpkQqFkSmADUz0g5s.jpg",
+          "voteAverage": "7.4",
+          "trailerKey": null,
+          "imdbId": "tt1424797",
+          "countries": [
+            "Canada"
+          ],
+          "cast": [
+            {
+              "name": "Anne Dorval",
+              "char": "Chantale Lemming",
+              "photo": "https://image.tmdb.org/t/p/w500/qepLsxlg2p5qai1y2bwI2zUM5iz.jpg"
+            },
+            {
+              "name": "Xavier Dolan",
+              "char": "Hubert Minel",
+              "photo": "https://image.tmdb.org/t/p/w500/dfZnAEiwGjUkymUHf4zl6vR4uSp.jpg"
+            },
+            {
+              "name": "弗朗索瓦·阿諾德",
+              "char": "Antonin Rimbaud",
+              "photo": "https://image.tmdb.org/t/p/w500/2aPDGUGRcrBYmrQLc8AklEqp7xI.jpg"
+            },
+            {
+              "name": "Suzanne Clément",
+              "char": "Julie Cloutier",
+              "photo": "https://image.tmdb.org/t/p/w500/e0mxmpWuRxT2PfIi8BAPvLU2P2t.jpg"
+            },
+            {
+              "name": "Patricia Tulasne",
+              "char": "Hélène Rimbaud",
+              "photo": "https://image.tmdb.org/t/p/w500/2j11ix8yvoINGGfho4U5C96U4C0.jpg"
+            },
+            {
+              "name": "Niels Schneider",
+              "char": "Eric",
+              "photo": "https://image.tmdb.org/t/p/w500/59eN44ZM3dFznpmB4mh28KxDqHz.jpg"
+            },
+            {
+              "name": "Monique Spaziani",
+              "char": "Denise",
+              "photo": "https://image.tmdb.org/t/p/w500/cYJTsDaFH9Ipl9Lhu9uRhsbcSs1.jpg"
+            },
+            {
+              "name": "Pierre Chagnon",
+              "char": "Richard Minel",
+              "photo": "https://image.tmdb.org/t/p/w500/iqdvHnF92IvhLfiT7ZcKpYiK5u8.jpg"
+            },
+            {
+              "name": "Justin Caron",
+              "char": "Young Hubert",
+              "photo": null
+            },
+            {
+              "name": "Benoît Gouin",
+              "char": "Boarding School Principal",
+              "photo": "https://image.tmdb.org/t/p/w500/gk9ATIRu5EeMoK0VYNK7TOS7XDc.jpg"
+            },
+            {
+              "name": "Johanne-Marie Tremblay",
+              "char": "Boarding School Teacher",
+              "photo": "https://image.tmdb.org/t/p/w500/vjaIzsYH7qxImdpEO65hBVr3MpZ.jpg"
+            },
+            {
+              "name": "Hugolin Chevrette",
+              "char": "Student Fighter #1",
+              "photo": "https://image.tmdb.org/t/p/w500/qnLFyt88G5MLxskXlhLTNUvHH8C.jpg"
+            },
+            {
+              "name": "Francis Ducharme",
+              "char": "Student Fighter #2",
+              "photo": "https://image.tmdb.org/t/p/w500/qyhHHcFPz7SSMWC2Qno2WTMo035.jpg"
+            },
+            {
+              "name": "Pascale Audrey",
+              "char": "Art Professor",
+              "photo": "https://image.tmdb.org/t/p/w500/j2OQTOfUZV17EgdA2dSPXbshnje.jpg"
+            },
+            {
+              "name": "Émile Mailhiot",
+              "char": "Classroom Student #1",
+              "photo": "https://image.tmdb.org/t/p/w500/uCy1QKgYyWviHdsheu1ohO7oL0y.jpg"
+            },
+            {
+              "name": "Laurent-Christophe De Ruelle",
+              "char": "Classroom Student #2",
+              "photo": "https://image.tmdb.org/t/p/w500/xbuypD7N5bYRKa1OAQNfK5bnrmC.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Xavier Dolan",
+              "job": "Director"
+            },
+            {
+              "name": "Xavier Dolan",
+              "job": "Screenplay"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "fr",
+          "origTitle": "J'ai tué ma mère",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/26280?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
       {
         "id": 1300926,
         "titleZh": "憤怒鳥玩電影3：全家總動員",
@@ -26,8 +291,8 @@
         "backdrop": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
         "voteAverage": "6.9",
         "genre": [
-          "冒險",
           "動畫",
+          "冒險",
           "喜劇",
           "家庭",
           "科幻"
@@ -161,8 +426,8 @@
         "detail": {
           "duration": 96,
           "genres": [
-            "冒險",
             "動畫",
+            "冒險",
             "喜劇",
             "家庭",
             "科幻"
@@ -311,9 +576,15 @@
         "duration": 109,
         "synopsis": "派崔克與妻子艾比蓋兒在經歷一場創傷後，來到新墨西哥州一處與世隔絕的新時代靈修營療傷。艾比蓋兒逐漸被神祕的靈修領袖艾拉羅絲吸引，派崔克卻越來越多疑、恐懼。他究竟是眼看著妻子被邪教奪走，還是自己快要失去理智？派崔克必須在一切太遲之前，分辨什麼才是真實的……",
         "imdb": "",
-        "rt": "",
+        "rt": "9%",
         "mc": "",
-        "ratingMeta": {},
+        "ratingMeta": {
+          "rt": {
+            "source": "mdblist",
+            "votes": 11,
+            "lastChanged": "2027-01-01T01:31:00.587269+08:00"
+          }
+        },
         "trailerKey": "Ei5XiQ5SO2g",
         "cast": [
           {
@@ -1028,7 +1299,7 @@
         "twReleaseDateVerified": true,
         "poster": "https://image.tmdb.org/t/p/w500/jZ1ZSkPDYhdgBZzQzqcFQ7lVjq9.jpg",
         "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/1Dpk5rfOwzegr9UvpHYpBEMdXSm.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
         "voteAverage": "7.7",
         "genre": [
           "劇情",
@@ -1168,7 +1439,7 @@
           ],
           "synopsis": "落魄的夜店咖彼得成天流連夜店、渾渾噩噩度日，直到一名素未謀面、年僅10歲的兒子艾羅，因母親驟逝而意外闖入他的人生，讓彼得被迫扛起成為父親的責任。隨著艾羅逐漸融入彼得混亂卻有趣的派對生活，兩人也磨合出麻吉般的父子情誼；然而，成人世界的殘酷現實接踵而至，彼得過去荒唐的生活方式，隨時可能讓這個得來不易的「家」瞬間瓦解，他能否告別耍酷的跑趴人生一夜長大？",
           "poster": "https://image.tmdb.org/t/p/w500/jZ1ZSkPDYhdgBZzQzqcFQ7lVjq9.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/1Dpk5rfOwzegr9UvpHYpBEMdXSm.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
           "voteAverage": "7.7",
           "trailerKey": "RBWqEYXP4zQ",
           "imdbId": "tt38058097",
@@ -2860,11 +3131,11 @@
         "crew": [
           {
             "name": "今敏",
-            "job": "Screenplay"
+            "job": "Director"
           },
           {
             "name": "今敏",
-            "job": "Director"
+            "job": "Screenplay"
           },
           {
             "name": "信本敬子",
@@ -3000,11 +3271,11 @@
           "crew": [
             {
               "name": "今敏",
-              "job": "Screenplay"
+              "job": "Director"
             },
             {
               "name": "今敏",
-              "job": "Director"
+              "job": "Screenplay"
             },
             {
               "name": "信本敬子",
@@ -3134,7 +3405,7 @@
         "origLang": "en",
         "origTitle": "The Violinist",
         "platforms": [],
-        "popularity": 2.2577,
+        "popularity": 2.0826,
         "imdbId": "tt30388264",
         "countries": [
           "Singapore",
@@ -3622,7 +3893,7 @@
         "origLang": "ca",
         "origTitle": "Balandrau, vent salvatge",
         "platforms": [],
-        "popularity": 2.011,
+        "popularity": 1.8461,
         "imdbId": "tt35933404",
         "countries": [
           "Spain"
@@ -4296,15 +4567,15 @@
         "crew": [
           {
             "name": "大島渚",
+            "job": "Director"
+          },
+          {
+            "name": "大島渚",
             "job": "Screenplay"
           },
           {
             "name": "Paul Mayersberg",
             "job": "Screenplay"
-          },
-          {
-            "name": "大島渚",
-            "job": "Director"
           }
         ],
         "budget": 0,
@@ -4432,15 +4703,15 @@
           "crew": [
             {
               "name": "大島渚",
+              "job": "Director"
+            },
+            {
+              "name": "大島渚",
               "job": "Screenplay"
             },
             {
               "name": "Paul Mayersberg",
               "job": "Screenplay"
-            },
-            {
-              "name": "大島渚",
-              "job": "Director"
             }
           ],
           "budget": 0,
@@ -4667,11 +4938,11 @@
         "crew": [
           {
             "name": "Ang Geck Geck",
-            "job": "Writer"
+            "job": "Director"
           },
           {
             "name": "Ang Geck Geck",
-            "job": "Director"
+            "job": "Writer"
           }
         ],
         "budget": 0,
@@ -4786,11 +5057,11 @@
           "crew": [
             {
               "name": "Ang Geck Geck",
-              "job": "Writer"
+              "job": "Director"
             },
             {
               "name": "Ang Geck Geck",
-              "job": "Director"
+              "job": "Writer"
             }
           ],
           "budget": 0,
@@ -5878,7 +6149,7 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 361,
+            "votes": 367,
             "lastChanged": "2026-12-25T19:02:18.536991+08:00"
           },
           "mc": {
@@ -7445,7 +7716,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/a6G0wThWrOPpHCIXSVbiR6l3xXs.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/mlDtwjHDJ3e2IuQ4VbRK6iNR2m8.jpg",
-        "voteAverage": "5.7",
+        "voteAverage": "6.0",
         "genre": [
           "劇情"
         ],
@@ -7518,7 +7789,7 @@
           "synopsis": "父母自幼離異後，尚熙大多與祖父母同住。相隔十年，她與弟弟一同前往濟州島，探望定居於此的母親。母親在島上經營的餐廳大獲成功、荷包滿滿。曾是紀錄片導演的繼父，正專注記錄島上的傳統「草墳」習俗。就連繼父剛開始提筆作畫的女兒，也一同生活在同一個屋簷下。至於尚熙自己，白天在進口零食公司上班，私下則默默拍著屬於自己的獨立實驗短片。 在這短短兩天的相處中，塵封的家庭祕密接連浮現，席間充斥著多餘的說教與廉價的吹捧。就在即將離開的那個早晨，家人們趁著尚熙外出，悄悄點開了她從未向家人展示過的短片。",
           "poster": "https://image.tmdb.org/t/p/w500/a6G0wThWrOPpHCIXSVbiR6l3xXs.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/mlDtwjHDJ3e2IuQ4VbRK6iNR2m8.jpg",
-          "voteAverage": "5.7",
+          "voteAverage": "6.0",
           "trailerKey": null,
           "imdbId": "tt43663820",
           "countries": [
@@ -7893,7 +8164,7 @@
             "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
           }
         ],
-        "popularity": 4.4363,
+        "popularity": 4.5442,
         "imdbId": "tt0283283",
         "countries": [
           "Taiwan",
@@ -8148,7 +8419,7 @@
             "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
           }
         ],
-        "popularity": 3.7946,
+        "popularity": 4.4809,
         "imdbId": "tt0156587",
         "countries": [
           "Taiwan"
@@ -8683,11 +8954,11 @@
         ],
         "crew": [
           {
-            "name": "Alessandro Carloni",
+            "name": "Erica Rivinoja",
             "job": "Screenplay"
           },
           {
-            "name": "Erica Rivinoja",
+            "name": "Alessandro Carloni",
             "job": "Screenplay"
           },
           {
@@ -8701,7 +8972,7 @@
         "origLang": "en",
         "origTitle": "The Cat in the Hat",
         "platforms": [],
-        "popularity": 53.9465,
+        "popularity": 49.1838,
         "imdbId": "tt2321555",
         "countries": [
           "United Kingdom",
@@ -8810,11 +9081,11 @@
           ],
           "crew": [
             {
-              "name": "Alessandro Carloni",
+              "name": "Erica Rivinoja",
               "job": "Screenplay"
             },
             {
-              "name": "Erica Rivinoja",
+              "name": "Alessandro Carloni",
               "job": "Screenplay"
             },
             {
@@ -8907,11 +9178,11 @@
             "job": "Writer"
           },
           {
-            "name": "Matt Mitchell",
-            "job": "Writer"
+            "name": "Martin Owen",
+            "job": "Director"
           },
           {
-            "name": "Martin Owen",
+            "name": "伊卓瑞斯·艾巴",
             "job": "Director"
           }
         ],
@@ -8976,11 +9247,11 @@
               "job": "Writer"
             },
             {
-              "name": "Matt Mitchell",
-              "job": "Writer"
+              "name": "Martin Owen",
+              "job": "Director"
             },
             {
-              "name": "Martin Owen",
+              "name": "伊卓瑞斯·艾巴",
               "job": "Director"
             }
           ],
@@ -10224,7 +10495,7 @@
         "origLang": "zh",
         "origTitle": "高寮大劫",
         "platforms": [],
-        "popularity": 2.091,
+        "popularity": 2.0241,
         "imdbId": "tt51594964",
         "countries": [
           "Taiwan"
@@ -10365,7 +10636,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/m4uJihTd89rmTz1V3qhu0CGXRgJ.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
-        "voteAverage": "8.3",
+        "voteAverage": "8.2",
         "genre": [
           "紀錄"
         ],
@@ -10452,11 +10723,6 @@
             "name": "Ramesh Balwani",
             "char": "Self (archive footage) (uncredited)",
             "photo": "https://image.tmdb.org/t/p/w500/vdY9Cd0XYszVNPjCQC4iD3KblBG.jpg"
-          },
-          {
-            "name": "Erica Eynon",
-            "char": "Elizabeth Holmes Stage Actress",
-            "photo": "https://image.tmdb.org/t/p/w500/4tLb2BrQ8AOqgUGBEtiBvuk6Buw.jpg"
           }
         ],
         "crew": [
@@ -10488,7 +10754,7 @@
           "synopsis": "曾以「一滴血就能檢測上百種疾病」震撼矽谷的賽拉諾斯（Theranos）創辦人伊莉莎白霍姆斯，從備受追捧的新創女王跌落神壇，最終因詐欺罪名成立。入獄前夕，她邀請拍攝團隊走進家中，在鏡頭前吐露真心。導演原想挖掘騙局背後的秘辛，沒想到隨著朝夕相處，她與丈夫堅定的說詞，竟讓原本抱持懷疑的導演也逐漸動搖。",
           "poster": "https://image.tmdb.org/t/p/w500/m4uJihTd89rmTz1V3qhu0CGXRgJ.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/9rPqDhrZu82mI3ckisMWIKKJod8.jpg",
-          "voteAverage": "8.3",
+          "voteAverage": "8.2",
           "trailerKey": "L9nOEmmLcrI",
           "imdbId": "tt45368240",
           "countries": [
@@ -10554,11 +10820,6 @@
               "name": "Ramesh Balwani",
               "char": "Self (archive footage) (uncredited)",
               "photo": "https://image.tmdb.org/t/p/w500/vdY9Cd0XYszVNPjCQC4iD3KblBG.jpg"
-            },
-            {
-              "name": "Erica Eynon",
-              "char": "Elizabeth Holmes Stage Actress",
-              "photo": "https://image.tmdb.org/t/p/w500/4tLb2BrQ8AOqgUGBEtiBvuk6Buw.jpg"
             }
           ],
           "crew": [
@@ -10713,11 +10974,11 @@
         "crew": [
           {
             "name": "満仲勧",
-            "job": "Director"
+            "job": "Screenplay"
           },
           {
             "name": "満仲勧",
-            "job": "Screenplay"
+            "job": "Director"
           }
         ],
         "budget": 5000000,
@@ -10844,11 +11105,11 @@
           "crew": [
             {
               "name": "満仲勧",
-              "job": "Director"
+              "job": "Screenplay"
             },
             {
               "name": "満仲勧",
-              "job": "Screenplay"
+              "job": "Director"
             }
           ],
           "budget": 5000000,
@@ -13961,7 +14222,7 @@
             "job": "Screenplay"
           }
         ],
-        "budget": 17000000,
+        "budget": 10500000,
         "revenue": 53950116,
         "status": "Released",
         "origLang": "es",
@@ -14085,7 +14346,7 @@
               "job": "Screenplay"
             }
           ],
-          "budget": 17000000,
+          "budget": 10500000,
           "revenue": 53950116,
           "status": "Released",
           "origLang": "es",
@@ -15750,7 +16011,7 @@
         "origLang": "ja",
         "origTitle": "名探偵コナン 30号殺人事件",
         "platforms": [],
-        "popularity": 4.3953,
+        "popularity": 4.5597,
         "imdbId": "tt46656123",
         "countries": [
           "Japan"
@@ -16306,7 +16567,7 @@
         "origLang": "ja",
         "origTitle": "影を売る女",
         "platforms": [],
-        "popularity": 0.8285,
+        "popularity": 0.8286,
         "imdbId": "tt44090388",
         "countries": [],
         "detail": {
@@ -17279,271 +17540,6 @@
       }
     ],
     "soon": [
-      {
-        "id": 26280,
-        "titleZh": "聽媽媽的話",
-        "titleEn": "J'ai tué ma mère",
-        "releaseDate": "2027-01-01",
-        "releaseYear": "2009",
-        "isRerelease": true,
-        "twTheatricalReleases": [
-          {
-            "date": "2027-01-01",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/5Qz5YnQPrEkdwNxAiKG1GiPtiqc.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/72G2cjD0sVmpkQqFkSmADUz0g5s.jpg",
-        "voteAverage": "7.4",
-        "genre": [
-          "劇情"
-        ],
-        "duration": 100,
-        "synopsis": "",
-        "imdb": "7.4",
-        "rt": "87%",
-        "mc": "77",
-        "ratingMeta": {
-          "imdb": {
-            "source": "omdb",
-            "votes": 32868,
-            "lastChanged": "2026-12-27T01:51:43.901027+08:00"
-          },
-          "rt": {
-            "source": "mdblist",
-            "votes": 23,
-            "lastChanged": "2026-12-27T01:51:43.901027+08:00"
-          },
-          "mc": {
-            "source": "mdblist",
-            "votes": 9,
-            "lastChanged": "2026-12-27T01:51:43.901027+08:00"
-          }
-        },
-        "trailerKey": null,
-        "cast": [
-          {
-            "name": "Anne Dorval",
-            "char": "Chantale Lemming",
-            "photo": "https://image.tmdb.org/t/p/w500/qepLsxlg2p5qai1y2bwI2zUM5iz.jpg"
-          },
-          {
-            "name": "Xavier Dolan",
-            "char": "Hubert Minel",
-            "photo": "https://image.tmdb.org/t/p/w500/dfZnAEiwGjUkymUHf4zl6vR4uSp.jpg"
-          },
-          {
-            "name": "弗朗索瓦·阿諾德",
-            "char": "Antonin Rimbaud",
-            "photo": "https://image.tmdb.org/t/p/w500/2aPDGUGRcrBYmrQLc8AklEqp7xI.jpg"
-          },
-          {
-            "name": "Suzanne Clément",
-            "char": "Julie Cloutier",
-            "photo": "https://image.tmdb.org/t/p/w500/e0mxmpWuRxT2PfIi8BAPvLU2P2t.jpg"
-          },
-          {
-            "name": "Patricia Tulasne",
-            "char": "Hélène Rimbaud",
-            "photo": "https://image.tmdb.org/t/p/w500/2j11ix8yvoINGGfho4U5C96U4C0.jpg"
-          },
-          {
-            "name": "Niels Schneider",
-            "char": "Eric",
-            "photo": "https://image.tmdb.org/t/p/w500/59eN44ZM3dFznpmB4mh28KxDqHz.jpg"
-          },
-          {
-            "name": "Monique Spaziani",
-            "char": "Denise",
-            "photo": "https://image.tmdb.org/t/p/w500/cYJTsDaFH9Ipl9Lhu9uRhsbcSs1.jpg"
-          },
-          {
-            "name": "Pierre Chagnon",
-            "char": "Richard Minel",
-            "photo": "https://image.tmdb.org/t/p/w500/iqdvHnF92IvhLfiT7ZcKpYiK5u8.jpg"
-          },
-          {
-            "name": "Justin Caron",
-            "char": "Young Hubert",
-            "photo": null
-          },
-          {
-            "name": "Benoît Gouin",
-            "char": "Boarding School Principal",
-            "photo": "https://image.tmdb.org/t/p/w500/gk9ATIRu5EeMoK0VYNK7TOS7XDc.jpg"
-          },
-          {
-            "name": "Johanne-Marie Tremblay",
-            "char": "Boarding School Teacher",
-            "photo": "https://image.tmdb.org/t/p/w500/vjaIzsYH7qxImdpEO65hBVr3MpZ.jpg"
-          },
-          {
-            "name": "Hugolin Chevrette",
-            "char": "Student Fighter #1",
-            "photo": "https://image.tmdb.org/t/p/w500/qnLFyt88G5MLxskXlhLTNUvHH8C.jpg"
-          },
-          {
-            "name": "Francis Ducharme",
-            "char": "Student Fighter #2",
-            "photo": "https://image.tmdb.org/t/p/w500/qyhHHcFPz7SSMWC2Qno2WTMo035.jpg"
-          },
-          {
-            "name": "Pascale Audrey",
-            "char": "Art Professor",
-            "photo": "https://image.tmdb.org/t/p/w500/j2OQTOfUZV17EgdA2dSPXbshnje.jpg"
-          },
-          {
-            "name": "Émile Mailhiot",
-            "char": "Classroom Student #1",
-            "photo": "https://image.tmdb.org/t/p/w500/uCy1QKgYyWviHdsheu1ohO7oL0y.jpg"
-          },
-          {
-            "name": "Laurent-Christophe De Ruelle",
-            "char": "Classroom Student #2",
-            "photo": "https://image.tmdb.org/t/p/w500/xbuypD7N5bYRKa1OAQNfK5bnrmC.jpg"
-          }
-        ],
-        "crew": [
-          {
-            "name": "Xavier Dolan",
-            "job": "Director"
-          },
-          {
-            "name": "Xavier Dolan",
-            "job": "Screenplay"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "fr",
-        "origTitle": "J'ai tué ma mère",
-        "platforms": [],
-        "popularity": 2.9585,
-        "imdbId": "tt1424797",
-        "countries": [
-          "Canada"
-        ],
-        "detail": {
-          "duration": 100,
-          "genres": [
-            "劇情"
-          ],
-          "synopsis": "",
-          "poster": "https://image.tmdb.org/t/p/w500/5Qz5YnQPrEkdwNxAiKG1GiPtiqc.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/72G2cjD0sVmpkQqFkSmADUz0g5s.jpg",
-          "voteAverage": "7.4",
-          "trailerKey": null,
-          "imdbId": "tt1424797",
-          "countries": [
-            "Canada"
-          ],
-          "cast": [
-            {
-              "name": "Anne Dorval",
-              "char": "Chantale Lemming",
-              "photo": "https://image.tmdb.org/t/p/w500/qepLsxlg2p5qai1y2bwI2zUM5iz.jpg"
-            },
-            {
-              "name": "Xavier Dolan",
-              "char": "Hubert Minel",
-              "photo": "https://image.tmdb.org/t/p/w500/dfZnAEiwGjUkymUHf4zl6vR4uSp.jpg"
-            },
-            {
-              "name": "弗朗索瓦·阿諾德",
-              "char": "Antonin Rimbaud",
-              "photo": "https://image.tmdb.org/t/p/w500/2aPDGUGRcrBYmrQLc8AklEqp7xI.jpg"
-            },
-            {
-              "name": "Suzanne Clément",
-              "char": "Julie Cloutier",
-              "photo": "https://image.tmdb.org/t/p/w500/e0mxmpWuRxT2PfIi8BAPvLU2P2t.jpg"
-            },
-            {
-              "name": "Patricia Tulasne",
-              "char": "Hélène Rimbaud",
-              "photo": "https://image.tmdb.org/t/p/w500/2j11ix8yvoINGGfho4U5C96U4C0.jpg"
-            },
-            {
-              "name": "Niels Schneider",
-              "char": "Eric",
-              "photo": "https://image.tmdb.org/t/p/w500/59eN44ZM3dFznpmB4mh28KxDqHz.jpg"
-            },
-            {
-              "name": "Monique Spaziani",
-              "char": "Denise",
-              "photo": "https://image.tmdb.org/t/p/w500/cYJTsDaFH9Ipl9Lhu9uRhsbcSs1.jpg"
-            },
-            {
-              "name": "Pierre Chagnon",
-              "char": "Richard Minel",
-              "photo": "https://image.tmdb.org/t/p/w500/iqdvHnF92IvhLfiT7ZcKpYiK5u8.jpg"
-            },
-            {
-              "name": "Justin Caron",
-              "char": "Young Hubert",
-              "photo": null
-            },
-            {
-              "name": "Benoît Gouin",
-              "char": "Boarding School Principal",
-              "photo": "https://image.tmdb.org/t/p/w500/gk9ATIRu5EeMoK0VYNK7TOS7XDc.jpg"
-            },
-            {
-              "name": "Johanne-Marie Tremblay",
-              "char": "Boarding School Teacher",
-              "photo": "https://image.tmdb.org/t/p/w500/vjaIzsYH7qxImdpEO65hBVr3MpZ.jpg"
-            },
-            {
-              "name": "Hugolin Chevrette",
-              "char": "Student Fighter #1",
-              "photo": "https://image.tmdb.org/t/p/w500/qnLFyt88G5MLxskXlhLTNUvHH8C.jpg"
-            },
-            {
-              "name": "Francis Ducharme",
-              "char": "Student Fighter #2",
-              "photo": "https://image.tmdb.org/t/p/w500/qyhHHcFPz7SSMWC2Qno2WTMo035.jpg"
-            },
-            {
-              "name": "Pascale Audrey",
-              "char": "Art Professor",
-              "photo": "https://image.tmdb.org/t/p/w500/j2OQTOfUZV17EgdA2dSPXbshnje.jpg"
-            },
-            {
-              "name": "Émile Mailhiot",
-              "char": "Classroom Student #1",
-              "photo": "https://image.tmdb.org/t/p/w500/uCy1QKgYyWviHdsheu1ohO7oL0y.jpg"
-            },
-            {
-              "name": "Laurent-Christophe De Ruelle",
-              "char": "Classroom Student #2",
-              "photo": "https://image.tmdb.org/t/p/w500/xbuypD7N5bYRKa1OAQNfK5bnrmC.jpg"
-            }
-          ],
-          "crew": [
-            {
-              "name": "Xavier Dolan",
-              "job": "Director"
-            },
-            {
-              "name": "Xavier Dolan",
-              "job": "Screenplay"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "fr",
-          "origTitle": "J'ai tué ma mère",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/26280?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
       {
         "id": 969681,
         "titleZh": "蜘蛛人：重生日",
@@ -18763,11 +18759,11 @@
         ],
         "crew": [
           {
-            "name": "Chalit Krileadmongkon",
+            "name": "ภาคภูมิ วงษ์จินดา",
             "job": "Director"
           },
           {
-            "name": "ภาคภูมิ วงษ์จินดา",
+            "name": "Chalit Krileadmongkon",
             "job": "Director"
           },
           {
@@ -18886,11 +18882,11 @@
           ],
           "crew": [
             {
-              "name": "Chalit Krileadmongkon",
+              "name": "ภาคภูมิ วงษ์จินดา",
               "job": "Director"
             },
             {
-              "name": "ภาคภูมิ วงษ์จินดา",
+              "name": "Chalit Krileadmongkon",
               "job": "Director"
             },
             {
@@ -18934,13 +18930,13 @@
         "duration": 128,
         "synopsis": "享譽全國的劇場天后黛麗婭，與她的劇作家兼大學教授丈夫阿齊茲，是藝文界備受推崇的夫妻檔，兩人與13歲的青春期女兒伊姬，過著優渥而美滿的中產生活。然而，這份平靜卻在他們的新劇首演之夜徹底變調。由於一場意外風波，這對左翼知識分子夫妻檔瞬間成為官方鎖定打壓的目標。生存的危機迫使夫妻檔對未來的選擇產生劇烈的分歧。這場來自外部的政治風暴，正逐步侵蝕著兩人原本堅不可摧的愛情與婚姻……",
         "imdb": "",
-        "rt": "86%",
+        "rt": "83%",
         "mc": "",
         "ratingMeta": {
           "rt": {
             "source": "mdblist",
-            "votes": 28,
-            "lastChanged": "2026-12-26T18:35:00.464126+08:00"
+            "votes": 29,
+            "lastChanged": "2027-01-01T01:31:00.587269+08:00"
           }
         },
         "trailerKey": null,
@@ -19028,16 +19024,16 @@
         ],
         "crew": [
           {
-            "name": "伊爾凱爾·恰塔克",
-            "job": "Director"
-          },
-          {
-            "name": "伊爾凱爾·恰塔克",
+            "name": "Enis Köstepen",
             "job": "Writer"
           },
           {
             "name": "Ayda Meryem Çatak",
             "job": "Writer"
+          },
+          {
+            "name": "伊爾凱爾·恰塔克",
+            "job": "Director"
           }
         ],
         "budget": 0,
@@ -19153,16 +19149,16 @@
           ],
           "crew": [
             {
-              "name": "伊爾凱爾·恰塔克",
-              "job": "Director"
-            },
-            {
-              "name": "伊爾凱爾·恰塔克",
+              "name": "Enis Köstepen",
               "job": "Writer"
             },
             {
               "name": "Ayda Meryem Çatak",
               "job": "Writer"
+            },
+            {
+              "name": "伊爾凱爾·恰塔克",
+              "job": "Director"
             }
           ],
           "budget": 0,
@@ -19802,7 +19798,7 @@
         "origLang": "ja",
         "origTitle": "すべて真夜中の恋人たち",
         "platforms": [],
-        "popularity": 3.1231,
+        "popularity": 2.8417,
         "imdbId": "tt41592995",
         "countries": [
           "Japan"
@@ -20146,7 +20142,7 @@
         "origLang": "zh",
         "origTitle": "我只剩下勇敢",
         "platforms": [],
-        "popularity": 0.1382,
+        "popularity": 0.1628,
         "imdbId": null,
         "countries": [
           "Taiwan"
@@ -21482,7 +21478,7 @@
         "ratingMeta": {
           "rt": {
             "source": "mdblist",
-            "votes": 215,
+            "votes": 224,
             "lastChanged": "2026-12-25T19:02:18.536991+08:00"
           },
           "mc": {
@@ -22377,7 +22373,7 @@
         "origLang": "th",
         "origTitle": "คุณยายวรนาฏ",
         "platforms": [],
-        "popularity": 70.7423,
+        "popularity": 80.9255,
         "imdbId": "tt36948856",
         "countries": [
           "Thailand"
@@ -24219,7 +24215,7 @@
           }
         ],
         "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/AwqEXQyywev0tLyjaCs3sGiBfVu.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/sOFObkkI181kge5DnREKUmRsuHZ.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/6uC3e6ynYcRO2don5Vp9REb6tji.jpg",
         "voteAverage": "6.8",
@@ -24348,7 +24344,7 @@
             "劇情"
           ],
           "synopsis": "討海為生的房次郎，每天都孤身駛船征戰漁場。靠著強健體魄與豐富經驗，他往往能滿載而歸，也藉此將相依為命的女兒鷺子撫養長大。然而，多年的辛勞養育，卻換來愛女與男友俊一私定終身的消息。暴怒的房次郎雖然拒絕同意婚事，卻在女兒的堅持下，默許俊一隨船見習。不諳海性的俊一漸漸能獨當一面，房次郎也垂垂老去，在同一座港灣分開過活的三人，始終未能解開心結。某日，俊一出海後失聯，焦急的鷺子只能回頭向老父求援，房次郎是否願意為女兒放下身段，重操舊舵？",
-          "poster": "https://image.tmdb.org/t/p/w500/AwqEXQyywev0tLyjaCs3sGiBfVu.jpg",
+          "poster": "https://image.tmdb.org/t/p/w500/sOFObkkI181kge5DnREKUmRsuHZ.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/6uC3e6ynYcRO2don5Vp9REb6tji.jpg",
           "voteAverage": "6.8",
           "trailerKey": null,
@@ -25020,7 +25016,7 @@
           }
         ],
         "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/xVjDFOKoZuPOv1m4Z7NJpQ1gbfF.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/oeaqUD9XhwvsaWkfMwDb3AMhkn3.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/nGbiKpQ4O9TQV9hpathwAEh18V4.jpg",
         "voteAverage": "6.6",
@@ -25029,7 +25025,7 @@
           "驚悚"
         ],
         "duration": 125,
-        "synopsis": "",
+        "synopsis": "一群青少年因為翹課玩桌遊而遭到處罰，他們被送到一座偏遠的寺廟進行打掃和修行。在修行期間，他們在一尊佛像底下找到一副古老的桌遊。因為其中一人不小心擲出骰子，而意外啟動了遊戲。根據規則，他們必須在天亮前結束遊戲，不然所有人都會死……",
         "imdb": "6.6",
         "rt": "",
         "mc": "",
@@ -25040,7 +25036,7 @@
             "lastChanged": "2026-12-31T01:24:54.964364+08:00"
           }
         },
-        "trailerKey": null,
+        "trailerKey": "YqvKxrKcVV8",
         "cast": [
           {
             "name": "ปาณิสรา ริกุลสุรกาน",
@@ -25154,11 +25150,11 @@
             "恐怖",
             "驚悚"
           ],
-          "synopsis": "",
-          "poster": "https://image.tmdb.org/t/p/w500/xVjDFOKoZuPOv1m4Z7NJpQ1gbfF.jpg",
+          "synopsis": "一群青少年因為翹課玩桌遊而遭到處罰，他們被送到一座偏遠的寺廟進行打掃和修行。在修行期間，他們在一尊佛像底下找到一副古老的桌遊。因為其中一人不小心擲出骰子，而意外啟動了遊戲。根據規則，他們必須在天亮前結束遊戲，不然所有人都會死……",
+          "poster": "https://image.tmdb.org/t/p/w500/oeaqUD9XhwvsaWkfMwDb3AMhkn3.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/nGbiKpQ4O9TQV9hpathwAEh18V4.jpg",
           "voteAverage": "6.6",
-          "trailerKey": null,
+          "trailerKey": "YqvKxrKcVV8",
           "imdbId": "tt40791399",
           "countries": [
             "Thailand"
@@ -25879,7 +25875,7 @@
         "duration": 121,
         "synopsis": "",
         "imdb": "6.2",
-        "rt": "42%",
+        "rt": "41%",
         "mc": "41",
         "ratingMeta": {
           "imdb": {
@@ -25889,8 +25885,8 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 83,
-            "lastChanged": "2026-12-29T15:38:58.385585+08:00"
+            "votes": 91,
+            "lastChanged": "2027-01-01T01:31:00.587269+08:00"
           },
           "mc": {
             "source": "mdblist",
@@ -26953,7 +26949,7 @@
           {
             "name": "喬許·盧卡斯",
             "char": "",
-            "photo": "https://image.tmdb.org/t/p/w500/ueR4CH32f22DGjFxuhnW1o3YKB3.jpg"
+            "photo": "https://image.tmdb.org/t/p/w500/mgA2drqb0oAa4XWUNhvkDdB4rMq.jpg"
           },
           {
             "name": "提摩西·布萊克·尼爾森",
@@ -27046,7 +27042,7 @@
             {
               "name": "喬許·盧卡斯",
               "char": "",
-              "photo": "https://image.tmdb.org/t/p/w500/ueR4CH32f22DGjFxuhnW1o3YKB3.jpg"
+              "photo": "https://image.tmdb.org/t/p/w500/mgA2drqb0oAa4XWUNhvkDdB4rMq.jpg"
             },
             {
               "name": "提摩西·布萊克·尼爾森",
@@ -27401,7 +27397,7 @@
         "origLang": "en",
         "origTitle": "Karōshi",
         "platforms": [],
-        "popularity": 5.258,
+        "popularity": 5.2637,
         "imdbId": "tt33295857",
         "countries": [
           "United States"
@@ -27511,7 +27507,7 @@
         "twReleaseDateVerified": true,
         "poster": "https://image.tmdb.org/t/p/w500/2vdKs8xgngUXRS3YEoxhWNTdW6.jpg",
         "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/pJfMliqzzVzTU634zpYDMfYNX6c.jpg",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
         "voteAverage": "",
         "genre": [
           "冒險",
@@ -27638,7 +27634,7 @@
           ],
           "synopsis": "觀眾所熟悉的經典角色曼尼、狄亞哥、喜德、巴克以及艾莉全數回歸，將與執著於橡實的鼠奎特、可愛搗蛋的負鼠兄弟可拉鼠與愛迪及小鼠奎特再度集結。這次，冰原歷險記家族從火山口猛烈噴發而出，意外闖入充滿恐龍與熔岩危機的瘋狂世界，踏上前往神祕「失落世界」未知角落的驚險旅程，迎接前所未見的挑戰與爆笑冒險。",
           "poster": "https://image.tmdb.org/t/p/w500/2vdKs8xgngUXRS3YEoxhWNTdW6.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/pJfMliqzzVzTU634zpYDMfYNX6c.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
           "voteAverage": "",
           "trailerKey": "NsUbanX2a-k",
           "imdbId": "tt34512981",
@@ -28481,7 +28477,7 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 176,
+            "votes": 177,
             "lastChanged": "2026-12-18T21:17:48.842783+08:00"
           },
           "mc": {
@@ -29164,7 +29160,7 @@
         "origLang": "ja",
         "origTitle": "無用の人",
         "platforms": [],
-        "popularity": 1.3409,
+        "popularity": 1.2969,
         "imdbId": "tt43718418",
         "countries": [
           "Japan"
