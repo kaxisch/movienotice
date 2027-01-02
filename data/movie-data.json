@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-02T15:00:27.726667+08:00",
+  "generated_at": "2027-01-02T17:58:53.798249+08:00",
   "source": "api.themoviedb.org",
   "summary": {
     "now_count": 78,
-    "soon_count": 69
+    "soon_count": 70
   },
   "movies": {
     "now": [
@@ -149,7 +149,7 @@
         "origLang": "fr",
         "origTitle": "J'ai tué ma mère",
         "platforms": [],
-        "popularity": 2.2772,
+        "popularity": 2.1565,
         "imdbId": "tt1424797",
         "countries": [
           "Canada"
@@ -1436,7 +1436,7 @@
         "origLang": "en",
         "origTitle": "Club Kid",
         "platforms": [],
-        "popularity": 53.3036,
+        "popularity": 50.9308,
         "imdbId": "tt38058097",
         "countries": [
           "United States"
@@ -2125,7 +2125,7 @@
         "origLang": "ja",
         "origTitle": "見はらし世代",
         "platforms": [],
-        "popularity": 0.6293,
+        "popularity": 0.6802,
         "imdbId": "tt36579933",
         "countries": [
           "Japan"
@@ -2224,6 +2224,278 @@
           "platforms": []
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/1464829?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1061771,
+        "titleZh": "鼠門秀",
+        "titleEn": "Decorado",
+        "releaseDate": "2026-12-24",
+        "releaseYear": "2025",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2026-12-24",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/zycRusha7tRe4s3N9ZTAr53Tfn2.jpg",
+        "voteAverage": "6.8",
+        "genre": [
+          "動畫",
+          "喜劇",
+          "奇幻"
+        ],
+        "duration": 95,
+        "synopsis": "長期失業的阿諾頹廢終日，覺得這世界越看越不對勁。他懷疑周遭一切其實全是精心編排的假象，自己的人生也只是被操弄的爛戲一場，而幕後黑手鐵定是那勢力無孔不入的巨無霸財團！他不禁揣想，醫生叮囑他日日服用的精神藥物，是否根本是迷魂維穩用的藍藥丸？在嚴禁擅闖的死亡森林外頭，會不會存在著自由和真相？橫豎已被社會鐵拳砸到血肉模糊，阿諾決心展開逃亡，看看發瘋的究竟是他，還是這該死的鬼地方。",
+        "imdb": "",
+        "rt": "89%",
+        "mc": "70",
+        "ratingMeta": {
+          "rt": {
+            "source": "mdblist",
+            "votes": 28,
+            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
+          },
+          "mc": {
+            "source": "mdblist",
+            "votes": 5,
+            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
+          }
+        },
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "Asier Hormaza",
+            "char": "Arnold (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/lPrRAuFRZpiHlXuYhxYF26BiDAE.jpg"
+          },
+          {
+            "name": "Aintzane Gamiz",
+            "char": "María (voice)",
+            "photo": null
+          },
+          {
+            "name": "Kandido Uranga",
+            "char": "Búho Gigante / Ermitaño (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/wbI5XwwzaqxcxctuqNMHG3Qecmr.jpg"
+          },
+          {
+            "name": "Mikel Garmendia",
+            "char": "Capataz/Gato Carcelero 1/Setita 1/Voz Off (voice)",
+            "photo": null
+          },
+          {
+            "name": "José Felipe Auzmendi",
+            "char": "Carlos/Demonio/Médico/Policía 4 (voice)",
+            "photo": null
+          },
+          {
+            "name": "Ander Vildosola",
+            "char": "Fantasma Ramiro/Paloma Mensajera/Ramiro (voice)",
+            "photo": null
+          },
+          {
+            "name": "Nagore Irizar",
+            "char": "Gatita/Hurona/Jenny/Sara/Setita 2 (voice)",
+            "photo": null
+          },
+          {
+            "name": "Arkaitz Gartziandia",
+            "char": "Gato Carcelero 2/Policía 2/Señor Hurón (voice)",
+            "photo": null
+          },
+          {
+            "name": "Marga Altolaguirre",
+            "char": "Gertrudis/Madre de María/Paloma/Pippo/Señora Cerdo/Señora Gato/Señora Osezno/Sirena (voice)",
+            "photo": null
+          },
+          {
+            "name": "Iñaki Beraetxe",
+            "char": "Gregorio (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/6gpmLxIUOm3IGqdc7Me3abza5j0.jpg"
+          },
+          {
+            "name": "Aintzane Crujeiras",
+            "char": "Hada Depresión/Setita 3 (voice)",
+            "photo": null
+          },
+          {
+            "name": "Ramón Zalakain",
+            "char": "Jefe Seta (voice)",
+            "photo": null
+          },
+          {
+            "name": "Ana Lemos",
+            "char": "Micaela (voice) (as Ana Lemos Correa)",
+            "photo": null
+          },
+          {
+            "name": "Joseba Sacristán",
+            "char": "Narrador/Policía 3/Preso Cerdo/Señor Cerdo/Señor Osezno (voice) (as Joseba Sakistrán)",
+            "photo": null
+          },
+          {
+            "name": "Alberto Vázquez",
+            "char": "Pato Roni (voice)",
+            "photo": "https://image.tmdb.org/t/p/w500/juyy2VQPF7dPIbLlg29xLyzTFRg.jpg"
+          },
+          {
+            "name": "Xabier Yabar",
+            "char": "Policía 1 (voice)",
+            "photo": null
+          }
+        ],
+        "crew": [
+          {
+            "name": "Alberto Vázquez",
+            "job": "Director"
+          },
+          {
+            "name": "Alberto Vázquez",
+            "job": "Writer"
+          },
+          {
+            "name": "F. Xavier Manuel",
+            "job": "Writer"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Released",
+        "origLang": "es",
+        "origTitle": "Decorado",
+        "platforms": [],
+        "popularity": 2.0795,
+        "imdbId": "tt26923383",
+        "countries": [
+          "Spain"
+        ],
+        "detail": {
+          "duration": 95,
+          "genres": [
+            "動畫",
+            "喜劇",
+            "奇幻"
+          ],
+          "synopsis": "長期失業的阿諾頹廢終日，覺得這世界越看越不對勁。他懷疑周遭一切其實全是精心編排的假象，自己的人生也只是被操弄的爛戲一場，而幕後黑手鐵定是那勢力無孔不入的巨無霸財團！他不禁揣想，醫生叮囑他日日服用的精神藥物，是否根本是迷魂維穩用的藍藥丸？在嚴禁擅闖的死亡森林外頭，會不會存在著自由和真相？橫豎已被社會鐵拳砸到血肉模糊，阿諾決心展開逃亡，看看發瘋的究竟是他，還是這該死的鬼地方。",
+          "poster": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/zycRusha7tRe4s3N9ZTAr53Tfn2.jpg",
+          "voteAverage": "6.8",
+          "trailerKey": null,
+          "imdbId": "tt26923383",
+          "countries": [
+            "Spain"
+          ],
+          "cast": [
+            {
+              "name": "Asier Hormaza",
+              "char": "Arnold (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/lPrRAuFRZpiHlXuYhxYF26BiDAE.jpg"
+            },
+            {
+              "name": "Aintzane Gamiz",
+              "char": "María (voice)",
+              "photo": null
+            },
+            {
+              "name": "Kandido Uranga",
+              "char": "Búho Gigante / Ermitaño (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/wbI5XwwzaqxcxctuqNMHG3Qecmr.jpg"
+            },
+            {
+              "name": "Mikel Garmendia",
+              "char": "Capataz/Gato Carcelero 1/Setita 1/Voz Off (voice)",
+              "photo": null
+            },
+            {
+              "name": "José Felipe Auzmendi",
+              "char": "Carlos/Demonio/Médico/Policía 4 (voice)",
+              "photo": null
+            },
+            {
+              "name": "Ander Vildosola",
+              "char": "Fantasma Ramiro/Paloma Mensajera/Ramiro (voice)",
+              "photo": null
+            },
+            {
+              "name": "Nagore Irizar",
+              "char": "Gatita/Hurona/Jenny/Sara/Setita 2 (voice)",
+              "photo": null
+            },
+            {
+              "name": "Arkaitz Gartziandia",
+              "char": "Gato Carcelero 2/Policía 2/Señor Hurón (voice)",
+              "photo": null
+            },
+            {
+              "name": "Marga Altolaguirre",
+              "char": "Gertrudis/Madre de María/Paloma/Pippo/Señora Cerdo/Señora Gato/Señora Osezno/Sirena (voice)",
+              "photo": null
+            },
+            {
+              "name": "Iñaki Beraetxe",
+              "char": "Gregorio (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/6gpmLxIUOm3IGqdc7Me3abza5j0.jpg"
+            },
+            {
+              "name": "Aintzane Crujeiras",
+              "char": "Hada Depresión/Setita 3 (voice)",
+              "photo": null
+            },
+            {
+              "name": "Ramón Zalakain",
+              "char": "Jefe Seta (voice)",
+              "photo": null
+            },
+            {
+              "name": "Ana Lemos",
+              "char": "Micaela (voice) (as Ana Lemos Correa)",
+              "photo": null
+            },
+            {
+              "name": "Joseba Sacristán",
+              "char": "Narrador/Policía 3/Preso Cerdo/Señor Cerdo/Señor Osezno (voice) (as Joseba Sakistrán)",
+              "photo": null
+            },
+            {
+              "name": "Alberto Vázquez",
+              "char": "Pato Roni (voice)",
+              "photo": "https://image.tmdb.org/t/p/w500/juyy2VQPF7dPIbLlg29xLyzTFRg.jpg"
+            },
+            {
+              "name": "Xabier Yabar",
+              "char": "Policía 1 (voice)",
+              "photo": null
+            }
+          ],
+          "crew": [
+            {
+              "name": "Alberto Vázquez",
+              "job": "Director"
+            },
+            {
+              "name": "Alberto Vázquez",
+              "job": "Writer"
+            },
+            {
+              "name": "F. Xavier Manuel",
+              "job": "Writer"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Released",
+          "origLang": "es",
+          "origTitle": "Decorado",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1061771?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
@@ -3930,273 +4202,80 @@
         "sourceBucket": "tmdb"
       },
       {
-        "id": 1061771,
-        "titleZh": "鼠門秀",
-        "titleEn": "Decorado",
-        "releaseDate": "2026-12-24",
-        "releaseYear": "2025",
+        "id": 1603976,
+        "titleZh": "看見幻貓又何妨",
+        "titleEn": "猫が見えたら",
+        "releaseDate": "2026-12-18",
+        "releaseYear": "2026",
         "isRerelease": false,
         "twTheatricalReleases": [
           {
-            "date": "2026-12-24",
+            "date": "2026-12-18",
             "language": ""
           }
         ],
         "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg",
+        "poster": "https://image.tmdb.org/t/p/w500/3EOp0JvMEkkLs1sgQM8GeD3dFEx.jpg",
         "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/zycRusha7tRe4s3N9ZTAr53Tfn2.jpg",
-        "voteAverage": "6.8",
+        "backdrop": "https://image.tmdb.org/t/p/w1280/zPUlRan6jFUcHhO77ySHlBY2LeH.jpg",
+        "voteAverage": "",
         "genre": [
-          "動畫",
-          "喜劇",
-          "奇幻"
+          "動畫"
         ],
-        "duration": 95,
-        "synopsis": "長期失業的阿諾頹廢終日，覺得這世界越看越不對勁。他懷疑周遭一切其實全是精心編排的假象，自己的人生也只是被操弄的爛戲一場，而幕後黑手鐵定是那勢力無孔不入的巨無霸財團！他不禁揣想，醫生叮囑他日日服用的精神藥物，是否根本是迷魂維穩用的藍藥丸？在嚴禁擅闖的死亡森林外頭，會不會存在著自由和真相？橫豎已被社會鐵拳砸到血肉模糊，阿諾決心展開逃亡，看看發瘋的究竟是他，還是這該死的鬼地方。",
+        "duration": 35,
+        "synopsis": "當世界不再相信你所看見的一切，陪伴是否也會成為一種病症？少年直樹始終與已逝的愛貓相伴，然而在母親眼中，那只是揮之不去的幻覺。住院治療後，藥物讓幻覺逐漸消失，他也得以出院，卻失去了生命中最後的情感依靠。作品以平靜而細膩的敘事，描繪孤獨、創傷與陪伴之間難以言說的依存關係，在精神治療與情感依附之間，重新思索「治癒」的意義——當痛苦被消除的同時，也帶走了支撐生命的情感寄託，這樣的痊癒，究竟是否真的是一種救贖？",
         "imdb": "",
-        "rt": "89%",
-        "mc": "70",
-        "ratingMeta": {
-          "rt": {
-            "source": "mdblist",
-            "votes": 28,
-            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
-          },
-          "mc": {
-            "source": "mdblist",
-            "votes": 5,
-            "lastChanged": "2026-11-28T07:43:11.788988+08:00"
-          }
-        },
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
         "trailerKey": null,
-        "cast": [
-          {
-            "name": "Asier Hormaza",
-            "char": "Arnold (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/lPrRAuFRZpiHlXuYhxYF26BiDAE.jpg"
-          },
-          {
-            "name": "Aintzane Gamiz",
-            "char": "María (voice)",
-            "photo": null
-          },
-          {
-            "name": "Kandido Uranga",
-            "char": "Búho Gigante / Ermitaño (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/wbI5XwwzaqxcxctuqNMHG3Qecmr.jpg"
-          },
-          {
-            "name": "Mikel Garmendia",
-            "char": "Capataz/Gato Carcelero 1/Setita 1/Voz Off (voice)",
-            "photo": null
-          },
-          {
-            "name": "José Felipe Auzmendi",
-            "char": "Carlos/Demonio/Médico/Policía 4 (voice)",
-            "photo": null
-          },
-          {
-            "name": "Ander Vildosola",
-            "char": "Fantasma Ramiro/Paloma Mensajera/Ramiro (voice)",
-            "photo": null
-          },
-          {
-            "name": "Nagore Irizar",
-            "char": "Gatita/Hurona/Jenny/Sara/Setita 2 (voice)",
-            "photo": null
-          },
-          {
-            "name": "Arkaitz Gartziandia",
-            "char": "Gato Carcelero 2/Policía 2/Señor Hurón (voice)",
-            "photo": null
-          },
-          {
-            "name": "Marga Altolaguirre",
-            "char": "Gertrudis/Madre de María/Paloma/Pippo/Señora Cerdo/Señora Gato/Señora Osezno/Sirena (voice)",
-            "photo": null
-          },
-          {
-            "name": "Iñaki Beraetxe",
-            "char": "Gregorio (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/6gpmLxIUOm3IGqdc7Me3abza5j0.jpg"
-          },
-          {
-            "name": "Aintzane Crujeiras",
-            "char": "Hada Depresión/Setita 3 (voice)",
-            "photo": null
-          },
-          {
-            "name": "Ramón Zalakain",
-            "char": "Jefe Seta (voice)",
-            "photo": null
-          },
-          {
-            "name": "Ana Lemos",
-            "char": "Micaela (voice) (as Ana Lemos Correa)",
-            "photo": null
-          },
-          {
-            "name": "Joseba Sacristán",
-            "char": "Narrador/Policía 3/Preso Cerdo/Señor Cerdo/Señor Osezno (voice) (as Joseba Sakistrán)",
-            "photo": null
-          },
-          {
-            "name": "Alberto Vázquez",
-            "char": "Pato Roni (voice)",
-            "photo": "https://image.tmdb.org/t/p/w500/juyy2VQPF7dPIbLlg29xLyzTFRg.jpg"
-          },
-          {
-            "name": "Xabier Yabar",
-            "char": "Policía 1 (voice)",
-            "photo": null
-          }
-        ],
+        "cast": [],
         "crew": [
           {
-            "name": "Alberto Vázquez",
+            "name": "Atsushi Wada",
             "job": "Director"
-          },
-          {
-            "name": "Alberto Vázquez",
-            "job": "Writer"
-          },
-          {
-            "name": "F. Xavier Manuel",
-            "job": "Writer"
           }
         ],
         "budget": 0,
         "revenue": 0,
         "status": "Released",
-        "origLang": "es",
-        "origTitle": "Decorado",
+        "origLang": "ja",
+        "origTitle": "猫が見えたら",
         "platforms": [],
-        "popularity": 2.0795,
-        "imdbId": "tt26923383",
+        "popularity": 0.2535,
+        "imdbId": null,
         "countries": [
-          "Spain"
+          "Japan"
         ],
         "detail": {
-          "duration": 95,
+          "duration": 35,
           "genres": [
-            "動畫",
-            "喜劇",
-            "奇幻"
+            "動畫"
           ],
-          "synopsis": "長期失業的阿諾頹廢終日，覺得這世界越看越不對勁。他懷疑周遭一切其實全是精心編排的假象，自己的人生也只是被操弄的爛戲一場，而幕後黑手鐵定是那勢力無孔不入的巨無霸財團！他不禁揣想，醫生叮囑他日日服用的精神藥物，是否根本是迷魂維穩用的藍藥丸？在嚴禁擅闖的死亡森林外頭，會不會存在著自由和真相？橫豎已被社會鐵拳砸到血肉模糊，阿諾決心展開逃亡，看看發瘋的究竟是他，還是這該死的鬼地方。",
-          "poster": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/zycRusha7tRe4s3N9ZTAr53Tfn2.jpg",
-          "voteAverage": "6.8",
+          "synopsis": "當世界不再相信你所看見的一切，陪伴是否也會成為一種病症？少年直樹始終與已逝的愛貓相伴，然而在母親眼中，那只是揮之不去的幻覺。住院治療後，藥物讓幻覺逐漸消失，他也得以出院，卻失去了生命中最後的情感依靠。作品以平靜而細膩的敘事，描繪孤獨、創傷與陪伴之間難以言說的依存關係，在精神治療與情感依附之間，重新思索「治癒」的意義——當痛苦被消除的同時，也帶走了支撐生命的情感寄託，這樣的痊癒，究竟是否真的是一種救贖？",
+          "poster": "https://image.tmdb.org/t/p/w500/3EOp0JvMEkkLs1sgQM8GeD3dFEx.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/zPUlRan6jFUcHhO77ySHlBY2LeH.jpg",
+          "voteAverage": "",
           "trailerKey": null,
-          "imdbId": "tt26923383",
+          "imdbId": null,
           "countries": [
-            "Spain"
+            "Japan"
           ],
-          "cast": [
-            {
-              "name": "Asier Hormaza",
-              "char": "Arnold (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/lPrRAuFRZpiHlXuYhxYF26BiDAE.jpg"
-            },
-            {
-              "name": "Aintzane Gamiz",
-              "char": "María (voice)",
-              "photo": null
-            },
-            {
-              "name": "Kandido Uranga",
-              "char": "Búho Gigante / Ermitaño (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/wbI5XwwzaqxcxctuqNMHG3Qecmr.jpg"
-            },
-            {
-              "name": "Mikel Garmendia",
-              "char": "Capataz/Gato Carcelero 1/Setita 1/Voz Off (voice)",
-              "photo": null
-            },
-            {
-              "name": "José Felipe Auzmendi",
-              "char": "Carlos/Demonio/Médico/Policía 4 (voice)",
-              "photo": null
-            },
-            {
-              "name": "Ander Vildosola",
-              "char": "Fantasma Ramiro/Paloma Mensajera/Ramiro (voice)",
-              "photo": null
-            },
-            {
-              "name": "Nagore Irizar",
-              "char": "Gatita/Hurona/Jenny/Sara/Setita 2 (voice)",
-              "photo": null
-            },
-            {
-              "name": "Arkaitz Gartziandia",
-              "char": "Gato Carcelero 2/Policía 2/Señor Hurón (voice)",
-              "photo": null
-            },
-            {
-              "name": "Marga Altolaguirre",
-              "char": "Gertrudis/Madre de María/Paloma/Pippo/Señora Cerdo/Señora Gato/Señora Osezno/Sirena (voice)",
-              "photo": null
-            },
-            {
-              "name": "Iñaki Beraetxe",
-              "char": "Gregorio (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/6gpmLxIUOm3IGqdc7Me3abza5j0.jpg"
-            },
-            {
-              "name": "Aintzane Crujeiras",
-              "char": "Hada Depresión/Setita 3 (voice)",
-              "photo": null
-            },
-            {
-              "name": "Ramón Zalakain",
-              "char": "Jefe Seta (voice)",
-              "photo": null
-            },
-            {
-              "name": "Ana Lemos",
-              "char": "Micaela (voice) (as Ana Lemos Correa)",
-              "photo": null
-            },
-            {
-              "name": "Joseba Sacristán",
-              "char": "Narrador/Policía 3/Preso Cerdo/Señor Cerdo/Señor Osezno (voice) (as Joseba Sakistrán)",
-              "photo": null
-            },
-            {
-              "name": "Alberto Vázquez",
-              "char": "Pato Roni (voice)",
-              "photo": "https://image.tmdb.org/t/p/w500/juyy2VQPF7dPIbLlg29xLyzTFRg.jpg"
-            },
-            {
-              "name": "Xabier Yabar",
-              "char": "Policía 1 (voice)",
-              "photo": null
-            }
-          ],
+          "cast": [],
           "crew": [
             {
-              "name": "Alberto Vázquez",
+              "name": "Atsushi Wada",
               "job": "Director"
-            },
-            {
-              "name": "Alberto Vázquez",
-              "job": "Writer"
-            },
-            {
-              "name": "F. Xavier Manuel",
-              "job": "Writer"
             }
           ],
           "budget": 0,
           "revenue": 0,
           "status": "Released",
-          "origLang": "es",
-          "origTitle": "Decorado",
+          "origLang": "ja",
+          "origTitle": "猫が見えたら",
           "platforms": []
         },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1061771?language=zh-TW",
+        "tmdbUrl": "https://www.themoviedb.org/movie/1603976?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
@@ -5219,85 +5298,6 @@
           "platforms": []
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/1591402?language=zh-TW",
-        "atmoviesId": "",
-        "atmoviesUrl": "",
-        "sourceBucket": "tmdb"
-      },
-      {
-        "id": 1603976,
-        "titleZh": "看見幻貓又何妨",
-        "titleEn": "猫が見えたら",
-        "releaseDate": "2026-12-18",
-        "releaseYear": "2026",
-        "isRerelease": false,
-        "twTheatricalReleases": [
-          {
-            "date": "2026-12-18",
-            "language": ""
-          }
-        ],
-        "twReleaseDateVerified": true,
-        "poster": "https://image.tmdb.org/t/p/w500/3EOp0JvMEkkLs1sgQM8GeD3dFEx.jpg",
-        "posterIsBackdrop": false,
-        "backdrop": "https://image.tmdb.org/t/p/w1280/zPUlRan6jFUcHhO77ySHlBY2LeH.jpg",
-        "voteAverage": "",
-        "genre": [
-          "動畫"
-        ],
-        "duration": 35,
-        "synopsis": "當世界不再相信你所看見的一切，陪伴是否也會成為一種病症？少年直樹始終與已逝的愛貓相伴，然而在母親眼中，那只是揮之不去的幻覺。住院治療後，藥物讓幻覺逐漸消失，他也得以出院，卻失去了生命中最後的情感依靠。作品以平靜而細膩的敘事，描繪孤獨、創傷與陪伴之間難以言說的依存關係，在精神治療與情感依附之間，重新思索「治癒」的意義——當痛苦被消除的同時，也帶走了支撐生命的情感寄託，這樣的痊癒，究竟是否真的是一種救贖？",
-        "imdb": "",
-        "rt": "",
-        "mc": "",
-        "ratingMeta": {},
-        "trailerKey": null,
-        "cast": [],
-        "crew": [
-          {
-            "name": "Atsushi Wada",
-            "job": "Director"
-          }
-        ],
-        "budget": 0,
-        "revenue": 0,
-        "status": "Released",
-        "origLang": "ja",
-        "origTitle": "猫が見えたら",
-        "platforms": [],
-        "popularity": 0.2535,
-        "imdbId": null,
-        "countries": [
-          "Japan"
-        ],
-        "detail": {
-          "duration": 35,
-          "genres": [
-            "動畫"
-          ],
-          "synopsis": "當世界不再相信你所看見的一切，陪伴是否也會成為一種病症？少年直樹始終與已逝的愛貓相伴，然而在母親眼中，那只是揮之不去的幻覺。住院治療後，藥物讓幻覺逐漸消失，他也得以出院，卻失去了生命中最後的情感依靠。作品以平靜而細膩的敘事，描繪孤獨、創傷與陪伴之間難以言說的依存關係，在精神治療與情感依附之間，重新思索「治癒」的意義——當痛苦被消除的同時，也帶走了支撐生命的情感寄託，這樣的痊癒，究竟是否真的是一種救贖？",
-          "poster": "https://image.tmdb.org/t/p/w500/3EOp0JvMEkkLs1sgQM8GeD3dFEx.jpg",
-          "backdrop": "https://image.tmdb.org/t/p/w1280/zPUlRan6jFUcHhO77ySHlBY2LeH.jpg",
-          "voteAverage": "",
-          "trailerKey": null,
-          "imdbId": null,
-          "countries": [
-            "Japan"
-          ],
-          "cast": [],
-          "crew": [
-            {
-              "name": "Atsushi Wada",
-              "job": "Director"
-            }
-          ],
-          "budget": 0,
-          "revenue": 0,
-          "status": "Released",
-          "origLang": "ja",
-          "origTitle": "猫が見えたら",
-          "platforms": []
-        },
-        "tmdbUrl": "https://www.themoviedb.org/movie/1603976?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
@@ -6918,7 +6918,7 @@
         "poster": "https://image.tmdb.org/t/p/w500/a6G0wThWrOPpHCIXSVbiR6l3xXs.jpg",
         "posterIsBackdrop": false,
         "backdrop": "https://image.tmdb.org/t/p/w1280/mlDtwjHDJ3e2IuQ4VbRK6iNR2m8.jpg",
-        "voteAverage": "6.0",
+        "voteAverage": "6.4",
         "genre": [
           "劇情"
         ],
@@ -6991,7 +6991,7 @@
           "synopsis": "父母自幼離異後，尚熙大多與祖父母同住。相隔十年，她與弟弟一同前往濟州島，探望定居於此的母親。母親在島上經營的餐廳大獲成功、荷包滿滿。曾是紀錄片導演的繼父，正專注記錄島上的傳統「草墳」習俗。就連繼父剛開始提筆作畫的女兒，也一同生活在同一個屋簷下。至於尚熙自己，白天在進口零食公司上班，私下則默默拍著屬於自己的獨立實驗短片。 在這短短兩天的相處中，塵封的家庭祕密接連浮現，席間充斥著多餘的說教與廉價的吹捧。就在即將離開的那個早晨，家人們趁著尚熙外出，悄悄點開了她從未向家人展示過的短片。",
           "poster": "https://image.tmdb.org/t/p/w500/a6G0wThWrOPpHCIXSVbiR6l3xXs.jpg",
           "backdrop": "https://image.tmdb.org/t/p/w1280/mlDtwjHDJ3e2IuQ4VbRK6iNR2m8.jpg",
-          "voteAverage": "6.0",
+          "voteAverage": "6.4",
           "trailerKey": null,
           "imdbId": "tt43663820",
           "countries": [
@@ -7896,7 +7896,7 @@
         "origLang": "en",
         "origTitle": "Violent Night 2",
         "platforms": [],
-        "popularity": 21.0459,
+        "popularity": 20.8179,
         "imdbId": "tt32432428",
         "countries": [
           "United States"
@@ -12989,7 +12989,7 @@
         "origLang": "ja",
         "origTitle": "うるわしの宵の月",
         "platforms": [],
-        "popularity": 2.176,
+        "popularity": 2.2285,
         "imdbId": "tt39931233",
         "countries": [
           "Japan"
@@ -13225,7 +13225,7 @@
         "origLang": "es",
         "origTitle": "La bola negra",
         "platforms": [],
-        "popularity": 55.1041,
+        "popularity": 55.8864,
         "imdbId": "tt35511966",
         "countries": [
           "Spain",
@@ -14125,7 +14125,7 @@
         "origLang": "zh",
         "origTitle": "重返巔峰北壁",
         "platforms": [],
-        "popularity": 0.2978,
+        "popularity": 0.2382,
         "imdbId": null,
         "countries": [
           "Taiwan",
@@ -14773,8 +14773,8 @@
         ],
         "crew": [
           {
-            "name": "Philip Delaquis",
-            "job": "Writer"
+            "name": "Barbara Miller",
+            "job": "Director"
           },
           {
             "name": "Barbara Miller",
@@ -14821,8 +14821,8 @@
           ],
           "crew": [
             {
-              "name": "Philip Delaquis",
-              "job": "Writer"
+              "name": "Barbara Miller",
+              "job": "Director"
             },
             {
               "name": "Barbara Miller",
@@ -16622,14 +16622,14 @@
         "crew": [
           {
             "name": "Olivier Clert",
-            "job": "Screenplay"
-          },
-          {
-            "name": "Olivier Clert",
             "job": "Director"
           },
           {
             "name": "Helen Blakeman",
+            "job": "Screenplay"
+          },
+          {
+            "name": "Olivier Clert",
             "job": "Screenplay"
           }
         ],
@@ -16747,14 +16747,14 @@
           "crew": [
             {
               "name": "Olivier Clert",
-              "job": "Screenplay"
-            },
-            {
-              "name": "Olivier Clert",
               "job": "Director"
             },
             {
               "name": "Helen Blakeman",
+              "job": "Screenplay"
+            },
+            {
+              "name": "Olivier Clert",
               "job": "Screenplay"
             }
           ],
@@ -17042,7 +17042,7 @@
             "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
           }
         ],
-        "popularity": 6.651,
+        "popularity": 7.2206,
         "imdbId": "tt1776196",
         "countries": [
           "Japan"
@@ -17600,7 +17600,7 @@
             "logo": "/r2TvTKOnkn3zNco2GsmR1IcvUdK.png"
           }
         ],
-        "popularity": 265.8043,
+        "popularity": 280.5897,
         "imdbId": "tt22084616",
         "countries": [
           "United States"
@@ -18658,11 +18658,11 @@
         ],
         "crew": [
           {
-            "name": "ภาคภูมิ วงษ์จินดา",
+            "name": "Chalit Krileadmongkon",
             "job": "Director"
           },
           {
-            "name": "Chalit Krileadmongkon",
+            "name": "ภาคภูมิ วงษ์จินดา",
             "job": "Director"
           },
           {
@@ -18781,11 +18781,11 @@
           ],
           "crew": [
             {
-              "name": "ภาคภูมิ วงษ์จินดา",
+              "name": "Chalit Krileadmongkon",
               "job": "Director"
             },
             {
-              "name": "Chalit Krileadmongkon",
+              "name": "ภาคภูมิ วงษ์จินดา",
               "job": "Director"
             },
             {
@@ -19202,11 +19202,11 @@
         "crew": [
           {
             "name": "Emmanuel Marre",
-            "job": "Screenplay"
+            "job": "Director"
           },
           {
             "name": "Emmanuel Marre",
-            "job": "Director"
+            "job": "Screenplay"
           }
         ],
         "budget": 0,
@@ -19215,7 +19215,7 @@
         "origLang": "fr",
         "origTitle": "Notre salut",
         "platforms": [],
-        "popularity": 4.2489,
+        "popularity": 3.5414,
         "imdbId": "tt41593304",
         "countries": [
           "France",
@@ -19322,11 +19322,11 @@
           "crew": [
             {
               "name": "Emmanuel Marre",
-              "job": "Screenplay"
+              "job": "Director"
             },
             {
               "name": "Emmanuel Marre",
-              "job": "Director"
+              "job": "Screenplay"
             }
           ],
           "budget": 0,
@@ -20970,11 +20970,11 @@
         "crew": [
           {
             "name": "Miki Magasiva",
-            "job": "Writer"
+            "job": "Director"
           },
           {
             "name": "Miki Magasiva",
-            "job": "Director"
+            "job": "Writer"
           }
         ],
         "budget": 0,
@@ -21088,11 +21088,11 @@
           "crew": [
             {
               "name": "Miki Magasiva",
-              "job": "Writer"
+              "job": "Director"
             },
             {
               "name": "Miki Magasiva",
-              "job": "Director"
+              "job": "Writer"
             }
           ],
           "budget": 0,
@@ -21223,7 +21223,7 @@
         "origLang": "ko",
         "origTitle": "실연당한 사람들을 위한 일곱 시 조찬모임",
         "platforms": [],
-        "popularity": 6.6575,
+        "popularity": 7.0661,
         "imdbId": "tt38518505",
         "countries": [
           "South Korea"
@@ -22780,7 +22780,7 @@
         "origLang": "en",
         "origTitle": "River",
         "platforms": [],
-        "popularity": 11.3885,
+        "popularity": 14.1505,
         "imdbId": "tt33085567",
         "countries": [
           "United States"
@@ -24551,11 +24551,11 @@
         "crew": [
           {
             "name": "Markus Schleinzer",
-            "job": "Writer"
+            "job": "Director"
           },
           {
             "name": "Markus Schleinzer",
-            "job": "Director"
+            "job": "Writer"
           },
           {
             "name": "Alexander Brom",
@@ -24674,11 +24674,11 @@
           "crew": [
             {
               "name": "Markus Schleinzer",
-              "job": "Writer"
+              "job": "Director"
             },
             {
               "name": "Markus Schleinzer",
-              "job": "Director"
+              "job": "Writer"
             },
             {
               "name": "Alexander Brom",
@@ -25704,7 +25704,7 @@
         "origLang": "ja",
         "origTitle": "機動戦士ガンダムSEED FREEDOM ZERO",
         "platforms": [],
-        "popularity": 3.3688,
+        "popularity": 3.5411,
         "imdbId": "tt34424243",
         "countries": [
           "Japan"
@@ -25851,7 +25851,7 @@
           },
           "rt": {
             "source": "mdblist",
-            "votes": 91,
+            "votes": 92,
             "lastChanged": "2027-01-01T01:31:00.587269+08:00"
           },
           "mc": {
@@ -26974,7 +26974,7 @@
         "origLang": "en",
         "origTitle": "The Rescue",
         "platforms": [],
-        "popularity": 3.7889,
+        "popularity": 3.7224,
         "imdbId": "tt35606013",
         "countries": [
           "United States"
@@ -27171,7 +27171,7 @@
         "origLang": "zh",
         "origTitle": "大錢入港",
         "platforms": [],
-        "popularity": 1.4479,
+        "popularity": 1.2875,
         "imdbId": null,
         "countries": [
           "Taiwan"
@@ -27262,6 +27262,191 @@
           "platforms": []
         },
         "tmdbUrl": "https://www.themoviedb.org/movie/1747193?language=zh-TW",
+        "atmoviesId": "",
+        "atmoviesUrl": "",
+        "sourceBucket": "tmdb"
+      },
+      {
+        "id": 1821892,
+        "titleZh": "TWICE: THIS IS FOR... YOU",
+        "titleEn": "TWICE: THIS IS FOR... YOU",
+        "releaseDate": "2027-02-03",
+        "releaseYear": "2027",
+        "isRerelease": false,
+        "twTheatricalReleases": [
+          {
+            "date": "2027-02-03",
+            "language": ""
+          }
+        ],
+        "twReleaseDateVerified": true,
+        "poster": "https://image.tmdb.org/t/p/w500/vMRuwg1kObhOtLEYbL99pttINiw.jpg",
+        "posterIsBackdrop": false,
+        "backdrop": "https://image.tmdb.org/t/p/w1280/dUrv1DlZIYnioF3JmUYSlSUneC4.jpg",
+        "voteAverage": "",
+        "genre": [
+          "音樂",
+          "紀錄"
+        ],
+        "duration": 107,
+        "synopsis": "",
+        "imdb": "",
+        "rt": "",
+        "mc": "",
+        "ratingMeta": {},
+        "trailerKey": null,
+        "cast": [
+          {
+            "name": "나연",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/4Je7xqbP6Qs2Up5seqdNu55Yyqx.jpg"
+          },
+          {
+            "name": "정연",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/tXIc6XRpgcy7VQIoBfliUeZRxfD.jpg"
+          },
+          {
+            "name": "モモ",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/kltLzx9S68BaBG6oJOHUJWoZvlj.jpg"
+          },
+          {
+            "name": "지효",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/50xrC5pnYU6E6uSonOa8hIy2rH7.jpg"
+          },
+          {
+            "name": "サナ",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/jnraZUKY0eJd7NbFZClkPXLe3u0.jpg"
+          },
+          {
+            "name": "ミナ",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/j8HvZu4DSBbR7nyjXnplTrpQsP.jpg"
+          },
+          {
+            "name": "多賢",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/my5kKiyMKnVl2MoStSgsbaIce86.jpg"
+          },
+          {
+            "name": "채영",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/3oZcRnI0CGdHB0ZgVAMJTE7g3ig.jpg"
+          },
+          {
+            "name": "周子瑜",
+            "char": "Self",
+            "photo": "https://image.tmdb.org/t/p/w500/x4jQ6f1BRoIQYXox4nbIOXZfaOP.jpg"
+          }
+        ],
+        "crew": [
+          {
+            "name": "Paul Dugdale",
+            "job": "Director"
+          },
+          {
+            "name": "Hannah Lux Davis",
+            "job": "Director"
+          }
+        ],
+        "budget": 0,
+        "revenue": 0,
+        "status": "Post Production",
+        "origLang": "ko",
+        "origTitle": "TWICE: THIS IS FOR... YOU",
+        "platforms": [],
+        "popularity": 2.1963,
+        "imdbId": "tt54084334",
+        "countries": [
+          "South Korea",
+          "United States",
+          "United Kingdom"
+        ],
+        "detail": {
+          "duration": 107,
+          "genres": [
+            "音樂",
+            "紀錄"
+          ],
+          "synopsis": "",
+          "poster": "https://image.tmdb.org/t/p/w500/vMRuwg1kObhOtLEYbL99pttINiw.jpg",
+          "backdrop": "https://image.tmdb.org/t/p/w1280/dUrv1DlZIYnioF3JmUYSlSUneC4.jpg",
+          "voteAverage": "",
+          "trailerKey": null,
+          "imdbId": "tt54084334",
+          "countries": [
+            "South Korea",
+            "United States",
+            "United Kingdom"
+          ],
+          "cast": [
+            {
+              "name": "나연",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/4Je7xqbP6Qs2Up5seqdNu55Yyqx.jpg"
+            },
+            {
+              "name": "정연",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/tXIc6XRpgcy7VQIoBfliUeZRxfD.jpg"
+            },
+            {
+              "name": "モモ",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/kltLzx9S68BaBG6oJOHUJWoZvlj.jpg"
+            },
+            {
+              "name": "지효",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/50xrC5pnYU6E6uSonOa8hIy2rH7.jpg"
+            },
+            {
+              "name": "サナ",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/jnraZUKY0eJd7NbFZClkPXLe3u0.jpg"
+            },
+            {
+              "name": "ミナ",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/j8HvZu4DSBbR7nyjXnplTrpQsP.jpg"
+            },
+            {
+              "name": "多賢",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/my5kKiyMKnVl2MoStSgsbaIce86.jpg"
+            },
+            {
+              "name": "채영",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/3oZcRnI0CGdHB0ZgVAMJTE7g3ig.jpg"
+            },
+            {
+              "name": "周子瑜",
+              "char": "Self",
+              "photo": "https://image.tmdb.org/t/p/w500/x4jQ6f1BRoIQYXox4nbIOXZfaOP.jpg"
+            }
+          ],
+          "crew": [
+            {
+              "name": "Paul Dugdale",
+              "job": "Director"
+            },
+            {
+              "name": "Hannah Lux Davis",
+              "job": "Director"
+            }
+          ],
+          "budget": 0,
+          "revenue": 0,
+          "status": "Post Production",
+          "origLang": "ko",
+          "origTitle": "TWICE: THIS IS FOR... YOU",
+          "platforms": []
+        },
+        "tmdbUrl": "https://www.themoviedb.org/movie/1821892?language=zh-TW",
         "atmoviesId": "",
         "atmoviesUrl": "",
         "sourceBucket": "tmdb"
@@ -31181,7 +31366,7 @@
         "origLang": "zh",
         "origTitle": "五月天 5525 大電影：飛向未來",
         "platforms": [],
-        "popularity": 0.5616,
+        "popularity": 0.5719,
         "imdbId": null,
         "countries": [
           "Taiwan"
